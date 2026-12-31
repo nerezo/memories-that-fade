@@ -39,6 +39,10 @@ Each file in `data/` has one row per question and condition. Condition names mat
 - **Compare within a test only.** Questions differ between tests, and timings varied by about two times between runs.
 - **The best latent setting in test G is unconfirmed.** The versions with 4-bit storage only were added after seeing results from four of the eight documents.
 
+## Citation
+
+Okan Özeren (2026). *Memories that fade: language model memory without stored text*. Zenodo. [https://doi.org/10.5281/zenodo.25836907](https://doi.org/10.5281/zenodo.25836907)
+
 ## Sources and licence
 
 The data is available under [CC BY-SA 4.0](LICENSE). Questions and accepted answers in tests F and G come from two public datasets:
