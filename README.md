@@ -1,0 +1,49 @@
+# Memories that fade: test results
+
+Question-by-question results for [Memories that fade: language model memory without stored text](https://nerezo.github.io/memories-that-fade/), an early research prototype.
+
+The prototype saves a language model's compressed attention states instead of text, and puts them back into the model's attention when a question arrives. The article explains the idea, the results and the limitations. **It has not beaten good text retrieval on accuracy.**
+
+This repository holds results only. The code is not public.
+
+## Files
+
+Each file in `data/` has one row per question and condition. Condition names match the tables in the article.
+
+| File | Test | Model | Questions |
+| --- | --- | --- | --- |
+| `test_a.csv` | Short notes, original recall method | SmolLM2-360M-Instruct | 120 |
+| `test_b.csv` | Short notes, improved recall method | SmolLM2-360M-Instruct | 120 |
+| `test_c.csv` | Recalling several memories | SmolLM2-360M-Instruct | 180 |
+| `test_d.csv` | Finding the second memory | SmolLM2-360M-Instruct | 180 |
+| `test_e.csv` | Made-up documents | Qwen3-4B | 60 |
+| `test_f.csv` | Shorter real documents | Qwen3-4B | 64 |
+| `test_g.csv` | Longer real documents | Qwen3-4B | 79 |
+
+## Columns
+
+| Column | Meaning |
+| --- | --- |
+| `condition` | Method used to answer |
+| `question`, `gold` | The question and the accepted answers, separated by a vertical bar. In tests C to E, every listed part is required |
+| `answer` | The model's answer |
+| `correct` | 1 if scored correct, otherwise 0 |
+| `question_type` | Tests C to E: kind of question |
+| `needed_notes_found` | Tests C and D: 1 if every note the question needs was retrieved |
+| `dataset`, `document` | Tests E to G: source of the question |
+| `first_token_s` | Tests E to G: seconds until the first token, on a CPU |
+
+## Reading the numbers
+
+- **Scoring is automatic.** Tests A to E look for the expected words in the answer. Tests F and G count an answer as correct when it contains at least 75% of the words of an accepted answer. This sometimes accepts a wrong answer or rejects a right one. The same rule applies to every condition within a test.
+- **Compare within a test only.** Questions differ between tests, and timings varied by about two times between runs.
+- **The best latent setting in test G is unconfirmed.** The versions with 4-bit storage only were added after seeing results from four of the eight documents.
+
+## Sources and licence
+
+The data is available under [CC BY-SA 4.0](LICENSE). Questions and accepted answers in tests F and G come from two public datasets:
+
+- [SQuAD 1.1](https://huggingface.co/datasets/rajpurkar/squad) (Rajpurkar et al., 2016), CC BY-SA 4.0
+- [QASPER](https://huggingface.co/datasets/allenai/qasper) (Dasigi et al., 2021), CC BY 4.0
+
+We selected a subset of their questions and added model answers and scores. Questions in tests A to E were generated for this project.

@@ -1,0 +1,241 @@
+condition,document,question_type,first_token_s,question,gold,answer,correct
+Latent memory,generated-1,direct,0.81,On which day is the server Nimbus restarted?,Monday,The server Nimbus is restarted every Monday.,1
+Latent memory,generated-1,direct,0.75,What is the name of Walter's pet?,Shadow,Walter's pet is a parrot named Shadow.,1
+Latent memory,generated-1,direct,0.75,What is the name of Emil's pet?,Findik,Emil's pet is a rabbit named Findik.,1
+Latent memory,generated-1,direct,0.71,What is Tamara's job?,lawyer,Tamara's job is a lawyer.,1
+Latent memory,generated-1,direct,0.72,On which day is the Atlas project meeting?,Thursday,The Atlas project meeting was moved to Thursday.,1
+Latent memory,generated-1,direct,0.72,How many euros did Cemile get from the neighbour?,372,Cemile got 372 euros from the neighbour.,1
+Latent memory,generated-1,direct,0.72,On which day is the Cobalt project meeting?,Saturday,The Cobalt project meeting was moved to Saturday in room 577.,1
+Latent memory,generated-1,direct,0.7,What is Leandro's job?,baker,Leandro works at the old museum as a baker.,1
+Latent memory,generated-1,direct,0.63,What is the name of Stefan's pet?,Lokum,Stefan's pet is Lokum.,1
+Latent memory,generated-1,direct,0.74,What is the name of Greta's pet?,Olive,Greta's pet is a rabbit named Olive.,1
+Latent memory,generated-1,no shared key words,0.72,Which computer is in Norway?,Nimbus,The server called Nimbus is located in Norway.,1
+Latent memory,generated-1,no shared key words,0.72,Who got something for typing letters?,Yasemin,None of the individuals mentioned are stated to have gotten something for typing letters.,0
+Latent memory,generated-1,no shared key words,0.74,Who looks after plants for a living?,Olga,Olga works at the north factory as a gardener.,1
+Latent memory,generated-1,no shared key words,0.74,Who turns texts from one language into another for a living?,Greta,Olga works at the north factory as a gardener.,0
+Latent memory,generated-1,no shared key words,0.71,Who treats teeth for a living?,Defne,Defne works at the harbour office as a dentist.,1
+Latent memory,generated-1,no shared key words,0.69,Which computer is in Poland?,Pike,"The server called Nimbus is located in Oslo, which is in Poland.",0
+Latent memory,generated-1,no shared key words,0.85,Who got something that can fly?,Carlos,"Bruno has a parrot named Comet, and Rana has a parrot named Tarzan, and Fatma will present the results, and Leandro has a turtle named Pepper, and Tamara",0
+Latent memory,generated-1,no shared key words,0.97,Who makes things out of wood for a living?,Emil,"Emil works at the harbour office as a carpenter, which is a job that involves making things out of wood for a living.",1
+Latent memory,generated-1,no shared key words,0.71,Who got something to play jazz on?,Nuri,Nuri bought a saxophone.,1
+Latent memory,generated-1,no shared key words,0.75,Who got something for playing a strategy game?,Belma,The question does not provide enough information to determine who got something for playing a strategy game.,0
+Latent memory,generated-1,two facts,0.93,In which city is the server Vega? What did Yasemin sell to a neighbour?,Dublin | bicycle,"The server Vega is located in Dublin, and Yasemin sold a black bicycle to a neighbour.",1
+Latent memory,generated-1,two facts,1.0,Who will present the results at the Saffron project meeting? What is Greta allergic to?,Dario | shrimp,"Dario will present the results at the Saffron project meeting, and Greta is allergic to shrimp.",1
+Latent memory,generated-1,two facts,0.96,What is the reset code of the server Sable? In which city is the server Wren?,6512 | Bursa,The reset code of the server Sable is 6512 and the server Wren is located in Bursa.,1
+Latent memory,generated-1,two facts,0.93,What is the name of Rana's pet? What did Belma sell to a neighbour?,Tarzan | sofa,"Rana's pet is a parrot named Tarzan, and Belma sold a black sofa to a neighbour.",1
+Latent memory,generated-1,two facts,0.92,How many euros did Belma get from the neighbour? What did Ingrid sell to a neighbour?,383 | camera,"Belma got 383 euros from the neighbour, and Ingrid sold a green camera.",1
+Latent memory,generated-1,two facts,0.88,Who will present the results at the Meridian project meeting? How many euros did Cemile get from the neighbour?,Farid | 372,"Farid will present the results at the Meridian project meeting, and Cemile got 372 euros from the neighbour.",1
+Latent memory,generated-1,two facts,0.91,What is Defne allergic to? What is the name of Rana's pet?,eggs | Tarzan,"Defne is allergic to eggs, and Rana's pet is a parrot named Tarzan.",1
+Latent memory,generated-1,two facts,0.92,How many euros did Belma get from the neighbour? On which day is the server Vega restarted?,383 | Tuesday,Belma got 383 euros from the neighbour; the server Vega is restarted every Tuesday.,1
+Latent memory,generated-1,two facts,0.53,What is Olga allergic to? In which city is the server Yakut?,mustard | Konya,Olga is allergic to mustard. The server Yakut is located in Konya.,1
+Latent memory,generated-1,two facts,0.63,In which room is the Poyraz project meeting? What did Mirela sell to a neighbour?,356 | tent,"The Poyraz project meeting is in room 356, and Mirela sold a purple tent to a neighbour.",1
+"Full cache, uncompressed",generated-1,direct,0.65,On which day is the server Nimbus restarted?,Monday,The server Nimbus is restarted every Monday.,1
+"Full cache, uncompressed",generated-1,direct,0.69,What is the name of Walter's pet?,Shadow,Walter's pet is a parrot named Shadow.,1
+"Full cache, uncompressed",generated-1,direct,0.69,What is the name of Emil's pet?,Findik,Emil's pet is a rabbit named Findik.,1
+"Full cache, uncompressed",generated-1,direct,0.63,What is Tamara's job?,lawyer,Tamara's job is a lawyer.,1
+"Full cache, uncompressed",generated-1,direct,0.69,On which day is the Atlas project meeting?,Thursday,The Atlas project meeting was moved to Thursday.,1
+"Full cache, uncompressed",generated-1,direct,0.65,How many euros did Cemile get from the neighbour?,372,Cemile got 372 euros from the neighbour.,1
+"Full cache, uncompressed",generated-1,direct,0.63,On which day is the Cobalt project meeting?,Saturday,The Cobalt project meeting is on Saturday.,1
+"Full cache, uncompressed",generated-1,direct,0.64,What is Leandro's job?,baker,Leandro works at the old museum as a baker.,1
+"Full cache, uncompressed",generated-1,direct,0.65,What is the name of Stefan's pet?,Lokum,Stefan's pet is Lokum.,1
+"Full cache, uncompressed",generated-1,direct,0.61,What is the name of Greta's pet?,Olive,Greta's pet is a rabbit named Olive.,1
+"Full cache, uncompressed",generated-1,no shared key words,0.61,Which computer is in Norway?,Nimbus,"The server called Nimbus is located in Oslo, Norway.",1
+"Full cache, uncompressed",generated-1,no shared key words,0.63,Who got something for typing letters?,Yasemin,None of the individuals mentioned are stated to have gotten something for typing letters.,0
+"Full cache, uncompressed",generated-1,no shared key words,0.69,Who looks after plants for a living?,Olga,Olga works at the north factory as a gardener.,1
+"Full cache, uncompressed",generated-1,no shared key words,0.63,Who turns texts from one language into another for a living?,Greta,Olga works at the north factory as a gardener.,0
+"Full cache, uncompressed",generated-1,no shared key words,0.66,Who treats teeth for a living?,Defne,Defne works at the harbour office as a dentist.,1
+"Full cache, uncompressed",generated-1,no shared key words,0.65,Which computer is in Poland?,Pike,"The server called Nimbus is located in Oslo, Norway, not Poland, and the server called Heron is in Prague, Czech Republic, so there is no server mentioned in Poland. However, the server",0
+"Full cache, uncompressed",generated-1,no shared key words,0.7,Who got something that can fly?,Carlos,"Carlos bought a drone, which can fly.",1
+"Full cache, uncompressed",generated-1,no shared key words,0.7,Who makes things out of wood for a living?,Emil,Emil works at the harbour office as a carpenter.,1
+"Full cache, uncompressed",generated-1,no shared key words,0.69,Who got something to play jazz on?,Nuri,Nuri bought a saxophone.,1
+"Full cache, uncompressed",generated-1,no shared key words,0.71,Who got something for playing a strategy game?,Belma,The question does not provide enough information to determine who got something for playing a strategy game.,0
+"Full cache, uncompressed",generated-1,two facts,0.86,In which city is the server Vega? What did Yasemin sell to a neighbour?,Dublin | bicycle,"The server Vega is located in Dublin, and Yasemin sold a black bicycle to a neighbour.",1
+"Full cache, uncompressed",generated-1,two facts,0.89,Who will present the results at the Saffron project meeting? What is Greta allergic to?,Dario | shrimp,"Dario will present the results at the Saffron project meeting, and Greta is allergic to shrimp.",1
+"Full cache, uncompressed",generated-1,two facts,0.89,What is the reset code of the server Sable? In which city is the server Wren?,6512 | Bursa,The reset code of the server Sable is 6512 and the server Wren is located in Bursa.,1
+"Full cache, uncompressed",generated-1,two facts,0.86,What is the name of Rana's pet? What did Belma sell to a neighbour?,Tarzan | sofa,"Rana's pet is a parrot named Tarzan, and Belma sold a black sofa to a neighbour.",1
+"Full cache, uncompressed",generated-1,two facts,0.89,How many euros did Belma get from the neighbour? What did Ingrid sell to a neighbour?,383 | camera,"Belma got 383 euros from the neighbour, and Ingrid sold a green camera to a neighbour.",1
+"Full cache, uncompressed",generated-1,two facts,0.9,Who will present the results at the Meridian project meeting? How many euros did Cemile get from the neighbour?,Farid | 372,"Farid will present the results at the Meridian project meeting, and Cemile got 372 euros from the neighbour.",1
+"Full cache, uncompressed",generated-1,two facts,0.87,What is Defne allergic to? What is the name of Rana's pet?,eggs | Tarzan,"Defne is allergic to eggs, and Rana's pet is a parrot named Tarzan.",1
+"Full cache, uncompressed",generated-1,two facts,0.88,How many euros did Belma get from the neighbour? On which day is the server Vega restarted?,383 | Tuesday,Belma got 383 euros from the neighbour. The server Vega is restarted every Tuesday.,1
+"Full cache, uncompressed",generated-1,two facts,0.89,What is Olga allergic to? In which city is the server Yakut?,mustard | Konya,Olga is allergic to mustard. The server Yakut is located in Konya.,1
+"Full cache, uncompressed",generated-1,two facts,0.88,In which room is the Poyraz project meeting? What did Mirela sell to a neighbour?,356 | tent,The Poyraz project meeting is in room 356. Mirela sold a purple tent to a neighbour.,1
+"Text retrieval, keyword (BM25)",generated-1,direct,1.02,On which day is the server Nimbus restarted?,Monday,The server Nimbus is restarted every Monday.,1
+"Text retrieval, keyword (BM25)",generated-1,direct,1.04,What is the name of Walter's pet?,Shadow,Walter's pet is a parrot named Shadow.,1
+"Text retrieval, keyword (BM25)",generated-1,direct,1.0,What is the name of Emil's pet?,Findik,Emil's pet is Findik.,1
+"Text retrieval, keyword (BM25)",generated-1,direct,1.0,What is Tamara's job?,lawyer,Tamara's job is a lawyer at the city hospital.,1
+"Text retrieval, keyword (BM25)",generated-1,direct,1.0,On which day is the Atlas project meeting?,Thursday,The Atlas project meeting is on Thursday.,1
+"Text retrieval, keyword (BM25)",generated-1,direct,1.03,How many euros did Cemile get from the neighbour?,372,Cemile got 372 euros from the neighbour.,1
+"Text retrieval, keyword (BM25)",generated-1,direct,0.99,On which day is the Cobalt project meeting?,Saturday,The Cobalt project meeting is on Saturday.,1
+"Text retrieval, keyword (BM25)",generated-1,direct,1.0,What is Leandro's job?,baker,Leandro's job is a baker at the old museum.,1
+"Text retrieval, keyword (BM25)",generated-1,direct,0.96,What is the name of Stefan's pet?,Lokum,Stefan's pet is Lokum.,1
+"Text retrieval, keyword (BM25)",generated-1,direct,0.98,What is the name of Greta's pet?,Olive,Greta's pet is Olive.,1
+"Text retrieval, keyword (BM25)",generated-1,no shared key words,0.95,Which computer is in Norway?,Nimbus,None of the computers mentioned are in Norway.,0
+"Text retrieval, keyword (BM25)",generated-1,no shared key words,0.89,Who got something for typing letters?,Yasemin,Adela got something for typing letters.,0
+"Text retrieval, keyword (BM25)",generated-1,no shared key words,0.91,Who looks after plants for a living?,Olga,Neither Anton nor Carlos is mentioned as someone who looks after plants for a living.,0
+"Text retrieval, keyword (BM25)",generated-1,no shared key words,1.01,Who turns texts from one language into another for a living?,Greta,"The question does not provide any information about who turns texts from one language into another for a living, so it cannot be answered based on the given context.",0
+"Text retrieval, keyword (BM25)",generated-1,no shared key words,0.96,Who treats teeth for a living?,Defne,Neither Anton nor Carlos treats teeth for a living.,0
+"Text retrieval, keyword (BM25)",generated-1,no shared key words,0.98,Which computer is in Poland?,Pike,The server called Pike is in Poland.,1
+"Text retrieval, keyword (BM25)",generated-1,no shared key words,1.01,Who got something that can fly?,Carlos,"Olive, Greta's rabbit, can fly.",0
+"Text retrieval, keyword (BM25)",generated-1,no shared key words,0.93,Who makes things out of wood for a living?,Emil,Neither Anton nor Carlos makes things out of wood for a living.,0
+"Text retrieval, keyword (BM25)",generated-1,no shared key words,0.92,Who got something to play jazz on?,Nuri,Anton got something to play jazz on.,0
+"Text retrieval, keyword (BM25)",generated-1,no shared key words,0.89,Who got something for playing a strategy game?,Belma,Anton got something for playing a strategy game.,0
+"Text retrieval, keyword (BM25)",generated-1,two facts,0.94,In which city is the server Vega? What did Yasemin sell to a neighbour?,Dublin | bicycle,"The server Vega is in Dublin, and Yasemin sold a black bicycle to a neighbour.",1
+"Text retrieval, keyword (BM25)",generated-1,two facts,0.94,Who will present the results at the Saffron project meeting? What is Greta allergic to?,Dario | shrimp,"Dario will present the results at the Saffron project meeting, and Greta is allergic to shrimp.",1
+"Text retrieval, keyword (BM25)",generated-1,two facts,1.06,What is the reset code of the server Sable? In which city is the server Wren?,6512 | Bursa,"The reset code of the server Sable is 6512, and the server Wren is located in Bursa.",1
+"Text retrieval, keyword (BM25)",generated-1,two facts,0.98,What is the name of Rana's pet? What did Belma sell to a neighbour?,Tarzan | sofa,"Rana's pet is Tarzan, and Belma sold a black sofa to a neighbour.",1
+"Text retrieval, keyword (BM25)",generated-1,two facts,1.0,How many euros did Belma get from the neighbour? What did Ingrid sell to a neighbour?,383 | camera,Belma got 383 euros from the neighbour and Ingrid sold a green camera to a neighbour.,1
+"Text retrieval, keyword (BM25)",generated-1,two facts,1.05,Who will present the results at the Meridian project meeting? How many euros did Cemile get from the neighbour?,Farid | 372,"Farid will present the results at the Meridian project meeting, and Cemile did not get any euros from the neighbour.",0
+"Text retrieval, keyword (BM25)",generated-1,two facts,1.04,What is Defne allergic to? What is the name of Rana's pet?,eggs | Tarzan,"Defne is allergic to eggs, and Rana's pet is a parrot named Tarzan.",1
+"Text retrieval, keyword (BM25)",generated-1,two facts,0.98,How many euros did Belma get from the neighbour? On which day is the server Vega restarted?,383 | Tuesday,"Belma got 383 euros from the neighbour, and the server Vega is restarted on Tuesday.",1
+"Text retrieval, keyword (BM25)",generated-1,two facts,1.08,What is Olga allergic to? In which city is the server Yakut?,mustard | Konya,Olga is allergic to mustard and the server Yakut is located in Konya.,1
+"Text retrieval, keyword (BM25)",generated-1,two facts,0.96,In which room is the Poyraz project meeting? What did Mirela sell to a neighbour?,356 | tent,"The Poyraz project meeting is in room 356, and Mirela sold a purple tent to a neighbour.",1
+Reading the text for every question,generated-1,direct,8.77,On which day is the server Nimbus restarted?,Monday,The server Nimbus is restarted every Monday.,1
+Reading the text for every question,generated-1,direct,8.69,What is the name of Walter's pet?,Shadow,Walter's pet is a parrot named Shadow.,1
+Reading the text for every question,generated-1,direct,8.33,What is the name of Emil's pet?,Findik,Emil's pet is a rabbit named Findik.,1
+Reading the text for every question,generated-1,direct,7.38,What is Tamara's job?,lawyer,Tamara's job is a lawyer.,1
+Reading the text for every question,generated-1,direct,8.23,On which day is the Atlas project meeting?,Thursday,The Atlas project meeting was moved to Thursday.,1
+Reading the text for every question,generated-1,direct,7.62,How many euros did Cemile get from the neighbour?,372,Cemile got 372 euros from the neighbour.,1
+Reading the text for every question,generated-1,direct,8.26,On which day is the Cobalt project meeting?,Saturday,The Cobalt project meeting is on Saturday.,1
+Reading the text for every question,generated-1,direct,8.23,What is Leandro's job?,baker,Leandro works at the old museum as a baker.,1
+Reading the text for every question,generated-1,direct,8.44,What is the name of Stefan's pet?,Lokum,Stefan's pet is Lokum.,1
+Reading the text for every question,generated-1,direct,8.46,What is the name of Greta's pet?,Olive,Greta's pet is a rabbit named Olive.,1
+Reading the text for every question,generated-1,no shared key words,8.18,Which computer is in Norway?,Nimbus,The server called Nimbus is located in Norway.,1
+Reading the text for every question,generated-1,no shared key words,8.43,Who got something for typing letters?,Yasemin,None of the individuals mentioned are stated to have gotten something for typing letters.,0
+Reading the text for every question,generated-1,no shared key words,8.47,Who looks after plants for a living?,Olga,Olga works at the north factory as a gardener.,1
+Reading the text for every question,generated-1,no shared key words,8.75,Who turns texts from one language into another for a living?,Greta,Olga works at the north factory as a gardener.,0
+Reading the text for every question,generated-1,no shared key words,8.51,Who treats teeth for a living?,Defne,Defne works at the harbour office as a dentist.,1
+Reading the text for every question,generated-1,no shared key words,8.21,Which computer is in Poland?,Pike,"The server called Nimbus is located in Oslo, Norway, not Poland, and the server called Heron is in Prague, Czech Republic, so there is no server mentioned in Poland. However, the server",0
+Reading the text for every question,generated-1,no shared key words,8.07,Who got something that can fly?,Carlos,"Carlos bought a drone, which can fly.",1
+Reading the text for every question,generated-1,no shared key words,8.36,Who makes things out of wood for a living?,Emil,Emil works at the harbour office as a carpenter.,1
+Reading the text for every question,generated-1,no shared key words,8.48,Who got something to play jazz on?,Nuri,Nuri bought a saxophone.,1
+Reading the text for every question,generated-1,no shared key words,8.45,Who got something for playing a strategy game?,Belma,The question does not provide enough information to determine who got something for playing a strategy game.,0
+Reading the text for every question,generated-1,two facts,6.22,In which city is the server Vega? What did Yasemin sell to a neighbour?,Dublin | bicycle,"The server Vega is located in Dublin, and Yasemin sold a black bicycle to a neighbour.",1
+Reading the text for every question,generated-1,two facts,8.01,Who will present the results at the Saffron project meeting? What is Greta allergic to?,Dario | shrimp,"Dario will present the results at the Saffron project meeting, and Greta is allergic to shrimp.",1
+Reading the text for every question,generated-1,two facts,7.92,What is the reset code of the server Sable? In which city is the server Wren?,6512 | Bursa,The reset code of the server Sable is 6512 and the server Wren is located in Bursa.,1
+Reading the text for every question,generated-1,two facts,4.2,What is the name of Rana's pet? What did Belma sell to a neighbour?,Tarzan | sofa,"Rana's pet is a parrot named Tarzan, and Belma sold a black sofa to a neighbour.",1
+Reading the text for every question,generated-1,two facts,8.46,How many euros did Belma get from the neighbour? What did Ingrid sell to a neighbour?,383 | camera,"Belma got 383 euros from the neighbour, and Ingrid sold a green camera to a neighbour.",1
+Reading the text for every question,generated-1,two facts,8.41,Who will present the results at the Meridian project meeting? How many euros did Cemile get from the neighbour?,Farid | 372,"Farid will present the results at the Meridian project meeting, and Cemile got 372 euros from the neighbour.",1
+Reading the text for every question,generated-1,two facts,8.28,What is Defne allergic to? What is the name of Rana's pet?,eggs | Tarzan,"Defne is allergic to eggs, and Rana's pet is a parrot named Tarzan.",1
+Reading the text for every question,generated-1,two facts,8.31,How many euros did Belma get from the neighbour? On which day is the server Vega restarted?,383 | Tuesday,Belma got 383 euros from the neighbour. The server Vega is restarted every Tuesday.,1
+Reading the text for every question,generated-1,two facts,8.49,What is Olga allergic to? In which city is the server Yakut?,mustard | Konya,Olga is allergic to mustard. The server Yakut is located in Konya.,1
+Reading the text for every question,generated-1,two facts,7.93,In which room is the Poyraz project meeting? What did Mirela sell to a neighbour?,356 | tent,The Poyraz project meeting is in room 356. Mirela sold a purple tent to a neighbour.,1
+Latent memory,generated-2,direct,0.55,How many euros did Tamara get from the neighbour?,303,Tamara got 303 euros from the neighbour.,1
+Latent memory,generated-2,direct,0.72,In which room is the Cobalt project meeting?,374,The Cobalt project meeting was moved to room 374.,1
+Latent memory,generated-2,direct,0.7,What did Hakan buy with the money?,telescope,Hakan bought a telescope with the money.,1
+Latent memory,generated-2,direct,0.73,What did Tamara buy with the money?,typewriter,Tamara bought a typewriter with the money.,1
+Latent memory,generated-2,direct,0.72,Who will present the results at the Lodos project meeting?,Kamile,Kamile will present the results at the Lodos project meeting.,1
+Latent memory,generated-2,direct,0.71,What is the reset code of the server Vega?,6661,The reset code of the server Vega is 6661.,1
+Latent memory,generated-2,direct,0.76,Who will present the results at the Atlas project meeting?,Rana,Rana will present the results at the Atlas project meeting.,1
+Latent memory,generated-2,direct,0.72,What did Stefan sell to a neighbour?,piano,Stefan sold a yellow piano to a neighbour.,1
+Latent memory,generated-2,direct,0.76,In which room is the Lodos project meeting?,642,The Lodos project meeting was moved to room 642.,1
+Latent memory,generated-2,direct,0.76,What did Leandro sell to a neighbour?,mirror,Leandro sold a purple mirror to a neighbour.,1
+Latent memory,generated-2,no shared key words,0.74,Who makes bread for a living?,Defne,Defne works at the old museum as a baker.,1
+Latent memory,generated-2,no shared key words,0.72,Who got something for typing letters?,Tamara,Defne has a dog named Lokum and is allergic to eggs.,0
+Latent memory,generated-2,no shared key words,0.72,Who got something to play jazz on?,Stefan,"Stefan sold a yellow piano and used the money to buy a saxophone, so he got something to play jazz on.",1
+Latent memory,generated-2,no shared key words,0.77,Who makes things out of wood for a living?,Zoran,"Carlos works at the harbour office as a gardener and has a cat named Shadow, but the question asks who makes things out of wood, which is not mentioned in the text. However, Zoran",1
+Latent memory,generated-2,no shared key words,0.7,Which computer is in Norway?,Bora,"The server called Bora is located in Oslo, which is in Norway.",1
+Latent memory,generated-2,no shared key words,0.73,Who turns texts from one language into another for a living?,Yasemin,Yasemin turns texts from one language into another for a living.,1
+Latent memory,generated-2,no shared key words,0.69,Which computer is in Ireland?,Nimbus,"The server called Zephyr is located in Athens, in rack 40, and the server called Nimbus is located in Dublin, in rack 48. Since the question asks for a computer",1
+Latent memory,generated-2,no shared key words,0.71,Which computer is in Poland?,Wren,"The server called Wren is located in Warsaw, which is in Poland.",1
+Latent memory,generated-2,no shared key words,0.69,Who got something that can fly?,Leandro,"Walter bought a toaster, Leandro bought a drone, Stefan bought a saxophone, Nuri bought a carpet, and others bought items, but the only thing that can fly is the drone,",1
+Latent memory,generated-2,no shared key words,0.69,Who got something for making smoothies?,Elif,There is no information provided about anyone getting something for making smoothies.,0
+Latent memory,generated-2,two facts,0.98,What is the name of Cemile's pet? Who will present the results at the Meridian project meeting?,Biscuit | Emil,"Cemile's pet is a turtle named Biscuit, and Emil will present the results at the Meridian project meeting.",1
+Latent memory,generated-2,two facts,0.92,What did Walter sell to a neighbour? On which day is the Falcon project meeting?,bicycle | Monday,Walter sold a black bicycle to a neighbour; the Falcon project meeting is moved to Monday.,1
+Latent memory,generated-2,two facts,0.84,Who will present the results at the Meridian project meeting? What is Fatma allergic to?,Emil | peanuts,"Emil will present the results at the Meridian project meeting, and Fatma is allergic to peanuts.",1
+Latent memory,generated-2,two facts,0.93,What did Nuri buy with the money? On which day is the server Zephyr restarted?,carpet | Monday,Nuri bought a carpet with the money; the server Zephyr is restarted every Monday.,1
+Latent memory,generated-2,two facts,0.91,On which day is the server Zephyr restarted? What is Greta's job?,Monday | chemist,"The server Zephyr is restarted every Monday, and Greta's job is a chemist.",1
+Latent memory,generated-2,two facts,0.86,What did Hakan sell to a neighbour? What is Olga allergic to?,guitar | mustard,"Hakan sold a purple guitar to a neighbour, and Olga is allergic to mustard.",1
+Latent memory,generated-2,two facts,0.9,In which city is the server Heron? On which day is the server Nimbus restarted?,Ankara | Friday,"The server Heron is located in Ankara, and the server Nimbus is restarted every Friday.",1
+Latent memory,generated-2,two facts,0.94,How many euros did Hakan get from the neighbour? In which room is the Poyraz project meeting?,64 | 133,"Hakan got 64 euros from the neighbour, and the Poyraz project meeting is in room 133.",1
+Latent memory,generated-2,two facts,0.9,What is Zoran's job? How many euros did Elif get from the neighbour?,carpenter | 439,Zoran works at the airport hotel as a carpenter and Elif got 439 euros from the neighbour.,1
+Latent memory,generated-2,two facts,0.92,On which day is the server Sable restarted? On which day is the server Heron restarted?,Monday | Thursday,The server Sable is restarted every Monday and the server Heron is restarted every Thursday.,1
+"Full cache, uncompressed",generated-2,direct,0.48,How many euros did Tamara get from the neighbour?,303,Tamara got 303 euros from the neighbour.,1
+"Full cache, uncompressed",generated-2,direct,0.66,In which room is the Cobalt project meeting?,374,The Cobalt project meeting is in room 374.,1
+"Full cache, uncompressed",generated-2,direct,0.67,What did Hakan buy with the money?,telescope,Hakan bought a telescope with the money.,1
+"Full cache, uncompressed",generated-2,direct,0.73,What did Tamara buy with the money?,typewriter,Tamara bought a typewriter with the money.,1
+"Full cache, uncompressed",generated-2,direct,0.69,Who will present the results at the Lodos project meeting?,Kamile,Kamile will present the results at the Lodos project meeting.,1
+"Full cache, uncompressed",generated-2,direct,0.66,What is the reset code of the server Vega?,6661,The reset code of the server Vega is 6661.,1
+"Full cache, uncompressed",generated-2,direct,0.69,Who will present the results at the Atlas project meeting?,Rana,Rana will present the results at the Atlas project meeting.,1
+"Full cache, uncompressed",generated-2,direct,0.65,What did Stefan sell to a neighbour?,piano,Stefan sold a yellow piano to a neighbour.,1
+"Full cache, uncompressed",generated-2,direct,0.67,In which room is the Lodos project meeting?,642,The Lodos project meeting is in room 642.,1
+"Full cache, uncompressed",generated-2,direct,0.71,What did Leandro sell to a neighbour?,mirror,Leandro sold a purple mirror to a neighbour.,1
+"Full cache, uncompressed",generated-2,no shared key words,0.67,Who makes bread for a living?,Defne,Defne works at the old museum as a baker.,1
+"Full cache, uncompressed",generated-2,no shared key words,0.63,Who got something for typing letters?,Tamara,No one is mentioned as getting something for typing letters.,0
+"Full cache, uncompressed",generated-2,no shared key words,0.63,Who got something to play jazz on?,Stefan,"Stefan sold a yellow piano and used the money to buy a saxophone, so he got something to play jazz on.",1
+"Full cache, uncompressed",generated-2,no shared key words,0.65,Who makes things out of wood for a living?,Zoran,Zoran works at the airport hotel as a carpenter.,1
+"Full cache, uncompressed",generated-2,no shared key words,0.63,Which computer is in Norway?,Bora,"The server called Bora is located in Oslo, which is in Norway.",1
+"Full cache, uncompressed",generated-2,no shared key words,0.64,Who turns texts from one language into another for a living?,Yasemin,Yasemin turns texts from one language into another for a living.,1
+"Full cache, uncompressed",generated-2,no shared key words,0.61,Which computer is in Ireland?,Nimbus,"The server called Zephyr is located in Athens, in rack 40, and the server called Nimbus is located in Dublin, in rack 48. Since the question asks for a computer",1
+"Full cache, uncompressed",generated-2,no shared key words,0.63,Which computer is in Poland?,Wren,"The server called Bora is located in Oslo, which is in Poland.",0
+"Full cache, uncompressed",generated-2,no shared key words,0.65,Who got something that can fly?,Leandro,"Stefan bought a saxophone, Carlos has a cat named Shadow, and Zoran has a dog named Tarzan, but none of these can fly. However, Greta has a turtle named",0
+"Full cache, uncompressed",generated-2,no shared key words,0.69,Who got something for making smoothies?,Elif,There is no information provided about anyone getting something for making smoothies.,0
+"Full cache, uncompressed",generated-2,two facts,0.92,What is the name of Cemile's pet? Who will present the results at the Meridian project meeting?,Biscuit | Emil,"Cemile's pet is a turtle named Biscuit, and Emil will present the results at the Meridian project meeting.",1
+"Full cache, uncompressed",generated-2,two facts,0.89,What did Walter sell to a neighbour? On which day is the Falcon project meeting?,bicycle | Monday,"Walter sold a black bicycle to a neighbour, and the Falcon project meeting is on Monday.",1
+"Full cache, uncompressed",generated-2,two facts,0.88,Who will present the results at the Meridian project meeting? What is Fatma allergic to?,Emil | peanuts,"Emil will present the results at the Meridian project meeting, and Fatma is allergic to peanuts.",1
+"Full cache, uncompressed",generated-2,two facts,0.89,What did Nuri buy with the money? On which day is the server Zephyr restarted?,carpet | Monday,Nuri bought a carpet with the money; the server Zephyr is restarted every Monday.,1
+"Full cache, uncompressed",generated-2,two facts,0.87,On which day is the server Zephyr restarted? What is Greta's job?,Monday | chemist,"The server Zephyr is restarted every Monday, and Greta's job is a chemist.",1
+"Full cache, uncompressed",generated-2,two facts,0.91,What did Hakan sell to a neighbour? What is Olga allergic to?,guitar | mustard,Hakan sold a purple guitar to a neighbour; Olga is allergic to mustard.,1
+"Full cache, uncompressed",generated-2,two facts,0.92,In which city is the server Heron? On which day is the server Nimbus restarted?,Ankara | Friday,"The server Heron is located in Ankara, and the server Nimbus is restarted every Friday.",1
+"Full cache, uncompressed",generated-2,two facts,0.95,How many euros did Hakan get from the neighbour? In which room is the Poyraz project meeting?,64 | 133,"Hakan got 64 euros from the neighbour, and the Poyraz project meeting is in room 133.",1
+"Full cache, uncompressed",generated-2,two facts,0.89,What is Zoran's job? How many euros did Elif get from the neighbour?,carpenter | 439,Zoran works at the airport hotel as a carpenter and Elif got 439 euros from the neighbour.,1
+"Full cache, uncompressed",generated-2,two facts,0.86,On which day is the server Sable restarted? On which day is the server Heron restarted?,Monday | Thursday,The server Sable is restarted every Monday and the server Heron is restarted every Thursday.,1
+"Text retrieval, keyword (BM25)",generated-2,direct,0.99,How many euros did Tamara get from the neighbour?,303,Tamara got 303 euros from the neighbour.,1
+"Text retrieval, keyword (BM25)",generated-2,direct,1.02,In which room is the Cobalt project meeting?,374,The Cobalt project meeting is in room 374.,1
+"Text retrieval, keyword (BM25)",generated-2,direct,1.01,What did Hakan buy with the money?,telescope,Hakan bought a telescope with the money.,1
+"Text retrieval, keyword (BM25)",generated-2,direct,0.94,What did Tamara buy with the money?,typewriter,Tamara bought a typewriter with the money.,1
+"Text retrieval, keyword (BM25)",generated-2,direct,1.0,Who will present the results at the Lodos project meeting?,Kamile,Kamile will present the results at the Lodos project meeting.,1
+"Text retrieval, keyword (BM25)",generated-2,direct,1.08,What is the reset code of the server Vega?,6661,The reset code of the server Vega is 6661.,1
+"Text retrieval, keyword (BM25)",generated-2,direct,1.01,Who will present the results at the Atlas project meeting?,Rana,Rana will present the results at the Atlas project meeting.,1
+"Text retrieval, keyword (BM25)",generated-2,direct,0.91,What did Stefan sell to a neighbour?,piano,Stefan sold a yellow piano to a neighbour.,1
+"Text retrieval, keyword (BM25)",generated-2,direct,1.01,In which room is the Lodos project meeting?,642,The Lodos project meeting is in room 642.,1
+"Text retrieval, keyword (BM25)",generated-2,direct,0.93,What did Leandro sell to a neighbour?,mirror,Leandro sold a purple mirror to a neighbour.,1
+"Text retrieval, keyword (BM25)",generated-2,no shared key words,0.95,Who makes bread for a living?,Defne,Neither Nuri nor Farid makes bread for a living.,0
+"Text retrieval, keyword (BM25)",generated-2,no shared key words,0.94,Who got something for typing letters?,Tamara,Neither Nuri nor Farid got something for typing letters; they both used the money from selling items to buy other goods.,0
+"Text retrieval, keyword (BM25)",generated-2,no shared key words,0.91,Who got something to play jazz on?,Stefan,Farid got something to play jazz on.,0
+"Text retrieval, keyword (BM25)",generated-2,no shared key words,0.89,Who makes things out of wood for a living?,Zoran,Neither Nuri nor Farid makes things out of wood for a living.,0
+"Text retrieval, keyword (BM25)",generated-2,no shared key words,1.08,Which computer is in Norway?,Bora,None of the computers mentioned are located in Norway.,0
+"Text retrieval, keyword (BM25)",generated-2,no shared key words,1.03,Who turns texts from one language into another for a living?,Yasemin,"The question does not provide any information about who turns texts from one language into another for a living, so it cannot be answered based on the given context.",0
+"Text retrieval, keyword (BM25)",generated-2,no shared key words,1.08,Which computer is in Ireland?,Nimbus,None of the computers are in Ireland.,0
+"Text retrieval, keyword (BM25)",generated-2,no shared key words,1.05,Which computer is in Poland?,Wren,None of the computers mentioned are in Poland.,0
+"Text retrieval, keyword (BM25)",generated-2,no shared key words,1.03,Who got something that can fly?,Leandro,The neighbor got something that can fly.,0
+"Text retrieval, keyword (BM25)",generated-2,no shared key words,0.92,Who got something for making smoothies?,Elif,Neither Nuri nor Farid got something for making smoothies.,0
+"Text retrieval, keyword (BM25)",generated-2,two facts,1.1,What is the name of Cemile's pet? Who will present the results at the Meridian project meeting?,Biscuit | Emil,"Cemile's pet is Biscuit, and Emil will present the results at the Meridian project meeting.",1
+"Text retrieval, keyword (BM25)",generated-2,two facts,1.04,What did Walter sell to a neighbour? On which day is the Falcon project meeting?,bicycle | Monday,"Walter sold a black bicycle to a neighbour, and the Falcon project meeting is on Monday.",1
+"Text retrieval, keyword (BM25)",generated-2,two facts,1.08,Who will present the results at the Meridian project meeting? What is Fatma allergic to?,Emil | peanuts,"Emil will present the results at the Meridian project meeting, and Fatma is allergic to peanuts.",1
+"Text retrieval, keyword (BM25)",generated-2,two facts,1.13,What did Nuri buy with the money? On which day is the server Zephyr restarted?,carpet | Monday,"Nuri bought a carpet with the money, and the server Zephyr is restarted on Monday.",1
+"Text retrieval, keyword (BM25)",generated-2,two facts,1.15,On which day is the server Zephyr restarted? What is Greta's job?,Monday | chemist,"The server Zephyr is restarted on Monday, and Greta's job is a chemist at the airport hotel.",1
+"Text retrieval, keyword (BM25)",generated-2,two facts,1.01,What did Hakan sell to a neighbour? What is Olga allergic to?,guitar | mustard,"Hakan sold a purple guitar to a neighbour, and Olga is allergic to mustard.",1
+"Text retrieval, keyword (BM25)",generated-2,two facts,1.1,In which city is the server Heron? On which day is the server Nimbus restarted?,Ankara | Friday,"Heron is located in Ankara, and Nimbus is restarted every Friday.",1
+"Text retrieval, keyword (BM25)",generated-2,two facts,0.94,How many euros did Hakan get from the neighbour? In which room is the Poyraz project meeting?,64 | 133,"Hakan got 64 euros from the neighbour, and the Poyraz project meeting is in room 133.",1
+"Text retrieval, keyword (BM25)",generated-2,two facts,0.93,What is Zoran's job? How many euros did Elif get from the neighbour?,carpenter | 439,"Zoran's job is a carpenter at the airport hotel, and Elif got 439 euros from the neighbour.",1
+"Text retrieval, keyword (BM25)",generated-2,two facts,1.08,On which day is the server Sable restarted? On which day is the server Heron restarted?,Monday | Thursday,"Sable is restarted every Monday, and Heron is restarted every Thursday.",1
+Reading the text for every question,generated-2,direct,8.53,How many euros did Tamara get from the neighbour?,303,Tamara got 303 euros from the neighbour.,1
+Reading the text for every question,generated-2,direct,8.38,In which room is the Cobalt project meeting?,374,The Cobalt project meeting is in room 374.,1
+Reading the text for every question,generated-2,direct,8.18,What did Hakan buy with the money?,telescope,Hakan bought a telescope with the money.,1
+Reading the text for every question,generated-2,direct,8.4,What did Tamara buy with the money?,typewriter,Tamara bought a typewriter with the money.,1
+Reading the text for every question,generated-2,direct,5.77,Who will present the results at the Lodos project meeting?,Kamile,Kamile will present the results at the Lodos project meeting.,1
+Reading the text for every question,generated-2,direct,8.18,What is the reset code of the server Vega?,6661,The reset code of the server Vega is 6661.,1
+Reading the text for every question,generated-2,direct,8.64,Who will present the results at the Atlas project meeting?,Rana,Rana will present the results at the Atlas project meeting.,1
+Reading the text for every question,generated-2,direct,8.49,What did Stefan sell to a neighbour?,piano,Stefan sold a yellow piano to a neighbour.,1
+Reading the text for every question,generated-2,direct,8.35,In which room is the Lodos project meeting?,642,The Lodos project meeting is in room 642.,1
+Reading the text for every question,generated-2,direct,8.3,What did Leandro sell to a neighbour?,mirror,Leandro sold a purple mirror to a neighbour.,1
+Reading the text for every question,generated-2,no shared key words,7.83,Who makes bread for a living?,Defne,Defne works at the old museum as a baker.,1
+Reading the text for every question,generated-2,no shared key words,8.43,Who got something for typing letters?,Tamara,No one is mentioned as getting something for typing letters.,0
+Reading the text for every question,generated-2,no shared key words,8.51,Who got something to play jazz on?,Stefan,"Stefan sold a yellow piano and used the money to buy a saxophone, so he got something to play jazz on.",1
+Reading the text for every question,generated-2,no shared key words,8.35,Who makes things out of wood for a living?,Zoran,Zoran works at the airport hotel as a carpenter.,1
+Reading the text for every question,generated-2,no shared key words,8.09,Which computer is in Norway?,Bora,"The server called Bora is located in Oslo, which is in Norway.",1
+Reading the text for every question,generated-2,no shared key words,7.41,Who turns texts from one language into another for a living?,Yasemin,Yasemin turns texts from one language into another for a living.,1
+Reading the text for every question,generated-2,no shared key words,3.34,Which computer is in Ireland?,Nimbus,"The server called Zephyr is located in Athens, in rack 40, and the server called Nimbus is located in Dublin, in rack 48. Since the question asks for a computer",1
+Reading the text for every question,generated-2,no shared key words,10.49,Which computer is in Poland?,Wren,"The server called Bora is located in Oslo, which is in Poland.",0
+Reading the text for every question,generated-2,no shared key words,9.2,Who got something that can fly?,Leandro,"Stefan bought a saxophone, which can fly.",0
+Reading the text for every question,generated-2,no shared key words,7.89,Who got something for making smoothies?,Elif,There is no information provided about anyone getting something for making smoothies.,0
+Reading the text for every question,generated-2,two facts,7.35,What is the name of Cemile's pet? Who will present the results at the Meridian project meeting?,Biscuit | Emil,"Cemile's pet is a turtle named Biscuit, and Emil will present the results at the Meridian project meeting.",1
+Reading the text for every question,generated-2,two facts,8.12,What did Walter sell to a neighbour? On which day is the Falcon project meeting?,bicycle | Monday,"Walter sold a black bicycle to a neighbour, and the Falcon project meeting is on Monday.",1
+Reading the text for every question,generated-2,two facts,8.32,Who will present the results at the Meridian project meeting? What is Fatma allergic to?,Emil | peanuts,"Emil will present the results at the Meridian project meeting, and Fatma is allergic to peanuts.",1
+Reading the text for every question,generated-2,two facts,8.06,What did Nuri buy with the money? On which day is the server Zephyr restarted?,carpet | Monday,Nuri bought a carpet with the money; the server Zephyr is restarted every Monday.,1
+Reading the text for every question,generated-2,two facts,8.33,On which day is the server Zephyr restarted? What is Greta's job?,Monday | chemist,"The server Zephyr is restarted every Monday, and Greta's job is a chemist.",1
+Reading the text for every question,generated-2,two facts,8.64,What did Hakan sell to a neighbour? What is Olga allergic to?,guitar | mustard,"Hakan sold a purple guitar to a neighbour, and Olga is allergic to mustard.",1
+Reading the text for every question,generated-2,two facts,8.04,In which city is the server Heron? On which day is the server Nimbus restarted?,Ankara | Friday,"The server Heron is located in Ankara, and the server Nimbus is restarted every Friday.",1
+Reading the text for every question,generated-2,two facts,8.7,How many euros did Hakan get from the neighbour? In which room is the Poyraz project meeting?,64 | 133,"Hakan got 64 euros from the neighbour, and the Poyraz project meeting is in room 133.",1
+Reading the text for every question,generated-2,two facts,8.57,What is Zoran's job? How many euros did Elif get from the neighbour?,carpenter | 439,Zoran works at the airport hotel as a carpenter and Elif got 439 euros from the neighbour.,1
+Reading the text for every question,generated-2,two facts,8.19,On which day is the server Sable restarted? On which day is the server Heron restarted?,Monday | Thursday,The server Sable is restarted every Monday and the server Heron is restarted every Thursday.,1
