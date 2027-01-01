@@ -6,6 +6,20 @@ The prototype saves a language model's compressed attention states instead of te
 
 This repository holds results only. The code is not public.
 
+## Main result
+
+Test H used ten new documents and 140 questions, with the setting fixed in advance.
+
+| Method | Correct (of 140) | Time to first token (median) |
+| --- | --- | --- |
+| Latent memory | 110 | 2.6 s |
+| Full cache, uncompressed | 111 | 2.4 s |
+| Text retrieval, keyword and semantic combined | 105 | 5.4 s |
+| Text retrieval, keyword (BM25) | 102 | 5.4 s |
+| Text retrieval, semantic (MiniLM) | 94 | 5.2 s |
+
+Latent memory began answering about twice as fast as text retrieval, but complete answers took about as long. Its accuracy gap to combined retrieval is not statistically significant (p = 0.36). It took about 3.5 times less disk space than the full cache, and thousands of times more than the text.
+
 ## Files
 
 Each file in `data/` has one row per question and condition. Condition names match the tables in the article.
