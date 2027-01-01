@@ -1,0 +1,561 @@
+condition,question_type,question,gold,answer,correct
+Separate memories,two-note,What is Fatma's job? In which city is the server Yakut?,nurse | Konya,Fatma's job is a server administrator. In which city is the server Yakut located?,0
+Separate memories,two-note,What is the name of Fatma's pet? On which day is the server Yakut restarted?,Olive | Saturday,"The name of Fatma's pet is a cat named ""Konu"". The server Yakut is located in rack 31 of the server farm.",0
+Separate memories,two-note,What is Fatma allergic to? What is the reset code of the server Yakut?,strawberries | 2764,Fatma is allergic to peanuts. The reset code of the server Yakut is 2764.,0
+Separate memories,two-note,On which day is the server Tulpar restarted? On which day is the Juniper project meeting?,Wednesday | Thursday,The server Tulpar is restarted every Wednesday in room 272. The server Juniper project meeting is scheduled to take place in room 272 on Thursday.,1
+Separate memories,two-note,What is the reset code of the server Tulpar? Who will present the results at the Juniper project meeting?,3098 | Leandro,The reset code of the server Tulpar is 3098. Leandro will present the results at the Juniper project meeting.,1
+Separate memories,two-note,In which city is the server Tulpar? In which room is the Juniper project meeting?,Oslo | 272,In which city is the server Tulpar? In which room is the Juniper project meeting?,0
+Separate memories,two-note,In which city is the server Heron? What did Dario sell to a neighbour?,Ankara | piano,"The server Heron is located in Istanbul, Turkey. Dario sold a black piano to a neighbour in Ankara, Turkey.",1
+Separate memories,two-note,What is the reset code of the server Heron? How many euros did Dario get from the neighbour?,3779 | 167,The reset code of the server Heron is 3779. Dario got 167 euros from the neighbour.,1
+Separate memories,two-note,On which day is the server Heron restarted? What did Dario buy with the money?,Wednesday | telescope,The server Heron restarted on Wednesday. Dario bought a telescope with the money.,1
+Separate memories,two-note,On which day is the Quartz project meeting? What is the name of Pavel's pet?,Tuesday | Mocha,"The meeting is scheduled for Tuesday in room 705. Pavel's pet is Mocha, a cat.",1
+Separate memories,two-note,In which room is the Quartz project meeting? What is Pavel's job?,705 | chemist,"In the room where the Quartz project meeting is held. Pavel is a chemist, and he has a cat named Mocha.",0
+Separate memories,two-note,Who will present the results at the Quartz project meeting? What is Pavel allergic to?,Defne | shrimp,Pavel will present the results at the Quartz project meeting. Pavel is allergic to shrimp.,0
+Separate memories,two-note,What did Bruno sell to a neighbour? How many euros did Nuri get from the neighbour?,camera | 802,Bruno sold a purple bicycle to a neighbour for 99 euros.,0
+Separate memories,two-note,How many euros did Bruno get from the neighbour? What did Nuri buy with the money?,99 | microscope,Bruno got 99 euros from the neighbor. Nuri bought a blender with the money.,0
+Separate memories,two-note,What did Bruno buy with the money? What did Nuri sell to a neighbour?,blender | bicycle,Bruno bought a purple bicycle with the money he received from selling the microscope to Nuri.,0
+Separate memories,two-note,What did Carlos buy with the money? What did Rana buy with the money?,drone | toaster,Rana bought a purple tent with the money. Carlos bought a toaster with the money.,0
+Separate memories,two-note,How many euros did Carlos get from the neighbour? How many euros did Rana get from the neighbour?,807 | 704,Rana got 704 euros from the neighbor. Carlos got 704 euros from the neighbor.,0
+Separate memories,two-note,What did Carlos sell to a neighbour? What did Rana sell to a neighbour?,kayak | tent,Carlos sold a purple tent to a neighbour. Rana sold a drone to a neighbour.,0
+Separate memories,two-note,What is the name of Anton's pet? What is the reset code of the server Vega?,Findik | 7959,The name of Anton's pet is Vega. The reset code of the server Vega is 7959.,0
+Separate memories,two-note,What is Anton allergic to? On which day is the server Vega restarted?,sesame | Sunday,"On the day that the server Vega is restarted, Anton is allergic to sesame.",0
+Separate memories,two-note,What is Anton's job? In which city is the server Vega?,plumber | Turin,"In this context, the server Vega is a server that is located in the city of Turin, Italy. The server Vega is located in rack 48 of the server cluster, which is located in the city of Turin",0
+Separate memories,two-note,How many euros did Zoran get from the neighbour? What is Farid's job?,558 | gardener,Farid works as a gardener at the harbour office.,0
+Separate memories,two-note,What did Zoran buy with the money? What is Farid allergic to?,scooter | milk,Farid bought a scooter with the money.,0
+Separate memories,two-note,What did Zoran sell to a neighbour? What is the name of Farid's pet?,mirror | Pepper,Farid sold a green mirror to a neighbour.,0
+Separate memories,two-note,What is the reset code of the server Zephyr? On which day is the Cobalt project meeting?,7087 | Saturday,The reset code of the server Zephyr is 7087. The server Zephyr is located in room 192 in room 59 of the Cobalt project meeting.,0
+Separate memories,two-note,On which day is the server Zephyr restarted? Who will present the results at the Cobalt project meeting?,Sunday | Yasemin,The server Zephyr is restarted every Sunday at 10:00 AM. The server Zephyr will present the results at the Cobalt project meeting on the day of the next Sunday.,0
+Separate memories,two-note,In which city is the server Zephyr? In which room is the Cobalt project meeting?,Prague | 192,"The server Zephyr is located in Prague, in room 192 of the Hugging Face HQ.",1
+Separate memories,two-note,On which day is the Lodos project meeting? How many euros did Elif get from the neighbour?,Tuesday | 377,The Lodos project meeting is scheduled for Tuesday in room 383. Elif received 377 euros from the neighbor.,1
+Separate memories,two-note,Who will present the results at the Lodos project meeting? What did Elif sell to a neighbour?,Vera | desk,Elif sold a black desk to a neighbour.,0
+Separate memories,two-note,In which room is the Lodos project meeting? What did Elif buy with the money?,383 | saxophone,The room where the meeting of the Lodos project is held is room 383. Elif bought a saxophone with the money she received from the meeting.,1
+Separate memories,two-note,What is Adela's job? On which day is the Saffron project meeting?,translator | Thursday,"On Thursday, the Saffron project meeting is scheduled.",0
+Separate memories,two-note,What is the name of Adela's pet? In which room is the Saffron project meeting?,Comet | 570,The name of Adela's pet is a cat named Luna. The room where the Saffron project meeting is held is room 570.,0
+Separate memories,two-note,What is Adela allergic to? Who will present the results at the Saffron project meeting?,soy | Cemile,Adela is allergic to peanuts. Cemile will present the results at the Saffron project meeting.,0
+Separate memories,two-note,Who will present the results at the Meridian project meeting? What is the reset code of the server Bora?,Umut | 3324,The server Bora will present the results at the Meridian project meeting. The reset code of the server Bora is 3324.,0
+Separate memories,two-note,In which room is the Meridian project meeting? On which day is the server Bora restarted?,511 | Monday,The Meridian project meeting is held in room 511 of the Hugging Face server. The server Bora is restarted every Monday.,1
+Separate memories,two-note,On which day is the Meridian project meeting? In which city is the server Bora?,Friday | Dublin,"The Meridian project meeting is scheduled for Friday, March 14th, in room 511 of the Dublin City Library. The server Bora is located in the Dublin City Library.",1
+Separate memories,two-note,What is Kamile's job? How many euros did Ingrid get from the neighbour?,lawyer | 833,Ingrid's job is a lawyer. She sells her services to people and businesses. She earns money from her work. Ingrid sold a black guitar to Kamile for 833 euros.,1
+Separate memories,two-note,What is Kamile allergic to? What did Ingrid buy with the money?,celery | chessboard,Kamile is allergic to celery. Ingrid bought a chessboard with the money.,1
+Separate memories,two-note,What is the name of Kamile's pet? What did Ingrid sell to a neighbour?,Zeytin | guitar,Ingrid sold a black guitar to a neighbour.,0
+Separate memories,two-note,What is the name of Stefan's pet? On which day is the server Pike restarted?,Shadow | Friday,Stefan's pet is a turtle named Shadow. The server that Stefan works at is called Pike.,0
+Separate memories,two-note,What is Stefan allergic to? In which city is the server Pike?,peanuts | Athens,"Stefan is allergic to peanuts. Pike is a server located in the city of Athens, Greece.",1
+Separate memories,two-note,What is Stefan's job? What is the reset code of the server Pike?,baker | 5583,Stefan's job is a baker. The reset code of the server Pike is 5583.,1
+Separate memories,two-note,What is the reset code of the server Wren? Who will present the results at the Tundra project meeting?,9149 | Walter,The reset code of the server Wren is 9149. The server Wren will present the results at the Tundra project meeting.,0
+Separate memories,two-note,On which day is the server Wren restarted? On which day is the Tundra project meeting?,Wednesday | Saturday,"The server Wren restarted on Saturday, which is the 9th day of the week. The server Tundra project meeting is scheduled to take place on the 9th day of the week.",0
+Separate memories,two-note,In which city is the server Wren? In which room is the Tundra project meeting?,Warsaw | 971,The server Wren is located in room 971 in the Tundra project meeting.,0
+Separate memories,two-note,On which day is the server Sable restarted? Who will present the results at the Poyraz project meeting?,Friday | Olga,The server Sable is restarted every Friday. The server Sable will present the results at the Poyraz project meeting.,0
+Separate memories,two-note,What is the reset code of the server Sable? In which room is the Poyraz project meeting?,2232 | 424,The Poyraz project meeting is scheduled to take place in room 424 of the Bursa server room.,0
+Separate memories,two-note,In which city is the server Sable? On which day is the Poyraz project meeting?,Bursa | Sunday,"Sable is located in Istanbul, Turkey. The Poyraz project meeting is scheduled to take place on Sunday, June 15th, in room 424 of the Poyraz building.",0
+Separate memories,two-note,On which day is the Falcon project meeting? What is the name of Belma's pet?,Saturday | Biscuit,The Falcon project meeting is scheduled for Saturday in room 256. Belma's pet is named Biscuit.,1
+Separate memories,two-note,In which room is the Falcon project meeting? What is Belma allergic to?,256 | kiwi,The room where the Falcon project meeting is held is room 256. Belma is allergic to kiwi.,1
+Separate memories,two-note,Who will present the results at the Falcon project meeting? What is Belma's job?,Emil | dentist,Belma is a dentist. She works at the airport hotel as a dentist.,0
+Separate memories,two-note,What is the name of Jonas's pet? What did Tamara sell to a neighbour?,Tarzan | sofa,Jonas' pet is a rabbit named Tarzan. Tamara sold a typewriter to a neighbour.,0
+Separate memories,two-note,What is Jonas's job? What did Tamara buy with the money?,carpenter | typewriter,Jonas is a carpenter. Tamara bought a saxophone with the money.,0
+Separate memories,two-note,What is Jonas allergic to? How many euros did Tamara get from the neighbour?,mustard | 855,Jonas is allergic to mustard. Jonas got 855 euros from the neighbour.,1
+Separate memories,two-note,What did Hakan sell to a neighbour? What is the reset code of the server Nimbus?,lamp | 3546,Hakan sold a black lamp to a neighbour. The reset code of the server Nimbus is 3546.,1
+Separate memories,two-note,How many euros did Hakan get from the neighbour? On which day is the server Nimbus restarted?,89 | Tuesday,"Hakan got 89 euros from the neighbor. The server Nimbus is located in Lisbon, in rack 29.",0
+Separate memories,two-note,What did Hakan buy with the money? In which city is the server Nimbus?,carpet | Lisbon,"In the given text, Hakan bought a black lamp for 89 euros and used the money to buy a carpet. The server Nimbus is located in Lisbon, in rack 29 of the Hugging Face H",1
+Separate memories,two-note,What is the name of Greta's pet? Who will present the results at the Atlas project meeting?,Lokum | Mirela,Greta's pet is a cat named Lokum. Mirela will present the results at the Atlas project meeting.,1
+Separate memories,two-note,What is Greta allergic to? In which room is the Atlas project meeting?,eggs | 250,"Greta is allergic to eggs. In the room where the Atlas project meeting is held, it is room 250.",1
+Separate memories,two-note,What is Greta's job? On which day is the Atlas project meeting?,pilot | Thursday,"On Thursday, the Atlas project meeting is scheduled.",0
+Separate memories,one-note,What did Carlos sell to a neighbour?,kayak,Carlos sold a black kayak to a neighbour.,1
+Separate memories,one-note,What is Kamile allergic to?,celery,Kamile is allergic to celery.,1
+Separate memories,one-note,What is Stefan's job?,baker,Stefan's job is a baker.,1
+Separate memories,one-note,On which day is the Tundra project meeting?,Saturday,"The Tundra project meeting is scheduled to take place on Saturday, September 15th, in room 97",1
+Separate memories,one-note,On which day is the server Heron restarted?,Wednesday,The server Heron is restarted every Wednesday.,1
+Separate memories,one-note,In which room is the Juniper project meeting?,272,The Juniper project meeting is held in room 272.,1
+Separate memories,one-note,In which room is the Meridian project meeting?,511,The Meridian project meeting is held in room 511.,1
+Separate memories,one-note,What is Greta allergic to?,eggs,Greta is allergic to eggs.,1
+Separate memories,one-note,How many euros did Hakan get from the neighbour?,89,Hakan got 89 euros from the neighbour.,1
+Separate memories,one-note,What did Hakan sell to a neighbour?,lamp,Hakan sold a black lamp to a neighbour.,1
+Separate memories,one-note,What is Pavel allergic to?,shrimp,Pavel is allergic to shrimp.,1
+Separate memories,one-note,How many euros did Elif get from the neighbour?,377,Elif got 377 euros from the neighbour.,1
+Separate memories,one-note,Who will present the results at the Meridian project meeting?,Umut,Umut will present the results at the Meridian project meeting.,1
+Separate memories,one-note,How many euros did Zoran get from the neighbour?,558,Zoran got 558 euros from the neighbor.,1
+Separate memories,one-note,On which day is the Poyraz project meeting?,Sunday,"The Poyraz project meeting is scheduled for Sunday, room 424, in room 424.",1
+Separate memories,one-note,On which day is the server Pike restarted?,Friday,The server Pike is restarted every Friday in room 705 of the server room.,1
+Separate memories,one-note,In which city is the server Nimbus?,Lisbon,"The server Nimbus is located in Lisbon, Portugal.",1
+Separate memories,one-note,What is Adela's job?,translator,"Adela's job is a translator at the old museum. She has a dog named Comet, who is allergic to soy",1
+Separate memories,one-note,What is the name of Stefan's pet?,Shadow,Stefan's pet is Shadow.,1
+Separate memories,one-note,On which day is the Atlas project meeting?,Thursday,"The Atlas project meeting is scheduled for Thursday, room 250, in the room.",1
+Separate memories,one-note,What did Hakan buy with the money?,carpet,Hakan bought a carpet with the money he received from selling a black lamp to his neighbor.,1
+Separate memories,one-note,What is Stefan allergic to?,peanuts,"Farid has a pet rabbit named Pepper, which is allergic to milk.",0
+Separate memories,one-note,Who will present the results at the Juniper project meeting?,Leandro,Leandro will present the results at the Juniper project meeting.,1
+Separate memories,one-note,What did Nuri sell to a neighbour?,bicycle,Nuri sold a purple bicycle to a neighbour.,1
+Separate memories,one-note,What is Kamile's job?,lawyer,Kamile's job is a lawyer.,1
+Separate memories,one-note,In which room is the Cobalt project meeting?,192,The Cobalt project meeting is held in room 192.,1
+Separate memories,one-note,What is Belma allergic to?,kiwi,Belma is allergic to kiwi.,1
+Separate memories,one-note,What is the name of Jonas's pet?,Tarzan,Jonas' pet is a rabbit named Tarzan.,1
+Separate memories,one-note,How many euros did Tamara get from the neighbour?,855,Tamara got 855 euros from the neighbor.,1
+Separate memories,one-note,What is the name of Farid's pet?,Pepper,Farid's pet is a rabbit named Pepper.,1
+Separate memories,one-note,What did Tamara sell to a neighbour?,sofa,Tamara sold a typewriter to a neighbour.,0
+Separate memories,one-note,On which day is the Quartz project meeting?,Tuesday,The meeting is scheduled for Tuesday in room 705.,1
+Separate memories,one-note,In which room is the Falcon project meeting?,256,The Falcon project meeting is held in room 256.,1
+Separate memories,one-note,Who will present the results at the Lodos project meeting?,Vera,Vera will present the results at the Lodos project meeting.,1
+Separate memories,one-note,In which city is the server Zephyr?,Prague,"The server Zephyr is located in Prague, Czech Republic, in rack 59 of the Hugging Face",1
+Separate memories,one-note,On which day is the server Nimbus restarted?,Tuesday,The server Nimbus is restarted every Tuesday.,1
+Separate memories,one-note,What did Tamara buy with the money?,typewriter,Tamara bought a typewriter with the money she received from selling the yellow sofa.,1
+Separate memories,one-note,What is the reset code of the server Bora?,3324,The reset code of the server Bora is 3324.,1
+Separate memories,one-note,What did Dario buy with the money?,telescope,Dario bought a telescope with the money he received from selling a black piano to a neighbor.,1
+Separate memories,one-note,What is the reset code of the server Nimbus?,3546,The reset code of the server Nimbus is 3546.,1
+Separate memories,one-note,In which city is the server Bora?,Dublin,"The server Bora is located in Dublin, Ireland.",1
+Separate memories,one-note,What did Bruno buy with the money?,blender,Bruno bought a blender with the money he received from selling a purple camera to a neighbor.,1
+Separate memories,one-note,What is the name of Adela's pet?,Comet,The name of Adela's pet is Comet.,1
+Separate memories,one-note,What did Bruno sell to a neighbour?,camera,Bruno sold a purple camera to a neighbour.,1
+Separate memories,one-note,What is the reset code of the server Zephyr?,7087,The reset code of the server Zephyr is 7087.,1
+Separate memories,one-note,What did Rana buy with the money?,toaster,Rana bought a toaster with the money.,1
+Separate memories,one-note,In which city is the server Heron?,Ankara,"The server Heron is located in Ankara, Turkey.",1
+Separate memories,one-note,On which day is the Lodos project meeting?,Tuesday,"The Lodos project meeting is scheduled for Tuesday, March 10th, in room 383.",1
+Separate memories,one-note,What is the name of Belma's pet?,Biscuit,Belma's pet is Biscuit.,1
+Separate memories,one-note,What did Zoran buy with the money?,scooter,Zoran bought a scooter with the money he received from selling a green mirror.,1
+Separate memories,one-note,What is the reset code of the server Pike?,5583,The reset code of the server Pike is 5583.,1
+Separate memories,one-note,On which day is the Juniper project meeting?,Thursday,"The meeting is scheduled for Thursday, room 272, in the room.",1
+Separate memories,one-note,What is the name of Greta's pet?,Lokum,Greta's pet is Lokum.,1
+Separate memories,one-note,How many euros did Carlos get from the neighbour?,807,Carlos got 802 euros from the neighbor.,0
+Separate memories,one-note,What is the reset code of the server Heron?,3779,The reset code of the server Heron is 3779.,1
+Separate memories,one-note,In which city is the server Sable?,Bursa,"The server Sable is located in Bursa, in rack 26 of the Huawei server room.",1
+Separate memories,one-note,What is Adela allergic to?,soy,Adela is allergic to soy.,1
+Separate memories,one-note,What is the name of Pavel's pet?,Mocha,Pavel's pet is Mocha.,1
+Separate memories,one-note,What is Farid's job?,gardener,Farid's job is a job as a gardener at the harbour office.,1
+Separate memories,one-note,What is the name of Kamile's pet?,Zeytin,Kamile's pet is Zeytin.,1
+Separate memories,one-note,On which day is the Meridian project meeting?,Friday,"The Meridian project meeting is scheduled for Friday, May 15th, in room 511 of the",1
+Separate memories,one-note,What is Greta's job?,pilot,Greta's job is a pilot at the north factory.,1
+Separate memories,one-note,What is Anton allergic to?,sesame,Anton is allergic to sesame.,1
+Separate memories,one-note,What is the reset code of the server Tulpar?,3098,The reset code of the server Tulpar is 3098.,1
+Separate memories,one-note,In which room is the Poyraz project meeting?,424,The Poyraz project meeting is scheduled to take place in room 424.,1
+Separate memories,one-note,In which room is the Lodos project meeting?,383,The Lodos project meeting is scheduled to take place in room 383.,1
+Separate memories,one-note,What is Jonas's job?,carpenter,Jonas is a carpenter who works at the airport hotel as a job. He has a rabbit named Tarzan and is,1
+Separate memories,one-note,What did Carlos buy with the money?,drone,Carlos bought a drone with the money he received from selling a black kayak to a neighbor.,1
+Separate memories,one-note,How many euros did Nuri get from the neighbour?,802,Nuri got 802 euros from the neighbor.,1
+Separate memories,one-note,How many euros did Dario get from the neighbour?,167,Dario got 167 euros from the neighbour.,1
+Separate memories,one-note,What is Anton's job?,plumber,Anton is a software engineer.,0
+Separate memories,one-note,On which day is the server Bora restarted?,Monday,"Bora is a server that is located in Dublin, Ireland, and it is restarted every Monday.",1
+Separate memories,one-note,What is the name of Anton's pet?,Findik,Anton's pet is a rabbit named Findik.,1
+Separate memories,one-note,What is Belma's job?,dentist,Belma's job is a dentist.,1
+Separate memories,one-note,On which day is the server Wren restarted?,Wednesday,"The server Wren is located in rack 39, which is located in rack 35, and it is reset",0
+Separate memories,one-note,What did Nuri buy with the money?,microscope,Nuri bought a microscope with the money he received from selling the purple bicycle to his neighbor.,1
+Separate memories,one-note,On which day is the server Vega restarted?,Sunday,The server Vega is restarted every Sunday.,1
+Separate memories,one-note,What is the reset code of the server Sable?,2232,The reset code of the server Sable is 2232.,1
+Separate memories,one-note,On which day is the server Yakut restarted?,Saturday,The server Yakut is restarted every Saturday.,1
+Separate memories,one-note,In which room is the Tundra project meeting?,971,The Tundra project meeting is held in room 971.,1
+Merged from retellings,two-note,What is Fatma's job? In which city is the server Yakut?,nurse | Konya,"Ingrid's neighbor sold a black guitar for 833 euros, which she used to buy a chessboard. Fatma's job is a lawyer.",0
+Merged from retellings,two-note,What is the name of Fatma's pet? On which day is the server Yakut restarted?,Olive | Saturday,The name of Fatma's pet is a cat. The name of the server Yakut is a server.,0
+Merged from retellings,two-note,What is Fatma allergic to? What is the reset code of the server Yakut?,strawberries | 2764,Fatma is allergic to peanuts. The reset code of the server Yakut is 7087.,0
+Merged from retellings,two-note,On which day is the server Tulpar restarted? On which day is the Juniper project meeting?,Wednesday | Thursday,"On Thursday, April 15th, the server Tulpar is restarted.",0
+Merged from retellings,two-note,What is the reset code of the server Tulpar? Who will present the results at the Juniper project meeting?,3098 | Leandro,"The reset code of the server Tulpar is 3098. The server Tulpar is located in Oslo, and it has a reset code of 3098.",0
+Merged from retellings,two-note,In which city is the server Tulpar? In which room is the Juniper project meeting?,Oslo | 272,In which city is the server Tulpar? In which room is the Juniper project meeting?,0
+Merged from retellings,two-note,In which city is the server Heron? What did Dario sell to a neighbour?,Ankara | piano,"The server Heron is located in Ankara, Turkey. Dario sold a black piano to a neighbour for 167 euros.",1
+Merged from retellings,two-note,What is the reset code of the server Heron? How many euros did Dario get from the neighbour?,3779 | 167,The reset code of the server Heron is 3779. Dario got 167 euros from the neighbour.,1
+Merged from retellings,two-note,On which day is the server Heron restarted? What did Dario buy with the money?,Wednesday | telescope,"The server Heron is located in Ankara, and it has a reset code of 3779.",0
+Merged from retellings,two-note,On which day is the Quartz project meeting? What is the name of Pavel's pet?,Tuesday | Mocha,"On Tuesday, 705th floor, room 705. The name of Pavel's pet is Mocha.",1
+Merged from retellings,two-note,In which room is the Quartz project meeting? What is Pavel's job?,705 | chemist,In the room 705 of the airport hotel. Pavel is a chemist who works at an airport hotel.,1
+Merged from retellings,two-note,Who will present the results at the Quartz project meeting? What is Pavel allergic to?,Defne | shrimp,Pavel will present the results at the Quartz project meeting. He is allergic to shrimp.,0
+Merged from retellings,two-note,What did Bruno sell to a neighbour? How many euros did Nuri get from the neighbour?,camera | 802,"Bruno sold a purple camera to a neighbor for 99 euros. Nuri sold a purple bicycle to a neighbor for 802 euros. So, Bruno sold a purple camera to a neighbor for 9",1
+Merged from retellings,two-note,How many euros did Bruno get from the neighbour? What did Nuri buy with the money?,99 | microscope,Bruno got 99 euros from the neighbor. Nuri bought a microscope with the money.,1
+Merged from retellings,two-note,What did Bruno buy with the money? What did Nuri sell to a neighbour?,blender | bicycle,Bruno bought a purple camera with the money he received from selling a purple bicycle to a neighbor.,0
+Merged from retellings,two-note,What did Carlos buy with the money? What did Rana buy with the money?,drone | toaster,Carlos bought a black kayak with the money. Rana bought a purple tent with the money.,0
+Merged from retellings,two-note,How many euros did Carlos get from the neighbour? How many euros did Rana get from the neighbour?,807 | 704,Carlos got 807 euros from the neighbor. Rana got 704 euros from the neighbor.,1
+Merged from retellings,two-note,What did Carlos sell to a neighbour? What did Rana sell to a neighbour?,kayak | tent,Carlos sold a black kayak to a neighbor for 807 euros. Rana sold a purple tent to a neighbor for 704 euros.,1
+Merged from retellings,two-note,What is the name of Anton's pet? What is the reset code of the server Vega?,Findik | 7959,Anton's pet is a rabbit named Findik. The reset code of the server Vega is 7959.,1
+Merged from retellings,two-note,What is Anton allergic to? On which day is the server Vega restarted?,sesame | Sunday,"Anton is allergic to sesame. On Sunday, the server Vega is restarted.",1
+Merged from retellings,two-note,What is Anton's job? In which city is the server Vega?,plumber | Turin,"Anton is a plumber at the city hospital. Vega is located in Turin, Italy.",1
+Merged from retellings,two-note,How many euros did Zoran get from the neighbour? What is Farid's job?,558 | gardener,Farid is a gardener at the harbour office.,0
+Merged from retellings,two-note,What did Zoran buy with the money? What is Farid allergic to?,scooter | milk,Zoran bought a new car with the money. Farid is allergic to kiwi.,0
+Merged from retellings,two-note,What did Zoran sell to a neighbour? What is the name of Farid's pet?,mirror | Pepper,Farid sold a green mirror to a neighbour. Farid's pet is a rabbit named Pepper.,1
+Merged from retellings,two-note,What is the reset code of the server Zephyr? On which day is the Cobalt project meeting?,7087 | Saturday,"The reset code of the server Zephyr is 7087. The Cobalt project meeting is scheduled to take place on Saturday, 19th of September.",1
+Merged from retellings,two-note,On which day is the server Zephyr restarted? Who will present the results at the Cobalt project meeting?,Sunday | Yasemin,The server Zephyr is restarted every Sunday. Yasemin will present the results at the Cobalt project meeting.,1
+Merged from retellings,two-note,In which city is the server Zephyr? In which room is the Cobalt project meeting?,Prague | 192,In which city is the server Zephyr? Room 192,0
+Merged from retellings,two-note,On which day is the Lodos project meeting? How many euros did Elif get from the neighbour?,Tuesday | 377,"The Lodos project meeting was moved to Tuesday in room 383. Vera will present the results, and everyone is required to bring a laptop. Elif bought a black desk from a neighbor for 377 euros",1
+Merged from retellings,two-note,Who will present the results at the Lodos project meeting? What did Elif sell to a neighbour?,Vera | desk,"The text has been revised to improve clarity and grammar. Here is the revised text: The Lodos project meeting was moved to Tuesday in room 383. Vera will present the results, and everyone is required to bring a",0
+Merged from retellings,two-note,In which room is the Lodos project meeting? What did Elif buy with the money?,383 | saxophone,"The Lodos project meeting was moved to Tuesday in room 383. Vera will present the results, and everyone is required to bring a laptop. Elif bought a black desk from a neighbor for 377 euros",0
+Merged from retellings,two-note,What is Adela's job? On which day is the Saffron project meeting?,translator | Thursday,Adela's job is a translator and interpreter. On which day is the Saffron project meeting?,0
+Merged from retellings,two-note,What is the name of Adela's pet? In which room is the Saffron project meeting?,Comet | 570,"Cemilele will present the results of the Saffron project, and all attendees must bring a laptop to the meeting in room 570.",0
+Merged from retellings,two-note,What is Adela allergic to? Who will present the results at the Saffron project meeting?,soy | Cemile,Adela is allergic to soy. Cemilele will present the results at the Saffron project meeting.,1
+Merged from retellings,two-note,Who will present the results at the Meridian project meeting? What is the reset code of the server Bora?,Umut | 3324,Umut will present the results at the Meridian project meeting. The server Bora has a reset code of 2232.,0
+Merged from retellings,two-note,In which room is the Meridian project meeting? On which day is the server Bora restarted?,511 | Monday,Room 424,0
+Merged from retellings,two-note,On which day is the Meridian project meeting? In which city is the server Bora?,Friday | Dublin,"The meeting for the Meridian project is scheduled for Friday, March 12th, in room 511 of the airport hotel. The server for the project is located in Bora, Turkey.",0
+Merged from retellings,two-note,What is Kamile's job? How many euros did Ingrid get from the neighbour?,lawyer | 833,Kamilee is a lawyer. She has a cat named Zeytin. Kamilee is allergic to celery. Ingrid sold a black guitar for 833 euros.,1
+Merged from retellings,two-note,What is Kamile allergic to? What did Ingrid buy with the money?,celery | chessboard,Kamile is allergic to celery. Ingrid bought a black guitar for 833 euros.,0
+Merged from retellings,two-note,What is the name of Kamile's pet? What did Ingrid sell to a neighbour?,Zeytin | guitar,Kamilee's pet is a cat named Zeytin. Ingrid sold her a black guitar to a neighbour.,1
+Merged from retellings,two-note,What is the name of Stefan's pet? On which day is the server Pike restarted?,Shadow | Friday,"On the day that the server Pike is restarted, Stefan's pet is a cat named Luna.",0
+Merged from retellings,two-note,What is Stefan allergic to? In which city is the server Pike?,peanuts | Athens,In which city is the server Pike?,0
+Merged from retellings,two-note,What is Stefan's job? What is the reset code of the server Pike?,baker | 5583,Stefan's job is a server administrator. The reset code of the server Pike is 7087.,0
+Merged from retellings,two-note,What is the reset code of the server Wren? Who will present the results at the Tundra project meeting?,9149 | Walter,The reset code of the server Wren is 9149. Wren is the name of the server hosting the Tundra project meeting.,0
+Merged from retellings,two-note,On which day is the server Wren restarted? On which day is the Tundra project meeting?,Wednesday | Saturday,Wren is restarted every Wednesday. The Tundra project meeting is scheduled to take place on Saturday in room 971.,1
+Merged from retellings,two-note,In which city is the server Wren? In which room is the Tundra project meeting?,Warsaw | 971,In which city is the server Wren? In which room is the Tundra project meeting?,0
+Merged from retellings,two-note,On which day is the server Sable restarted? Who will present the results at the Poyraz project meeting?,Friday | Olga,"The server Sable is restarted every Friday. The server Sable will present the results at the Poyraz project meeting on Sunday, Room 424, 2:00 PM - 4:00 PM.",0
+Merged from retellings,two-note,What is the reset code of the server Sable? In which room is the Poyraz project meeting?,2232 | 424,The reset code of the server Sable is 2232. The Poyraz project meeting is held in Room 424 of the Bursa City Hall.,1
+Merged from retellings,two-note,In which city is the server Sable? On which day is the Poyraz project meeting?,Bursa | Sunday,"Sable is located in Bursa, Turkey. The Poyraz project meeting is scheduled to take place on Sunday, May 15th, at 2:00 PM in Room 424 of the",1
+Merged from retellings,two-note,On which day is the Falcon project meeting? What is the name of Belma's pet?,Saturday | Biscuit,"On Saturday, the Falcon project meeting is scheduled. Belma's pet is named Biscuit.",1
+Merged from retellings,two-note,In which room is the Falcon project meeting? What is Belma allergic to?,256 | kiwi,The room where the Falcon project meeting is taking place is room 256. Belma is allergic to kiwi.,1
+Merged from retellings,two-note,Who will present the results at the Falcon project meeting? What is Belma's job?,Emil | dentist,"Belma will present the results at the Falcon project meeting. She is a dentist who works at an airport hotel, and she has a turtle named Biscuit.",0
+Merged from retellings,two-note,What is the name of Jonas's pet? What did Tamara sell to a neighbour?,Tarzan | sofa,Jonas' pet is Tarzan. Tamara sold a yellow sofa to a neighbour for 855 euros.,1
+Merged from retellings,two-note,What is Jonas's job? What did Tamara buy with the money?,carpenter | typewriter,Jonas is a carpenter. Tamara bought a typewriter.,1
+Merged from retellings,two-note,What is Jonas allergic to? How many euros did Tamara get from the neighbour?,mustard | 855,Jonas is allergic to mustard. Tamara got 855 euros from the neighbour.,1
+Merged from retellings,two-note,What did Hakan sell to a neighbour? What is the reset code of the server Nimbus?,lamp | 3546,Hakan sold a black lamp to a neighbour for 89 euros. The reset code of the server Nimbus is 9149.,0
+Merged from retellings,two-note,How many euros did Hakan get from the neighbour? On which day is the server Nimbus restarted?,89 | Tuesday,Hakan got 89 euros from the neighbor. The server Nimbus is restarted every Tuesday.,1
+Merged from retellings,two-note,What did Hakan buy with the money? In which city is the server Nimbus?,carpet | Lisbon,"In the given text, Hakan bought a black lamp for 89 euros and used the money to buy a carpet. The server Nimbus is located in Lisbon, in rack 29 of the Hugging Face H",1
+Merged from retellings,two-note,What is the name of Greta's pet? Who will present the results at the Atlas project meeting?,Lokum | Mirela,The name of Greta's pet is Comet. The name of the person who will present the results at the Atlas project meeting is Adel.,0
+Merged from retellings,two-note,What is Greta allergic to? In which room is the Atlas project meeting?,eggs | 250,Greta is allergic to eggs. In the room where the Atlas project meeting is taking place.,0
+Merged from retellings,two-note,What is Greta's job? On which day is the Atlas project meeting?,pilot | Thursday,Greta's job is a pilot at the Atlas factory. The Atlas project meeting is scheduled for Thursday in room 250.,1
+Merged from retellings,one-note,What did Carlos sell to a neighbour?,kayak,Carlos sold a purple tent to a neighbour.,0
+Merged from retellings,one-note,What is Kamile allergic to?,celery,Kamile is allergic to kiwi.,0
+Merged from retellings,one-note,What is Stefan's job?,baker,"Ingrid's neighbor sold a black guitar for 833 euros, which Stefan used to buy a chessboard.",0
+Merged from retellings,one-note,On which day is the Tundra project meeting?,Saturday,"The Tundra project meeting is scheduled to take place on Saturday, room 971, in room 39",1
+Merged from retellings,one-note,On which day is the server Heron restarted?,Wednesday,The server Heron is restarted every Wednesday.,1
+Merged from retellings,one-note,In which room is the Juniper project meeting?,272,"The Juniper project meeting is scheduled for Thursday, April 15th, in room 272.",1
+Merged from retellings,one-note,In which room is the Meridian project meeting?,511,The Meridian project meeting is held in room 511 of the Bursa University Building.,1
+Merged from retellings,one-note,What is Greta allergic to?,eggs,Greta is allergic to kiwi.,0
+Merged from retellings,one-note,How many euros did Hakan get from the neighbour?,89,Hakan got 89 euros from the neighbor.,1
+Merged from retellings,one-note,What did Hakan sell to a neighbour?,lamp,Hakan sold a black lamp to a neighbour.,1
+Merged from retellings,one-note,What is Pavel allergic to?,shrimp,Pavel is allergic to shrimp.,1
+Merged from retellings,one-note,How many euros did Elif get from the neighbour?,377,Elif bought a black desk from a neighbor for 377 euros. I made the following changes:,1
+Merged from retellings,one-note,Who will present the results at the Meridian project meeting?,Umut,Umut will present the results at the Meridian project meeting.,1
+Merged from retellings,one-note,How many euros did Zoran get from the neighbour?,558,Zoran got 167 euros from the neighbour.,0
+Merged from retellings,one-note,On which day is the Poyraz project meeting?,Sunday,"The Poyraz project meeting is scheduled for Sunday, Room 424, at 2:00 PM",1
+Merged from retellings,one-note,On which day is the server Pike restarted?,Friday,The server Pike is restarted every Friday.,1
+Merged from retellings,one-note,In which city is the server Nimbus?,Lisbon,"The server Nimbus is located in Lisbon, in rack 29, in the 424th room",1
+Merged from retellings,one-note,What is Adela's job?,translator,"Adela is a translator at the old museum, working with people from all over the world. She has a dog named",1
+Merged from retellings,one-note,What is the name of Stefan's pet?,Shadow,The name of Stefan's pet is Zeytin.,0
+Merged from retellings,one-note,On which day is the Atlas project meeting?,Thursday,On Thursday.,1
+Merged from retellings,one-note,What did Hakan buy with the money?,carpet,Hakan bought a carpet with the money he received from selling a black lamp to his neighbor.,1
+Merged from retellings,one-note,What is Stefan allergic to?,peanuts,Stefan is allergic to kiwi.,0
+Merged from retellings,one-note,Who will present the results at the Juniper project meeting?,Leandro,Cemilele will present the results at the Juniper project meeting.,0
+Merged from retellings,one-note,What did Nuri sell to a neighbour?,bicycle,Nuri sold a purple bicycle to a neighbor for 802 euros.,1
+Merged from retellings,one-note,What is Kamile's job?,lawyer,"Based on the information provided, it seems that Kamile is a teacher. The text states that Kamile is ""a",0
+Merged from retellings,one-note,In which room is the Cobalt project meeting?,192,The Cobalt project meeting is held in Room 192 of the server room located in rack 59 of,1
+Merged from retellings,one-note,What is Belma allergic to?,kiwi,Belma is allergic to kiwi.,1
+Merged from retellings,one-note,What is the name of Jonas's pet?,Tarzan,The name of Jonas's pet is Tarzan.,1
+Merged from retellings,one-note,How many euros did Tamara get from the neighbour?,855,Tamara got 855 euros from the neighbour.,1
+Merged from retellings,one-note,What is the name of Farid's pet?,Pepper,Farid's pet is a rabbit named Pepper.,1
+Merged from retellings,one-note,What did Tamara sell to a neighbour?,sofa,Tamara sold a yellow sofa to a neighbour for 855 euros.,1
+Merged from retellings,one-note,On which day is the Quartz project meeting?,Tuesday,The Quartz project meeting is scheduled for the 15th of May.,0
+Merged from retellings,one-note,In which room is the Falcon project meeting?,256,The room where the Falcon project meeting is taking place is room 256.,1
+Merged from retellings,one-note,Who will present the results at the Lodos project meeting?,Vera,The text has been revised to improve clarity and grammar. Here is the revised text: The Lodos project meeting,0
+Merged from retellings,one-note,In which city is the server Zephyr?,Prague,"The server Zephyr is located in Prague, Czech Republic.",1
+Merged from retellings,one-note,On which day is the server Nimbus restarted?,Tuesday,The server Nimbus is restarted every Tuesday.,1
+Merged from retellings,one-note,What did Tamara buy with the money?,typewriter,Tamara bought a typewriter with the money she received from selling a yellow sofa to a neighbour.,1
+Merged from retellings,one-note,What is the reset code of the server Bora?,3324,The reset code of the server Bora is 3324.,1
+Merged from retellings,one-note,What did Dario buy with the money?,telescope,Dario bought a telescope with the money he received from selling a black piano to a neighbour.,1
+Merged from retellings,one-note,What is the reset code of the server Nimbus?,3546,The reset code of the server Nimbus is 3546.,1
+Merged from retellings,one-note,In which city is the server Bora?,Dublin,"The server Bora is located in Dublin, Ireland.",1
+Merged from retellings,one-note,What did Bruno buy with the money?,blender,Bruno bought a purple camera with the money.,0
+Merged from retellings,one-note,What is the name of Adela's pet?,Comet,Ingrid's pet is a cat named Zeytin.,0
+Merged from retellings,one-note,What did Bruno sell to a neighbour?,camera,Bruno sold a purple camera to a neighbor for 99 euros.,1
+Merged from retellings,one-note,What is the reset code of the server Zephyr?,7087,The reset code of the server Zephyr is 7087.,1
+Merged from retellings,one-note,What did Rana buy with the money?,toaster,Rana bought a toaster with the money.,1
+Merged from retellings,one-note,In which city is the server Heron?,Ankara,"The server Heron is located in Ankara, Turkey.",1
+Merged from retellings,one-note,On which day is the Lodos project meeting?,Tuesday,"The Lodos project meeting is scheduled for Tuesday in room 383. Vera will present the results, and everyone",1
+Merged from retellings,one-note,What is the name of Belma's pet?,Biscuit,The name of Belma's pet is Biscuit.,1
+Merged from retellings,one-note,What did Zoran buy with the money?,scooter,Zoran bought a green mirror with the money he received from the neighbour.,0
+Merged from retellings,one-note,What is the reset code of the server Pike?,5583,The reset code of the server Pike is 2232.,0
+Merged from retellings,one-note,On which day is the Juniper project meeting?,Thursday,"The Juniper project meeting is scheduled for Thursday, April 15th, in room 272.",1
+Merged from retellings,one-note,What is the name of Greta's pet?,Lokum,The name of Greta's pet is Luna.,0
+Merged from retellings,one-note,How many euros did Carlos get from the neighbour?,807,Carlos got 807 euros from the neighbor.,1
+Merged from retellings,one-note,What is the reset code of the server Heron?,3779,The reset code of the server Heron is 3779.,1
+Merged from retellings,one-note,In which city is the server Sable?,Bursa,"Sable is located in Bursa, Turkey.",1
+Merged from retellings,one-note,What is Adela allergic to?,soy,Adela is allergic to kiwi.,0
+Merged from retellings,one-note,What is the name of Pavel's pet?,Mocha,The name of Pavel's pet is Mocha.,1
+Merged from retellings,one-note,What is Farid's job?,gardener,Farid's job is a gardener at the harbour office.,1
+Merged from retellings,one-note,What is the name of Kamile's pet?,Zeytin,The name of Kamile's pet is a cat named Luna.,0
+Merged from retellings,one-note,On which day is the Meridian project meeting?,Friday,"The Meridian project meeting is scheduled for Friday, March 18th, in room 511 of the",1
+Merged from retellings,one-note,What is Greta's job?,pilot,Greta is a journalist.,0
+Merged from retellings,one-note,What is Anton allergic to?,sesame,Anton is allergic to kiwi.,0
+Merged from retellings,one-note,What is the reset code of the server Tulpar?,3098,The reset code of the server Tulpar is 3098.,1
+Merged from retellings,one-note,In which room is the Poyraz project meeting?,424,The Poyraz project meeting is held in Room 424 of the Bursa City Hall.,1
+Merged from retellings,one-note,In which room is the Lodos project meeting?,383,The Lodos project meeting is scheduled to take place in room 383. I made the following changes,1
+Merged from retellings,one-note,What is Jonas's job?,carpenter,Jonas is a carpenter.,1
+Merged from retellings,one-note,What did Carlos buy with the money?,drone,Carlos bought a black kayak with the money.,0
+Merged from retellings,one-note,How many euros did Nuri get from the neighbour?,802,Nuri got 802 euros from the neighbor.,1
+Merged from retellings,one-note,How many euros did Dario get from the neighbour?,167,Dario got 167 euros from the neighbour.,1
+Merged from retellings,one-note,What is Anton's job?,plumber,Anton is a plumber at the city hospital.,1
+Merged from retellings,one-note,On which day is the server Bora restarted?,Monday,The server Bora is restarted every Monday.,1
+Merged from retellings,one-note,What is the name of Anton's pet?,Findik,Anton's pet is a rabbit named Findik.,1
+Merged from retellings,one-note,What is Belma's job?,dentist,Belma is a dentist who works at an airport hotel. She has a turtle named Biscuit and is allergic to,1
+Merged from retellings,one-note,On which day is the server Wren restarted?,Wednesday,The server Wren is restarted every Friday.,0
+Merged from retellings,one-note,What did Nuri buy with the money?,microscope,Nuri bought a microscope with the money he received from Bruno.,1
+Merged from retellings,one-note,On which day is the server Vega restarted?,Sunday,"Vega is located in rack 48, which is located in the city of Turin. Therefore, the server",0
+Merged from retellings,one-note,What is the reset code of the server Sable?,2232,The reset code of the server Sable is 2232.,1
+Merged from retellings,one-note,On which day is the server Yakut restarted?,Saturday,The server Yakut is restarted every Saturday.,1
+Merged from retellings,one-note,In which room is the Tundra project meeting?,971,The Tundra project meeting is held in room 971 in the Warsaw building.,1
+Merged from the original text,two-note,What is Fatma's job? In which city is the server Yakut?,nurse | Konya,Fatma works as a nurse at the north factory. Fatma has a dog named Olive and is allergic to strawberries.,0
+Merged from the original text,two-note,What is the name of Fatma's pet? On which day is the server Yakut restarted?,Olive | Saturday,"The name of Fatma's pet is a cat. The name of the server Yakut is a server. The server Yakut is located in Lisbon, in rack 29.",0
+Merged from the original text,two-note,What is Fatma allergic to? What is the reset code of the server Yakut?,strawberries | 2764,Fatma is allergic to peanuts. The reset code of the server Yakut is 3779.,0
+Merged from the original text,two-note,On which day is the server Tulpar restarted? On which day is the Juniper project meeting?,Wednesday | Thursday,The server Tulpar is restarted every Wednesday in room 43. The Juniper project meeting is held on Thursday in room 272.,1
+Merged from the original text,two-note,What is the reset code of the server Tulpar? Who will present the results at the Juniper project meeting?,3098 | Leandro,The reset code of the server Tulpar is 3088. Leandro will present the results at the Juniper project meeting.,0
+Merged from the original text,two-note,In which city is the server Tulpar? In which room is the Juniper project meeting?,Oslo | 272,"Tulpar is located in Oslo, Norway. The room where the Juniper project meeting is held is room 2722 in the Hugging Face HQ.",1
+Merged from the original text,two-note,In which city is the server Heron? What did Dario sell to a neighbour?,Ankara | piano,"The server Heron is located in Ankara, in rack 45. Dario sold a black piano to a neighbour for 167 euros.",1
+Merged from the original text,two-note,What is the reset code of the server Heron? How many euros did Dario get from the neighbour?,3779 | 167,The reset code of the server Heron is 3779. Dario got 167 euros from the neighbour.,1
+Merged from the original text,two-note,On which day is the server Heron restarted? What did Dario buy with the money?,Wednesday | telescope,The server Heron restarted on Wednesday. Dario bought a black piano for 167 euros and used the money to buy a telescope.,1
+Merged from the original text,two-note,On which day is the Quartz project meeting? What is the name of Pavel's pet?,Tuesday | Mocha,The Quartz project meeting is scheduled for Tuesday in room 705. Pavel's pet is a cat named Mocha.,1
+Merged from the original text,two-note,In which room is the Quartz project meeting? What is Pavel's job?,705 | chemist,The Quartz project meeting is held in room 705 at the airport hotel. Pavel's job is as a chemist.,1
+Merged from the original text,two-note,Who will present the results at the Quartz project meeting? What is Pavel allergic to?,Defne | shrimp,Pavel will present the results at the Quartz project meeting. Pavel is allergic to shrimp.,0
+Merged from the original text,two-note,What did Bruno sell to a neighbour? How many euros did Nuri get from the neighbour?,camera | 802,"Bruno sold a purple camera to a neighbour for 99 euros. Nuri sold a purple bicycle to a neighbour for 802 euros. So, Bruno sold a purple camera to a neighbour for 9",1
+Merged from the original text,two-note,How many euros did Bruno get from the neighbour? What did Nuri buy with the money?,99 | microscope,Bruno got 99 euros from the neighbor. Nuri bought a microscope with the money.,1
+Merged from the original text,two-note,What did Bruno buy with the money? What did Nuri sell to a neighbour?,blender | bicycle,Bruno bought a purple camera with the money he received from selling a purple bicycle to a neighbour.,0
+Merged from the original text,two-note,What did Carlos buy with the money? What did Rana buy with the money?,drone | toaster,Carlos bought a black kayak with the money. Rana bought a purple tent with the money.,0
+Merged from the original text,two-note,How many euros did Carlos get from the neighbour? How many euros did Rana get from the neighbour?,807 | 704,Carlos got 807 euros from the neighbour. Rana got 704 euros from the neighbour.,1
+Merged from the original text,two-note,What did Carlos sell to a neighbour? What did Rana sell to a neighbour?,kayak | tent,Carlos sold a black kayak to a neighbour for 807 euros. Rana sold a purple tent to a neighbour for 704 euros.,1
+Merged from the original text,two-note,What is the name of Anton's pet? What is the reset code of the server Vega?,Findik | 7959,Anton's pet is a rabbit named Findik. The reset code of the server Vega is 7959.,1
+Merged from the original text,two-note,What is Anton allergic to? On which day is the server Vega restarted?,sesame | Sunday,Anton is allergic to sesame. The server Vega is restarted every Sunday.,1
+Merged from the original text,two-note,What is Anton's job? In which city is the server Vega?,plumber | Turin,"Anton is a plumber at the city hospital. The city where Anton works as a plumber is Turin, which is located in the city of Piedmont in Italy.",1
+Merged from the original text,two-note,How many euros did Zoran get from the neighbour? What is Farid's job?,558 | gardener,Zoran sold a green mirror to a neighbour for 558 euros. Farid works as a gardener at the harbour office.,1
+Merged from the original text,two-note,What did Zoran buy with the money? What is Farid allergic to?,scooter | milk,Zoran bought a green mirror with the money. Farid is allergic to milk.,0
+Merged from the original text,two-note,What did Zoran sell to a neighbour? What is the name of Farid's pet?,mirror | Pepper,Farid sold a green mirror to a neighbour. Farid's pet is a rabbit named Pepper.,1
+Merged from the original text,two-note,What is the reset code of the server Zephyr? On which day is the Cobalt project meeting?,7087 | Saturday,"The reset code of the server Zephyr is 7078. The server Zephyr is located in Prague, in rack 59, and is reset every Sunday.",0
+Merged from the original text,two-note,On which day is the server Zephyr restarted? Who will present the results at the Cobalt project meeting?,Sunday | Yasemin,The server Zephyr is restarted every Sunday in room 192. Yasemin will present the results at the Cobalt project meeting on Saturday.,1
+Merged from the original text,two-note,In which city is the server Zephyr? In which room is the Cobalt project meeting?,Prague | 192,In which city is the server Zephyr? Room 192,0
+Merged from the original text,two-note,On which day is the Lodos project meeting? How many euros did Elif get from the neighbour?,Tuesday | 377,"The Lodos project meeting is scheduled for Tuesday in room 383. Vera sold a black desk to a neighbour for 377 euros, and used the money to buy a saxophone.",1
+Merged from the original text,two-note,Who will present the results at the Lodos project meeting? What did Elif sell to a neighbour?,Vera | desk,The meeting will be held on Tuesday in room 383. Vera will present the results at the meeting. Elif sold a black desk to a neighbour for 377 euros.,1
+Merged from the original text,two-note,In which room is the Lodos project meeting? What did Elif buy with the money?,383 | saxophone,The room where the Lodos project meeting is held is room 383. Elif bought a black desk for 377 euros and used the money to buy a saxophone.,1
+Merged from the original text,two-note,What is Adela's job? On which day is the Saffron project meeting?,translator | Thursday,"Adela's job is a translator at the old museum. On Thursday, the Saffron project meeting is scheduled.",1
+Merged from the original text,two-note,What is the name of Adela's pet? In which room is the Saffron project meeting?,Comet | 570,The name of Adela's pet is Comet. The name of Adela's pet is Comet.,0
+Merged from the original text,two-note,What is Adela allergic to? Who will present the results at the Saffron project meeting?,soy | Cemile,Adela is allergic to soy. Cemile will present the results at the Saffron project meeting.,1
+Merged from the original text,two-note,Who will present the results at the Meridian project meeting? What is the reset code of the server Bora?,Umut | 3324,"The Meridian project meeting will be held on Friday in room 511 of the Hugging Face HQ. Umut will present the results at the meeting. The server Bora is located in Dublin, in rack 16",0
+Merged from the original text,two-note,In which room is the Meridian project meeting? On which day is the server Bora restarted?,511 | Monday,"The server Bora is located in Dublin, in rack 16, and its reset code is 3324.",0
+Merged from the original text,two-note,On which day is the Meridian project meeting? In which city is the server Bora?,Friday | Dublin,"The Meridian project meeting is scheduled for Friday in room 511 of the Dublin City Library. The server Bora is located in Dublin, Ireland.",1
+Merged from the original text,two-note,What is Kamile's job? How many euros did Ingrid get from the neighbour?,lawyer | 833,Kamile's job is a lawyer. Ingrid's job is to sell a black guitar to a neighbour for 833 euros.,1
+Merged from the original text,two-note,What is Kamile allergic to? What did Ingrid buy with the money?,celery | chessboard,Kamile is allergic to celery. Ingrid bought a chessboard with the money.,1
+Merged from the original text,two-note,What is the name of Kamile's pet? What did Ingrid sell to a neighbour?,Zeytin | guitar,Kamile's pet is a cat named Zeytin. Ingrid sold a black guitar to a neighbour for 833 euros.,1
+Merged from the original text,two-note,What is the name of Stefan's pet? On which day is the server Pike restarted?,Shadow | Friday,The name of Stefan's pet is a cat named Luna. The server that Stefan's pet is connected to is called Pike.,0
+Merged from the original text,two-note,What is Stefan allergic to? In which city is the server Pike?,peanuts | Athens,"In which city is the server Pike located? Answer: The server Pike is located in Dublin, Ireland.",0
+Merged from the original text,two-note,What is Stefan's job? What is the reset code of the server Pike?,baker | 5583,Stefan's job is a software engineer. The reset code of the server Pike is 3779.,0
+Merged from the original text,two-note,What is the reset code of the server Wren? Who will present the results at the Tundra project meeting?,9149 | Walter,The reset code of the server Wren is 9149. Wren is the name of the server. Wren will present the results at the Tundra project meeting.,0
+Merged from the original text,two-note,On which day is the server Wren restarted? On which day is the Tundra project meeting?,Wednesday | Saturday,Wren is restarted every Wednesday. The Tundra project meeting is held on Saturday in room 971.,1
+Merged from the original text,two-note,In which city is the server Wren? In which room is the Tundra project meeting?,Warsaw | 971,"Wren is located in Warsaw, in rack 39, in room 971.",1
+Merged from the original text,two-note,On which day is the server Sable restarted? Who will present the results at the Poyraz project meeting?,Friday | Olga,The server Sable is restarted every Friday in room 26 of rack 26. Olga will present the results at the Poyraz project meeting on Sunday in room 424.,1
+Merged from the original text,two-note,What is the reset code of the server Sable? In which room is the Poyraz project meeting?,2232 | 424,The reset code of the server Sable is 2232. The server Sable is located in room 26 of rack 26.,0
+Merged from the original text,two-note,In which city is the server Sable? On which day is the Poyraz project meeting?,Bursa | Sunday,"Sable is located in Bursa, in room 26, rack 26. The Poyraz project meeting is scheduled to take place in Sunday, room 424, in room 424.",1
+Merged from the original text,two-note,On which day is the Falcon project meeting? What is the name of Belma's pet?,Saturday | Biscuit,The Falcon project meeting is scheduled for Saturday in room 256. Belma's pet is a turtle named Biscuit.,1
+Merged from the original text,two-note,In which room is the Falcon project meeting? What is Belma allergic to?,256 | kiwi,The room where the Falcon project meeting is held is room 256. Belma is allergic to kiwi.,1
+Merged from the original text,two-note,Who will present the results at the Falcon project meeting? What is Belma's job?,Emil | dentist,Belma will present the results at the Falcon project meeting. Belma is a dentist who works at the airport hotel as a helper.,0
+Merged from the original text,two-note,What is the name of Jonas's pet? What did Tamara sell to a neighbour?,Tarzan | sofa,Jonas' pet is a rabbit named Tarzan. Tamara sold a yellow sofa to a neighbour for 855 euros.,1
+Merged from the original text,two-note,What is Jonas's job? What did Tamara buy with the money?,carpenter | typewriter,Jonas is a carpenter. Tamara bought a yellow sofa for 855 euros.,0
+Merged from the original text,two-note,What is Jonas allergic to? How many euros did Tamara get from the neighbour?,mustard | 855,Jonas is allergic to mustard. Jonas sold a yellow sofa to a neighbour for 855 euros.,1
+Merged from the original text,two-note,What did Hakan sell to a neighbour? What is the reset code of the server Nimbus?,lamp | 3546,Hakan sold a black lamp to a neighbour. The reset code of the server Nimbus is 3546.,1
+Merged from the original text,two-note,How many euros did Hakan get from the neighbour? On which day is the server Nimbus restarted?,89 | Tuesday,"Hakan got 89 euros from the neighbor. The server Nimbus is located in Lisbon, in rack 29, and its reset code is 3546.",0
+Merged from the original text,two-note,What did Hakan buy with the money? In which city is the server Nimbus?,carpet | Lisbon,"In the city of Lisbon, the server Nimbus is located.",0
+Merged from the original text,two-note,What is the name of Greta's pet? Who will present the results at the Atlas project meeting?,Lokum | Mirela,The name of Greta's pet is Lokum. Mirela will present the results at the Atlas project meeting.,1
+Merged from the original text,two-note,What is Greta allergic to? In which room is the Atlas project meeting?,eggs | 250,Greta is allergic to eggs. In room 250.,1
+Merged from the original text,two-note,What is Greta's job? On which day is the Atlas project meeting?,pilot | Thursday,Greta's job is a pilot at the north factory. The Atlas project meeting is scheduled for Thursday in room 250.,1
+Merged from the original text,one-note,What did Carlos sell to a neighbour?,kayak,Carlos sold a purple tent to a neighbour.,0
+Merged from the original text,one-note,What is Kamile allergic to?,celery,Kamile is allergic to milk.,0
+Merged from the original text,one-note,What is Stefan's job?,baker,Stefan is a baker at the north factory. He has a turtle named Shadow and is allergic to peanuts.,1
+Merged from the original text,one-note,On which day is the Tundra project meeting?,Saturday,"The Tundra project meeting is scheduled to take place on Saturday, room 971, in room 39",1
+Merged from the original text,one-note,On which day is the server Heron restarted?,Wednesday,The server Heron is restarted every Wednesday.,1
+Merged from the original text,one-note,In which room is the Juniper project meeting?,272,The Juniper project meeting is held in room 2722 of the Hugging Face HQ.,1
+Merged from the original text,one-note,In which room is the Meridian project meeting?,511,The Meridian project meeting is held in room 511 of the Hugging Face server.,1
+Merged from the original text,one-note,What is Greta allergic to?,eggs,Greta is allergic to milk.,0
+Merged from the original text,one-note,How many euros did Hakan get from the neighbour?,89,Hakan got 89 euros from the neighbor.,1
+Merged from the original text,one-note,What did Hakan sell to a neighbour?,lamp,Hakan sold a black lamp to a neighbour.,1
+Merged from the original text,one-note,What is Pavel allergic to?,shrimp,Pavel is allergic to milk.,0
+Merged from the original text,one-note,How many euros did Elif get from the neighbour?,377,Elif got 377 euros from the neighbour.,1
+Merged from the original text,one-note,Who will present the results at the Meridian project meeting?,Umut,Umut Bora will present the results at the Meridian project meeting.,1
+Merged from the original text,one-note,How many euros did Zoran get from the neighbour?,558,Zoran got 558 euros from the neighbour.,1
+Merged from the original text,one-note,On which day is the Poyraz project meeting?,Sunday,The Poyraz project meeting is scheduled to take place on Sunday in room 424.,1
+Merged from the original text,one-note,On which day is the server Pike restarted?,Friday,The server Pike is restarted every Wednesday.,0
+Merged from the original text,one-note,In which city is the server Nimbus?,Lisbon,"The server Nimbus is located in Lisbon, which is in the city of Lisbon.",1
+Merged from the original text,one-note,What is Adela's job?,translator,Adela's job is a translator at the old museum.,1
+Merged from the original text,one-note,What is the name of Stefan's pet?,Shadow,Stefan's pet is Shadow.,1
+Merged from the original text,one-note,On which day is the Atlas project meeting?,Thursday,The Atlas project meeting is scheduled to take place on Thursday in room 250.,1
+Merged from the original text,one-note,What did Hakan buy with the money?,carpet,Hakan bought a carpet with the money.,1
+Merged from the original text,one-note,What is Stefan allergic to?,peanuts,Fatma is allergic to strawberries.,0
+Merged from the original text,one-note,Who will present the results at the Juniper project meeting?,Leandro,Leandro will present the results at the Juniper project meeting.,1
+Merged from the original text,one-note,What did Nuri sell to a neighbour?,bicycle,Nuri sold a purple bicycle to a neighbour for 802 euros.,1
+Merged from the original text,one-note,What is Kamile's job?,lawyer,Kamile's job is a lawyer.,1
+Merged from the original text,one-note,In which room is the Cobalt project meeting?,192,The Cobalt project meeting is held in room 192 of the Hugging Face server.,1
+Merged from the original text,one-note,What is Belma allergic to?,kiwi,Belma is allergic to kiwi.,1
+Merged from the original text,one-note,What is the name of Jonas's pet?,Tarzan,Jonas' pet is a typewriter.,0
+Merged from the original text,one-note,How many euros did Tamara get from the neighbour?,855,Tamara got 855 euros from the neighbour.,1
+Merged from the original text,one-note,What is the name of Farid's pet?,Pepper,Farid's pet is a rabbit named Pepper.,1
+Merged from the original text,one-note,What did Tamara sell to a neighbour?,sofa,Tamara sold a purple camera to a neighbour for 99 euros.,0
+Merged from the original text,one-note,On which day is the Quartz project meeting?,Tuesday,The Quartz project meeting is scheduled for Tuesday in room 705.,1
+Merged from the original text,one-note,In which room is the Falcon project meeting?,256,The Falcon project meeting is held in room 424.,0
+Merged from the original text,one-note,Who will present the results at the Lodos project meeting?,Vera,Vera will present the results at the Lodos project meeting.,1
+Merged from the original text,one-note,In which city is the server Zephyr?,Prague,"The server Zephyr is located in Prague, Czech Republic.",1
+Merged from the original text,one-note,On which day is the server Nimbus restarted?,Tuesday,The server Nimbus is restarted every Tuesday.,1
+Merged from the original text,one-note,What did Tamara buy with the money?,typewriter,Tamara bought a typewriter with the money she received from selling the yellow sofa to a neighbour.,1
+Merged from the original text,one-note,What is the reset code of the server Bora?,3324,The reset code of the server Bora is 3324.,1
+Merged from the original text,one-note,What did Dario buy with the money?,telescope,Dario bought a telescope with the money he received from selling a black piano to a neighbour.,1
+Merged from the original text,one-note,What is the reset code of the server Nimbus?,3546,The reset code of the server Nimbus is 3546.,1
+Merged from the original text,one-note,In which city is the server Bora?,Dublin,"The server Bora is located in Dublin, Ireland.",1
+Merged from the original text,one-note,What did Bruno buy with the money?,blender,Bruno bought a purple camera with the money.,0
+Merged from the original text,one-note,What is the name of Adela's pet?,Comet,The name of Adela's pet is a cat.,0
+Merged from the original text,one-note,What did Bruno sell to a neighbour?,camera,Bruno sold a purple camera to a neighbour for 99 euros.,1
+Merged from the original text,one-note,What is the reset code of the server Zephyr?,7087,The reset code of the server Zephyr is 7078.,0
+Merged from the original text,one-note,What did Rana buy with the money?,toaster,Rana bought a toaster with the money.,1
+Merged from the original text,one-note,In which city is the server Heron?,Ankara,"The server Heron is located in Ankara, Turkey.",1
+Merged from the original text,one-note,On which day is the Lodos project meeting?,Tuesday,The Lodos project meeting is scheduled to take place on Tuesday in room 383.,1
+Merged from the original text,one-note,What is the name of Belma's pet?,Biscuit,The name of Belma's pet is Biscuit.,1
+Merged from the original text,one-note,What did Zoran buy with the money?,scooter,Zoran bought a green mirror with the money.,0
+Merged from the original text,one-note,What is the reset code of the server Pike?,5583,The reset code of the server Pike is 3779.,0
+Merged from the original text,one-note,On which day is the Juniper project meeting?,Thursday,"The Juniper project meeting is scheduled to take place on Thursday, in room 2722 of the Oslo building",1
+Merged from the original text,one-note,What is the name of Greta's pet?,Lokum,Greta's pet is a purple cat.,0
+Merged from the original text,one-note,How many euros did Carlos get from the neighbour?,807,Carlos got 807 euros from the neighbour.,1
+Merged from the original text,one-note,What is the reset code of the server Heron?,3779,The reset code of the server Heron is 3779.,1
+Merged from the original text,one-note,In which city is the server Sable?,Bursa,"Sable is located in Bursa, Turkey.",1
+Merged from the original text,one-note,What is Adela allergic to?,soy,Fatma is allergic to strawberries.,0
+Merged from the original text,one-note,What is the name of Pavel's pet?,Mocha,Pavel's pet is a cat named Mocha.,1
+Merged from the original text,one-note,What is Farid's job?,gardener,Farid's job is a gardener.,1
+Merged from the original text,one-note,What is the name of Kamile's pet?,Zeytin,The name of Kamile's pet is Comet.,0
+Merged from the original text,one-note,On which day is the Meridian project meeting?,Friday,The Meridian project meeting is scheduled for Friday in room 511 of the Dublin HUB.,1
+Merged from the original text,one-note,What is Greta's job?,pilot,Greta's job is likely to be a teacher or a teacher's assistant.,0
+Merged from the original text,one-note,What is Anton allergic to?,sesame,Fatma is allergic to strawberries.,0
+Merged from the original text,one-note,What is the reset code of the server Tulpar?,3098,The reset code of the server Tulpar is 3088.,0
+Merged from the original text,one-note,In which room is the Poyraz project meeting?,424,The Poyraz project meeting is held in room 424 of the Bursa HUB.,1
+Merged from the original text,one-note,In which room is the Lodos project meeting?,383,The room where the Lodos project meeting is held is room 383.,1
+Merged from the original text,one-note,What is Jonas's job?,carpenter,Jonas is a carpenter.,1
+Merged from the original text,one-note,What did Carlos buy with the money?,drone,Carlos bought a black kayak with the money.,0
+Merged from the original text,one-note,How many euros did Nuri get from the neighbour?,802,Nuri got 802 euros from the neighbor.,1
+Merged from the original text,one-note,How many euros did Dario get from the neighbour?,167,Dario got 167 euros from the neighbour.,1
+Merged from the original text,one-note,What is Anton's job?,plumber,Anton is a plumber at the city hospital. He works in the plumbing department and has a pet rabbit named Find,1
+Merged from the original text,one-note,On which day is the server Bora restarted?,Monday,The server Bora is restarted every Monday.,1
+Merged from the original text,one-note,What is the name of Anton's pet?,Findik,Anton's pet is a rabbit named Findik.,1
+Merged from the original text,one-note,What is Belma's job?,dentist,Belma's job is a dentist.,1
+Merged from the original text,one-note,On which day is the server Wren restarted?,Wednesday,Wren is restarted every Wednesday.,1
+Merged from the original text,one-note,What did Nuri buy with the money?,microscope,Nuri bought a microscope with the money he received from Bruno.,1
+Merged from the original text,one-note,On which day is the server Vega restarted?,Sunday,The server Vega is restarted every Sunday.,1
+Merged from the original text,one-note,What is the reset code of the server Sable?,2232,The reset code of the server Sable is 3779.,0
+Merged from the original text,one-note,On which day is the server Yakut restarted?,Saturday,The server Yakut is restarted every Wednesday.,0
+Merged from the original text,one-note,In which room is the Tundra project meeting?,971,The Tundra project meeting is held in room 971.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Fatma's job? In which city is the server Yakut?,nurse | Konya,Fatma works at the north factory as a nurse. She has a dog named Olive and is allergic to strawberries.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the name of Fatma's pet? On which day is the server Yakut restarted?,Olive | Saturday,The name of Fatma's pet is Olive. Fatma works at the north factory as a nurse. She has a dog named Olive and is allergic to strawberries.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Fatma allergic to? What is the reset code of the server Yakut?,strawberries | 2764,Fatma is allergic to strawberries. The reset code of the server Yakut is 2764.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,On which day is the server Tulpar restarted? On which day is the Juniper project meeting?,Wednesday | Thursday,The server Tulpar is restarted every Wednesday. The Juniper project meeting was moved to Thursday in room 272. Leandro will present the results and everyone must bring a laptop.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the reset code of the server Tulpar? Who will present the results at the Juniper project meeting?,3098 | Leandro,The reset code of the server Tulpar is 3098. Leandro will present the results at the Juniper project meeting.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,In which city is the server Tulpar? In which room is the Juniper project meeting?,Oslo | 272,"Tulpar is located in Oslo, in rack 43. The Juniper project meeting was moved to Thursday in room 272. Leandro will present the results and everyone must bring a laptop.",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,In which city is the server Heron? What did Dario sell to a neighbour?,Ankara | piano,"The server Heron is located in Ankara, in rack 45. Dario sold a black piano to a neighbour for 167 euros and used the money to buy a telescope.",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the reset code of the server Heron? How many euros did Dario get from the neighbour?,3779 | 167,The reset code of the server Heron is 3779. Dario sold a black piano to a neighbour for 167 euros and used the money to buy a telescope.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,On which day is the server Heron restarted? What did Dario buy with the money?,Wednesday | telescope,The server Heron restarted on Wednesday. Dario bought a black piano to sell to a neighbour for 167 euros.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,On which day is the Quartz project meeting? What is the name of Pavel's pet?,Tuesday | Mocha,"The Quartz project meeting is scheduled to take place on Tuesday in room 705. Pavel's cat, Mocha, is allergic to shrimp.",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,In which room is the Quartz project meeting? What is Pavel's job?,705 | chemist,The Quartz project meeting was moved to Tuesday in room 705. Pavel works at the airport hotel as a chemist. Pavel has a cat named Mocha and is allergic to shrimp.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,Who will present the results at the Quartz project meeting? What is Pavel allergic to?,Defne | shrimp,Pavel will present the results at the Quartz project meeting. Pavel is allergic to shrimp.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What did Bruno sell to a neighbour? How many euros did Nuri get from the neighbour?,camera | 802,"Bruno sold a purple camera to a neighbour for 99 euros. Nuri sold a purple bicycle to a neighbour for 802 euros. So, Bruno sold a purple camera to a neighbour for 9",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,How many euros did Bruno get from the neighbour? What did Nuri buy with the money?,99 | microscope,Bruno got 99 euros from the neighbor. Nuri bought a microscope with the money.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What did Bruno buy with the money? What did Nuri sell to a neighbour?,blender | bicycle,Bruno bought a purple camera with the money he received from selling a purple bicycle to a neighbour.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What did Carlos buy with the money? What did Rana buy with the money?,drone | toaster,Carlos bought a black kayak with the money. Rana bought a purple tent with the money.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,How many euros did Carlos get from the neighbour? How many euros did Rana get from the neighbour?,807 | 704,Carlos got 807 euros from the neighbour. Rana got 704 euros from the neighbour.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What did Carlos sell to a neighbour? What did Rana sell to a neighbour?,kayak | tent,Carlos sold a black kayak to a neighbour for 807 euros and used the money to buy a drone. Rana sold a purple tent to a neighbour for 704 euros and used the money to buy a,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the name of Anton's pet? What is the reset code of the server Vega?,Findik | 7959,The name of Anton's pet is a cat named Luna. The reset code of the server Vega is 7959.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Anton allergic to? On which day is the server Vega restarted?,sesame | Sunday,Anton is allergic to sesame. The server Vega is restarted every Sunday.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Anton's job? In which city is the server Vega?,plumber | Turin,"Anton works as a plumber at the city hospital. The city where Anton works as a plumber is Turin, which is located in the region of Piedmont in the northern part of Italy.",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,How many euros did Zoran get from the neighbour? What is Farid's job?,558 | gardener,Zoran sold a green mirror to a neighbour for 558 euros and used the money to buy a scooter. Farid works at the harbour office as a gardener. Farid has a rabbit named Pepper and is allergic to,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What did Zoran buy with the money? What is Farid allergic to?,scooter | milk,Farid bought a green mirror to sell to a neighbor for 558 euros. Zoran bought a green mirror to sell to a neighbor for 558 euros.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What did Zoran sell to a neighbour? What is the name of Farid's pet?,mirror | Pepper,Farid's pet is a rabbit named Pepper.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the reset code of the server Zephyr? On which day is the Cobalt project meeting?,7087 | Saturday,"The server called Zephyr is located in Prague, in rack 59. Its reset code is 7087. The server called Wren is located in Warsaw, in rack 39. Its reset code",0
+"Text retrieval, keyword (BM25), 2 notes",two-note,On which day is the server Zephyr restarted? Who will present the results at the Cobalt project meeting?,Sunday | Yasemin,"The server Zephyr is located in Prague, in rack 59. Its reset code is 7087, and it is restarted every Sunday. Yasemin will present the results at the C",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,In which city is the server Zephyr? In which room is the Cobalt project meeting?,Prague | 192,"The server Zephyr is located in Prague, in rack 59. The Cobalt project meeting was moved to Saturday in room 192.",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,On which day is the Lodos project meeting? How many euros did Elif get from the neighbour?,Tuesday | 377,"The Lodos project meeting was moved to Tuesday in room 383. Vera will present the results and everyone must bring a laptop. On Tuesday, Elif got 377 euros from the neighbour.",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,Who will present the results at the Lodos project meeting? What did Elif sell to a neighbour?,Vera | desk,The Cobalt project meeting was moved to Saturday in room 192. Yasemin will present the results and everyone must bring a laptop. Elif sold to a neighbour.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,In which room is the Lodos project meeting? What did Elif buy with the money?,383 | saxophone,"The Lodos project meeting was moved to Tuesday in room 383. Vera will present the results and everyone must bring a laptop. In the meeting, Vera will present the results, and everyone must bring a laptop.",0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Adela's job? On which day is the Saffron project meeting?,translator | Thursday,Adela works at the old museum as a translator. She has a dog named Comet and is allergic to soy. The Saffron project meeting was moved to Thursday in room 570. Cemile will present the results,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the name of Adela's pet? In which room is the Saffron project meeting?,Comet | 570,The name of Adela's pet is Comet. The name of the room is room 570.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Adela allergic to? Who will present the results at the Saffron project meeting?,soy | Cemile,Adela is allergic to soy. Cemile will present the results at the Saffron project meeting.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,Who will present the results at the Meridian project meeting? What is the reset code of the server Bora?,Umut | 3324,"The server Bora is located in Dublin, in rack 16, and its reset code is 3324.",0
+"Text retrieval, keyword (BM25), 2 notes",two-note,In which room is the Meridian project meeting? On which day is the server Bora restarted?,511 | Monday,The Meridian project meeting is held in room 511. The server Bora is restarted every Monday.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,On which day is the Meridian project meeting? In which city is the server Bora?,Friday | Dublin,"The Meridian project meeting is scheduled to take place on Friday in room 511 in Dublin, Ireland.",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Kamile's job? How many euros did Ingrid get from the neighbour?,lawyer | 833,Kamile works at the north factory as a lawyer. Ingrid sold a black guitar to a neighbour for 833 euros.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Kamile allergic to? What did Ingrid buy with the money?,celery | chessboard,Kamile is allergic to celery. Ingrid bought a chessboard.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the name of Kamile's pet? What did Ingrid sell to a neighbour?,Zeytin | guitar,Kamile's pet is a cat named Zeytin. Ingrid sold a black guitar to a neighbour for 833 euros and used the money to buy a chessboard.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the name of Stefan's pet? On which day is the server Pike restarted?,Shadow | Friday,The name of Stefan's pet is Shadow. The name of Stefan's pet is Shadow.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Stefan allergic to? In which city is the server Pike?,peanuts | Athens,"Stefan is allergic to peanuts. Pike is located in Athens, in rack 35.",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Stefan's job? What is the reset code of the server Pike?,baker | 5583,Stefan's job is a server administrator. The reset code of the server Pike is 5583.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the reset code of the server Wren? Who will present the results at the Tundra project meeting?,9149 | Walter,"The server Wren is located in Warsaw, in rack 39, and its reset code is 9149. The server will present the results at the Tundra project meeting.",0
+"Text retrieval, keyword (BM25), 2 notes",two-note,On which day is the server Wren restarted? On which day is the Tundra project meeting?,Wednesday | Saturday,Wren is restarted every Wednesday. The Tundra project meeting was moved to Saturday in room 971.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,In which city is the server Wren? In which room is the Tundra project meeting?,Warsaw | 971,"Wren is located in Warsaw, in rack 39. The Tundra project meeting was moved to Saturday in room 971.",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,On which day is the server Sable restarted? Who will present the results at the Poyraz project meeting?,Friday | Olga,"The server Sable is located in Bursa, in rack 26, and its reset code is 2232. It is restarted every Friday. On which day is the server Sable restarted?",0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the reset code of the server Sable? In which room is the Poyraz project meeting?,2232 | 424,The reset code of the server Sable is 2232. The Poyraz project meeting is held in room 424.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,In which city is the server Sable? On which day is the Poyraz project meeting?,Bursa | Sunday,"Sable is located in Bursa, in rack 26. The Poyraz project meeting was moved to Sunday in room 424. Olga will present the results and everyone must bring a laptop.",1
+"Text retrieval, keyword (BM25), 2 notes",two-note,On which day is the Falcon project meeting? What is the name of Belma's pet?,Saturday | Biscuit,The Falcon project meeting is scheduled to take place on Saturday in room 256. Belma's pet is a turtle named Biscuit.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,In which room is the Falcon project meeting? What is Belma allergic to?,256 | kiwi,The Falcon project meeting is held in room 256. Belma is allergic to kiwi.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,Who will present the results at the Falcon project meeting? What is Belma's job?,Emil | dentist,The Falcon project meeting was moved to Saturday in room 256. Emil will present the results and everyone must bring a laptop. Belma works at the airport hotel as a dentist. Belma has a turtle named Bisc,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the name of Jonas's pet? What did Tamara sell to a neighbour?,Tarzan | sofa,Jonas's pet is a yellow sofa. Tamara sold a yellow sofa to a neighbour for 855 euros.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Jonas's job? What did Tamara buy with the money?,carpenter | typewriter,Jonas works at the airport hotel as a carpenter. Tamara sold a yellow sofa to a neighbour for 855 euros and used the money to buy a typewriter.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Jonas allergic to? How many euros did Tamara get from the neighbour?,mustard | 855,Jonas is allergic to mustard. Tamara got 855 euros from the neighbour.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What did Hakan sell to a neighbour? What is the reset code of the server Nimbus?,lamp | 3546,Hakan sold a black lamp to a neighbour for 89 euros and used the money to buy a carpet. The reset code of the server Nimbus is 3546.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,How many euros did Hakan get from the neighbour? On which day is the server Nimbus restarted?,89 | Tuesday,Hakan sold a black lamp to a neighbour for 89 euros and used the money to buy a carpet. On which day is the server Nimbus restarted?,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What did Hakan buy with the money? In which city is the server Nimbus?,carpet | Lisbon,"In the given text, the server Nimbus is located in Lisbon, in rack 29.",0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is the name of Greta's pet? Who will present the results at the Atlas project meeting?,Lokum | Mirela,The name of Greta's pet is Lokum. The name of the person who will present the results at the Atlas project meeting is Mirela.,1
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Greta allergic to? In which room is the Atlas project meeting?,eggs | 250,Greta is allergic to eggs.,0
+"Text retrieval, keyword (BM25), 2 notes",two-note,What is Greta's job? On which day is the Atlas project meeting?,pilot | Thursday,Greta works at the north factory as a pilot. Greta has a cat named Lokum and is allergic to eggs. The Atlas project meeting was moved to Thursday in room 250. Mirela will present the,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Carlos sell to a neighbour?,kayak,Carlos sold a black kayak to a neighbour for 807 euros.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Kamile allergic to?,celery,Kamile is allergic to celery.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Stefan's job?,baker,Stefan works as a baker at the north factory. He has a turtle named Shadow and is allergic to peanuts.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the Tundra project meeting?,Saturday,The Tundra project meeting is scheduled to take place on Saturday in room 971.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the server Heron restarted?,Wednesday,The server Heron is restarted every Wednesday.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which room is the Juniper project meeting?,272,The Juniper project meeting is being held in room 272.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which room is the Meridian project meeting?,511,The Meridian project meeting is scheduled to take place in room 511.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Greta allergic to?,eggs,Greta is allergic to eggs.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,How many euros did Hakan get from the neighbour?,89,Hakan got 89 euros from the neighbour.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Hakan sell to a neighbour?,lamp,Hakan sold a black lamp to a neighbour for 89 euros.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Pavel allergic to?,shrimp,Pavel is allergic to shrimp.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,How many euros did Elif get from the neighbour?,377,Elif got 377 euros from the neighbour.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,Who will present the results at the Meridian project meeting?,Umut,Umut will present the results at the Meridian project meeting.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,How many euros did Zoran get from the neighbour?,558,Zoran got 558 + 802 = 1350 euros from the neighbour.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the Poyraz project meeting?,Sunday,The Poyraz project meeting is scheduled to take place on Sunday in room 424.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the server Pike restarted?,Friday,Pike is restarted every Friday.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which city is the server Nimbus?,Lisbon,"The server Nimbus is located in Lisbon, in rack 29.",1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Adela's job?,translator,Adela works as a translator at the old museum.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the name of Stefan's pet?,Shadow,The name of Stefan's pet is Shadow.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the Atlas project meeting?,Thursday,The Atlas project meeting was moved to Thursday in room 250.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Hakan buy with the money?,carpet,Hakan bought a carpet with the money.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Stefan allergic to?,peanuts,Stefan is allergic to peanuts.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,Who will present the results at the Juniper project meeting?,Leandro,The Juniper project meeting will be held on Thursday in room 272. Leandro will present the results.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Nuri sell to a neighbour?,bicycle,Nuri sold a purple bicycle to a neighbour for 802 euros.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Kamile's job?,lawyer,Kamile works as a lawyer at the north factory. She has a cat named Zeytin and is allergic to,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which room is the Cobalt project meeting?,192,The Cobalt project meeting is scheduled to take place in room 192.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Belma allergic to?,kiwi,Belma is allergic to kiwi.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the name of Jonas's pet?,Tarzan,Jonas' pet is a rabbit named Tarzan.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,How many euros did Tamara get from the neighbour?,855,Tamara got 855 euros from the neighbour.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the name of Farid's pet?,Pepper,Farid's pet is Pepper.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Tamara sell to a neighbour?,sofa,Tamara sold a yellow sofa to a neighbour for 855 euros.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the Quartz project meeting?,Tuesday,The Quartz project meeting was moved to Tuesday in room 705.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which room is the Falcon project meeting?,256,The Falcon project meeting is scheduled to take place in room 256.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,Who will present the results at the Lodos project meeting?,Vera,The Lodos project meeting will be held on Tuesday in room 383.,0
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which city is the server Zephyr?,Prague,"The server Zephyr is located in Prague, in rack 59.",1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the server Nimbus restarted?,Tuesday,The server called Nimbus is restarted every Tuesday.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Tamara buy with the money?,typewriter,Tamara bought a yellow sofa with the money.,0
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the reset code of the server Bora?,3324,The reset code of the server Bora is 3324.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Dario buy with the money?,telescope,Dario bought a telescope with the money.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the reset code of the server Nimbus?,3546,The reset code of the server Nimbus is 3546.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which city is the server Bora?,Dublin,"The server Bora is located in Dublin, in rack 16.",1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Bruno buy with the money?,blender,Bruno bought a black kayak with the money.,0
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the name of Adela's pet?,Comet,The name of Adela's pet is Comet.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Bruno sell to a neighbour?,camera,Bruno sold a purple camera to a neighbour for 99 euros.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the reset code of the server Zephyr?,7087,The reset code of the server Zephyr is 7087.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Rana buy with the money?,toaster,Rana bought a purple tent with the money.,0
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which city is the server Heron?,Ankara,"The server Heron is located in Ankara, in rack 45.",1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the Lodos project meeting?,Tuesday,The Lodos project meeting is scheduled to take place on Tuesday in room 383.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the name of Belma's pet?,Biscuit,The name of Belma's pet is Biscuit.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Zoran buy with the money?,scooter,Zoran bought a green mirror with the money.,0
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the reset code of the server Pike?,5583,The reset code of the server Pike is 5583.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the Juniper project meeting?,Thursday,The Juniper project meeting was moved to Thursday in room 272.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the name of Greta's pet?,Lokum,Greta's pet is a cat named Lokum.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,How many euros did Carlos get from the neighbour?,807,Carlos got 807 euros from the neighbour.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the reset code of the server Heron?,3779,The reset code of the server Heron is 3779.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which city is the server Sable?,Bursa,"The server Sable is located in Bursa, in rack 26.",1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Adela allergic to?,soy,Adela is allergic to soy.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the name of Pavel's pet?,Mocha,Pavel's pet is Mocha.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Farid's job?,gardener,Farid works as a gardener at the harbour office. He has a rabbit named Pepper and is allergic to milk.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the name of Kamile's pet?,Zeytin,Kamile's pet is Zeytin.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the Meridian project meeting?,Friday,The Meridian project meeting was moved to Friday in room 511.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Greta's job?,pilot,Greta works at the north factory as a pilot. Greta has a cat named Lokum and is allergic to,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Anton allergic to?,sesame,Anton is allergic to sesame.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the reset code of the server Tulpar?,3098,The reset code of the server Tulpar is 3098.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which room is the Poyraz project meeting?,424,Room 424 is the room where the Poyraz project meeting is being held.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which room is the Lodos project meeting?,383,The Lodos project meeting is scheduled to take place in room 383.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Jonas's job?,carpenter,Jonas works as a carpenter at the airport hotel. Jonas has a rabbit named Tarzan and is allergic to mustard,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Carlos buy with the money?,drone,Carlos bought a black kayak with the money.,0
+"Text retrieval, keyword (BM25), 2 notes",one-note,How many euros did Nuri get from the neighbour?,802,Nuri got 802 euros from the neighbour.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,How many euros did Dario get from the neighbour?,167,Dario got 167 euros from the neighbour.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Anton's job?,plumber,Anton works as a plumber at the city hospital.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the server Bora restarted?,Monday,The server Bora is restarted every Monday.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the name of Anton's pet?,Findik,The name of Anton's pet is Findik.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is Belma's job?,dentist,Belma works as a dentist at the airport hotel. Belma has a turtle named Biscuit and is allergic to,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the server Wren restarted?,Wednesday,Wren is restarted every Wednesday.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What did Nuri buy with the money?,microscope,Nuri bought a bicycle with the money.,0
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the server Vega restarted?,Sunday,The server Vega is restarted every Sunday.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,What is the reset code of the server Sable?,2232,The reset code of the server Sable is 2232.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,On which day is the server Yakut restarted?,Saturday,The server Yakut is restarted every Saturday.,1
+"Text retrieval, keyword (BM25), 2 notes",one-note,In which room is the Tundra project meeting?,971,The Tundra project meeting is held in room 971.,1

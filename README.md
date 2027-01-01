@@ -20,6 +20,16 @@ Test H used ten new documents and 140 questions, with the setting fixed in advan
 
 Latent memory began answering about twice as fast as text retrieval, but complete answers took about as long. Its accuracy gap to combined retrieval is not statistically significant (p = 0.36). It took about 3.5 times less disk space than the full cache, and thousands of times more than the text.
 
+### Fading
+
+| Method | Changed facts, made-up stream (of 72) | Realistic conversations (of 60) |
+| --- | --- | --- |
+| Latent memory, no fading | 34 | 28 |
+| Latent memory, fading with age | 72 | 40 |
+| Text retrieval, keyword (BM25), dated | 53 | 43 |
+
+Fading helped latent memory but did not beat text retrieval on conversations. Strengthening memories through use did not help as expected: it answered 46 of the 72 changed facts.
+
 ## Files
 
 Each file in `data/` has one row per question and condition. Condition names match the tables in the article.
@@ -34,24 +44,32 @@ Each file in `data/` has one row per question and condition. Condition names mat
 | `test_f.csv` | Shorter real documents | Qwen3-4B | 64 |
 | `test_g.csv` | Longer real documents | Qwen3-4B | 79 |
 | `test_h.csv` | Confirmation on new documents | Qwen3-4B | 140 |
+| `test_i.csv` | Merging memories, originals replaced | SmolLM2-360M-Instruct | 140 |
+| `test_j.csv` | Merging memories, originals kept | SmolLM2-360M-Instruct | 280 |
+| `test_k.csv` | Fading and reinforcement when facts change | Qwen3-4B | 156 |
+| `test_l.csv` | Choosing memories for half the storage | Qwen3-4B | 156 |
+| `test_m.csv` | Fading in realistic conversations | Qwen3-4B | 60 |
 
 ## Columns
 
 | Column | Meaning |
 | --- | --- |
 | `condition` | Method used to answer |
-| `question`, `gold` | The question and the accepted answers, separated by a vertical bar. In tests C to E, every listed part is required |
+| `question`, `gold` | The question and the accepted answers, separated by a vertical bar. In tests C to E, I and J, every listed part is required |
 | `answer` | The model's answer |
 | `correct` | 1 if scored correct, otherwise 0 |
-| `question_type` | Tests C to E: kind of question |
+| `question_type` | Tests C to E and I to M: kind of question |
 | `needed_notes_found` | Tests C and D: 1 if every note the question needs was retrieved |
+| `merged_memory_read` | Test J: 1 if a merged memory was used to answer |
+| `stream`, `old_value` | Tests K and L: which made-up stream, and the outdated value if the fact changed |
+| `question_id` | Test M: question id in LongMemEval |
 | `dataset`, `document` | Tests E to H: source of the question |
 | `first_token_s` | Tests E to H: seconds until the first token, on a CPU |
 | `full_answer_s` | Test H: seconds until the answer was complete, on a CPU |
 
 ## Reading the numbers
 
-- **Scoring is automatic.** Tests A to E look for the expected words in the answer. Tests F to H count an answer as correct when it contains at least 75% of the words of an accepted answer. This sometimes accepts a wrong answer or rejects a right one. The same rule applies to every condition within a test.
+- **Scoring is automatic.** Tests A to E and I to L look for the expected words in the answer. Tests K and L also require that the outdated value is absent. Tests F to H count an answer as correct when it contains at least 75% of the words of an accepted answer. This sometimes accepts a wrong answer or rejects a right one. The same rule applies to every condition within a test. The exception is test M, where an AI model (Claude) scored the answers without seeing which method gave them. No person checked those scores.
 - **Compare within a test only.** Questions differ between tests, and timings varied by about two times between runs.
 - **Test H confirms a setting found in test G.** The versions with 4-bit storage only were added to test G after seeing results from four of its eight documents. Test H used new documents, with the setting fixed in advance.
 
@@ -66,4 +84,6 @@ The data is available under [CC BY-SA 4.0](LICENSE). Questions and accepted answ
 - [SQuAD 1.1](https://huggingface.co/datasets/rajpurkar/squad) (Rajpurkar et al., 2016), CC BY-SA 4.0
 - [QASPER](https://huggingface.co/datasets/allenai/qasper) (Dasigi et al., 2021), CC BY 4.0
 
-We selected a subset of their questions and added model answers and scores. Questions in tests A to E were generated for this project.
+Questions and answers in test M come from [LongMemEval](https://github.com/xiaowu0162/LongMemEval) (Wu et al., 2024), MIT License, Copyright (c) 2024 Di Wu. See [LICENSE-LongMemEval](LICENSE-LongMemEval).
+
+We selected a subset of their questions and added model answers and scores. Questions in tests A to E and I to L were generated for this project.

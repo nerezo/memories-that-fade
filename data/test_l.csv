@@ -1,0 +1,625 @@
+condition,stream,question_type,question,gold,old_value,answer,correct
+Most strengthened by use,1,changed,On which day is the Quartz project meeting?,Thursday,Monday,The Quartz project meeting is on Thursday.,1
+Most strengthened by use,1,changed,In which room is the Quartz project meeting?,626,486,The Quartz project meeting is in room 626.,1
+Most strengthened by use,1,changed,In which city is the server Vega?,Prague,Lisbon,The server Vega is located in Lisbon.,0
+Most strengthened by use,1,changed,What is the reset code of the server Vega?,9375,6971,The reset code of the server Vega is 6971.,0
+Most strengthened by use,1,never asked,What did Bruno sell to a neighbour?,piano,,Dario sold a white camera to a neighbour.,0
+Most strengthened by use,1,changed,On which day is the Falcon project meeting?,Saturday,Thursday,The Falcon project meeting is on Thursday.,0
+Most strengthened by use,1,changed,In which room is the Falcon project meeting?,694,445,The Falcon project meeting is in room 827.,0
+Most strengthened by use,1,changed,In which city is the server Pike?,Prague,Oslo,The server Pike is located in Prague.,1
+Most strengthened by use,1,changed,What is the reset code of the server Pike?,6604,2067,The reset code of the server Pike is 6604.,1
+Most strengthened by use,1,changed,On which day is the Saffron project meeting?,Wednesday,Thursday,The Saffron project meeting is on Wednesday.,1
+Most strengthened by use,1,changed,In which room is the Saffron project meeting?,562,879,The Saffron project meeting is in room 562.,1
+Most strengthened by use,1,never asked,What is the name of Vera's pet?,Biscuit,,The name of Vera's pet is not provided in the given information.,0
+Most strengthened by use,1,never asked,What is the name of Adela's pet?,Mocha,,The name of Adela's pet is not provided in the given information.,0
+Most strengthened by use,1,never asked,What did Carlos sell to a neighbour?,guitar,,Carlos sold a white camera to a neighbour.,0
+Most strengthened by use,1,often asked,What is the name of Kamile's pet?,Comet,,Kamile's pet is Comet.,1
+Most strengthened by use,1,often asked,On which day is the Juniper project meeting?,Sunday,,The Juniper project meeting is on Sunday.,1
+Most strengthened by use,1,often asked,What did Ingrid buy with the money?,telescope,,Ingrid bought a telescope with the money.,1
+Most strengthened by use,1,never asked,What is the name of Leandro's pet?,Lokum,,The name of Leandro's pet is not provided in the given information.,0
+Most strengthened by use,1,often asked,What is the reset code of the server Heron?,7391,,The reset code of the server Heron is 7391.,1
+Most strengthened by use,1,never asked,On which day is the server Wren restarted?,Tuesday,,The server Wren is restarted on Sunday.,0
+Most strengthened by use,1,changed,In which city is the server Sable?,Prague,Warsaw,The server Sable is located in Prague.,1
+Most strengthened by use,1,changed,What is the reset code of the server Sable?,4911,4069,The reset code of the server Sable is 4911.,1
+Most strengthened by use,1,often asked,What is Zoran allergic to?,eggs,,Zoran is not allergic to anything mentioned in the context.,0
+Most strengthened by use,1,often asked,How many euros did Dario get from the neighbour?,411,,Dario received 411 euros from the neighbour.,1
+Most strengthened by use,1,never asked,On which day is the Meridian project meeting?,Sunday,,The Meridian project meeting is on Sunday in room 308.,1
+Most strengthened by use,1,often asked,In which city is the server Bora?,Prague,,The server Bora is located in Prague.,1
+Most strengthened by use,1,never asked,How many euros did Cemile get from the neighbour?,647,,Cemile got 411 euros from the neighbour.,0
+Most strengthened by use,1,never asked,How many euros did Farid get from the neighbour?,497,,Farid got 411 euros from the neighbour.,0
+Most strengthened by use,1,changed,In which city is the server Tulpar?,Turin,Dublin,The server Tulpar is located in Turin.,1
+Most strengthened by use,1,changed,What is the reset code of the server Tulpar?,5575,5329,The reset code of the server Tulpar is 5575.,1
+Most strengthened by use,1,often asked,What did Emil buy with the money?,scooter,,Emil bought a scooter with the money.,1
+Most strengthened by use,1,changed,In which city is the server Zephyr?,Lisbon,Athens,The server Zephyr is located in Ankara.,0
+Most strengthened by use,1,changed,What is the reset code of the server Zephyr?,9047,6475,The reset code for the server Zephyr is not provided in the given information.,0
+Most strengthened by use,1,never asked,What did Greta buy with the money?,microscope,,Greta bought a carpet with the money.,0
+Most strengthened by use,1,often asked,What is Defne allergic to?,sesame,,Defne is allergic to sesame.,1
+Most strengthened by use,1,never asked,On which day is the server Yakut restarted?,Tuesday,,The server Yakut is restarted on Saturday.,0
+Most strengthened by use,1,never asked,What did Belma buy with the money?,chessboard,,Belma bought a carpet with the money.,0
+Most strengthened by use,1,often asked,How many euros did Yasemin get from the neighbour?,480,,Yasemin got 480 euros from the neighbour.,1
+Most strengthened by use,1,changed,On which day is the Atlas project meeting?,Thursday,Tuesday,The Atlas project meeting is on Thursday.,1
+Most strengthened by use,1,changed,In which room is the Atlas project meeting?,827,964,The Atlas project meeting is in room 827.,1
+Most strengthened by use,1,never asked,Who will present the results at the Lodos project meeting?,Fatma,,Walter will present the results at the Lodos project meeting.,0
+Most strengthened by use,1,never asked,What is the name of Hakan's pet?,Tarzan,,The name of Hakan's pet is not mentioned in the given information.,0
+Most strengthened by use,1,changed,On which day is the Poyraz project meeting?,Wednesday,Monday,The Poyraz project meeting is on Monday in room 486.,0
+Most strengthened by use,1,changed,In which room is the Poyraz project meeting?,271,559,The Poyraz project meeting is in room 626.,0
+Most strengthened by use,1,often asked,What is Umut's job?,chemist,,Umut's job is a chemist at the airport hotel.,1
+Most strengthened by use,1,changed,On which day is the Tundra project meeting?,Sunday,Tuesday,The Tundra project meeting is on Sunday.,1
+Most strengthened by use,1,changed,In which room is the Tundra project meeting?,308,288,The Tundra project meeting is in room 308.,1
+Most strengthened by use,1,often asked,What is the name of Tamara's pet?,Pepper,,Tamara's pet is Pepper.,1
+Most strengthened by use,1,often asked,What is the name of Stefan's pet?,Shadow,,Stefan's pet is Shadow.,1
+Most strengthened by use,1,changed,In which city is the server Nimbus?,Prague,Bursa,The server Nimbus is located in Prague.,1
+Most strengthened by use,1,changed,What is the reset code of the server Nimbus?,1250,1116,The reset code of the server Nimbus is 1250.,1
+Most strengthened by use,1,often asked,In which room is the Cobalt project meeting?,631,,The Cobalt project meeting is in room 631.,1
+Most strengthened by use,2,changed,On which day is the Quartz project meeting?,Sunday,Friday,The Quartz project meeting is on Sunday.,1
+Most strengthened by use,2,changed,In which room is the Quartz project meeting?,721,910,The Quartz project meeting is in room 721.,1
+Most strengthened by use,2,often asked,What did Hakan buy with the money?,toaster,,Hakan bought a toaster with the money.,1
+Most strengthened by use,2,never asked,In which city is the server Vega?,Warsaw,,The server Vega is located in Prague.,0
+Most strengthened by use,2,never asked,What is Mirela's job?,chemist,,"The question does not provide any information about Mirela's job, so it cannot be determined.",0
+Most strengthened by use,2,never asked,Who will present the results at the Atlas project meeting?,Farid,,Kamile will present the results at the Atlas project meeting.,0
+Most strengthened by use,2,often asked,What did Adela sell to a neighbour?,kayak,,Adela sold a black kayak to a neighbour.,1
+Most strengthened by use,2,never asked,How many euros did Nuri get from the neighbour?,697,,Nuri got 572 euros from the neighbour.,0
+Most strengthened by use,2,changed,On which day is the Cobalt project meeting?,Monday,Sunday,The Cobalt project meeting is on Monday.,1
+Most strengthened by use,2,changed,In which room is the Cobalt project meeting?,718,408,The Cobalt project meeting is in room 718.,1
+Most strengthened by use,2,never asked,How many euros did Ingrid get from the neighbour?,641,,Ingrid got 572 euros from the neighbour.,0
+Most strengthened by use,2,never asked,What is Umut's job?,translator,,Umut's job is not mentioned in the given information.,0
+Most strengthened by use,2,never asked,Who will present the results at the Saffron project meeting?,Emil,,Rana will present the results at the Saffron project meeting.,0
+Most strengthened by use,2,never asked,How many euros did Leandro get from the neighbour?,688,,Leandro got 572 euros from the neighbour.,0
+Most strengthened by use,2,changed,On which day is the Tundra project meeting?,Sunday,Monday,The Tundra project meeting is on Sunday in room 721.,1
+Most strengthened by use,2,changed,In which room is the Tundra project meeting?,605,979,The Tundra project meeting is in room 718.,0
+Most strengthened by use,2,often asked,On which day is the server Wren restarted?,Wednesday,,The server Wren is restarted every Wednesday.,1
+Most strengthened by use,2,often asked,What is the name of Defne's pet?,Lokum,,Defne's pet is Lokum.,1
+Most strengthened by use,2,often asked,In which room is the Juniper project meeting?,665,,The Juniper project meeting is in room 665.,1
+Most strengthened by use,2,changed,In which city is the server Bora?,Oslo,Athens,The server Bora is located in Athens.,0
+Most strengthened by use,2,changed,What is the reset code of the server Bora?,7808,3658,The reset code of the server Bora is 3658.,0
+Most strengthened by use,2,changed,On which day is the Poyraz project meeting?,Saturday,Sunday,The Poyraz project meeting is on Saturday.,1
+Most strengthened by use,2,changed,In which room is the Poyraz project meeting?,248,289,The Poyraz project meeting is in room 248.,1
+Most strengthened by use,2,often asked,What is Bruno's job?,gardener,,Bruno's job is a gardener at the airport hotel.,1
+Most strengthened by use,2,often asked,What is the name of Jonas's pet?,Mocha,,Jonas's pet is Mocha.,1
+Most strengthened by use,2,often asked,What is the name of Yasemin's pet?,Tarzan,,Yasemin's pet is Tarzan.,1
+Most strengthened by use,2,never asked,On which day is the server Sable restarted?,Thursday,,The server Sable is restarted on Sunday.,0
+Most strengthened by use,2,often asked,How many euros did Olga get from the neighbour?,566,,Olga received 566 euros from the neighbour.,1
+Most strengthened by use,2,changed,In which city is the server Yakut?,Konya,Bursa,The server Yakut is located in Konya.,1
+Most strengthened by use,2,changed,What is the reset code of the server Yakut?,6411,4612,The reset code of the server Yakut is 6411.,1
+Most strengthened by use,2,changed,In which city is the server Tulpar?,Dublin,Oslo,The server Tulpar is located in Dublin.,1
+Most strengthened by use,2,changed,What is the reset code of the server Tulpar?,4790,8690,The reset code of the server Tulpar is 4790.,1
+Most strengthened by use,2,changed,In which city is the server Nimbus?,Warsaw,Turin,The server Nimbus is located in Turin.,0
+Most strengthened by use,2,changed,What is the reset code of the server Nimbus?,7720,4549,The reset code of the server Nimbus is 4549.,0
+Most strengthened by use,2,often asked,What is the name of Elif's pet?,Shadow,,Elif's pet is Shadow.,1
+Most strengthened by use,2,changed,On which day is the Meridian project meeting?,Monday,Friday,The Meridian project meeting is on Monday in room 718.,1
+Most strengthened by use,2,changed,In which room is the Meridian project meeting?,327,208,The Meridian project meeting is in room 718.,0
+Most strengthened by use,2,often asked,What is the name of Stefan's pet?,Pepper,,Stefan's pet is Pepper.,1
+Most strengthened by use,2,often asked,What is the name of Walter's pet?,Findik,,Walter's pet is Findik.,1
+Most strengthened by use,2,never asked,What is the name of Tamara's pet?,Comet,,Tamara's pet is not mentioned in the given information.,0
+Most strengthened by use,2,often asked,In which city is the server Zephyr?,Lisbon,,The server Zephyr is located in Lisbon.,1
+Most strengthened by use,2,changed,In which city is the server Pike?,Prague,Konya,The server Pike is located in Konya.,0
+Most strengthened by use,2,changed,What is the reset code of the server Pike?,6559,4554,The reset code of the server Pike is 4554.,0
+Most strengthened by use,2,often asked,What did Belma sell to a neighbour?,lamp,,Belma sold a purple lamp to a neighbour.,1
+Most strengthened by use,2,never asked,What did Vera buy with the money?,blender,,Vera bought a toaster with the money.,0
+Most strengthened by use,2,never asked,How many euros did Dario get from the neighbour?,799,,Dario got 572 euros from the neighbour.,0
+Most strengthened by use,2,changed,In which city is the server Heron?,Prague,Dublin,The server Heron is located in Prague.,1
+Most strengthened by use,2,changed,What is the reset code of the server Heron?,2588,3194,The reset code of the server Heron is 2588.,1
+Most strengthened by use,2,changed,On which day is the Lodos project meeting?,Sunday,Friday,The Lodos project meeting is on Monday.,0
+Most strengthened by use,2,changed,In which room is the Lodos project meeting?,660,686,The Lodos project meeting is in room 718.,0
+Most strengthened by use,2,never asked,What did Carlos sell to a neighbour?,mirror,,Carlos sold a green guitar to a neighbour.,0
+Most strengthened by use,2,never asked,In which room is the Falcon project meeting?,850,,The Falcon project meeting is in room 718.,0
+Most strengthened by use,3,often asked,On which day is the server Vega restarted?,Tuesday,,The server Vega is restarted on Tuesday.,1
+Most strengthened by use,3,never asked,What did Dario buy with the money?,typewriter,,Dario bought a saxophone with the money.,0
+Most strengthened by use,3,never asked,What did Mirela buy with the money?,toaster,,Mirela bought a saxophone with the money.,0
+Most strengthened by use,3,often asked,What is Emil's job?,plumber,,Emil's job is a plumber.,1
+Most strengthened by use,3,never asked,What did Bruno buy with the money?,telescope,,Bruno bought a saxophone with the money.,0
+Most strengthened by use,3,changed,In which city is the server Nimbus?,Konya,Ankara,The server Nimbus is located in Berlin.,0
+Most strengthened by use,3,changed,What is the reset code of the server Nimbus?,4257,6179,The reset code of the server Nimbus is not provided in the given information.,0
+Most strengthened by use,3,changed,On which day is the Quartz project meeting?,Tuesday,Thursday,The Quartz project meeting is on Tuesday.,1
+Most strengthened by use,3,changed,In which room is the Quartz project meeting?,204,946,The Quartz project meeting is in room 204.,1
+Most strengthened by use,3,often asked,What is Jonas allergic to?,milk,,Jonas is allergic to milk.,1
+Most strengthened by use,3,changed,In which city is the server Pike?,Lisbon,Konya,The server Pike is located in Athens.,0
+Most strengthened by use,3,changed,What is the reset code of the server Pike?,5629,2811,The reset code of the server Pike is not provided in the given information.,0
+Most strengthened by use,3,never asked,What is the reset code of the server Zephyr?,2587,,The reset code for the server Zephyr is not provided in the given information.,0
+Most strengthened by use,3,never asked,What is the name of Greta's pet?,Biscuit,,Greta's pet is Olive.,0
+Most strengthened by use,3,never asked,What is the name of Nuri's pet?,Findik,,Nuri's pet is Olive.,0
+Most strengthened by use,3,never asked,What did Kamile sell to a neighbour?,camera,,Kamile sold a purple kayak to a neighbour.,0
+Most strengthened by use,3,often asked,What is Carlos's job?,lawyer,,Carlos's job is a lawyer.,1
+Most strengthened by use,3,often asked,What is the name of Hakan's pet?,Lokum,,Hakan's pet is Lokum.,1
+Most strengthened by use,3,often asked,What did Fatma sell to a neighbour?,kayak,,Fatma sold a purple kayak to a neighbour.,1
+Most strengthened by use,3,changed,On which day is the Poyraz project meeting?,Sunday,Monday,The Poyraz project meeting is on Thursday in room 244.,0
+Most strengthened by use,3,changed,In which room is the Poyraz project meeting?,583,825,The Poyraz project meeting is in room 161.,0
+Most strengthened by use,3,never asked,What is the reset code of the server Tulpar?,5865,,The reset code of the server Tulpar is not provided in the given information.,0
+Most strengthened by use,3,changed,On which day is the Cobalt project meeting?,Thursday,Sunday,The Cobalt project meeting is on Sunday.,0
+Most strengthened by use,3,changed,In which room is the Cobalt project meeting?,519,635,The Cobalt project meeting is in room 635.,0
+Most strengthened by use,3,often asked,What is Stefan allergic to?,sesame,,Stefan is allergic to sesame.,1
+Most strengthened by use,3,often asked,On which day is the Tundra project meeting?,Sunday,,The Tundra project meeting is on Sunday.,1
+Most strengthened by use,3,changed,On which day is the Falcon project meeting?,Sunday,Tuesday,The Falcon project meeting is on Sunday.,1
+Most strengthened by use,3,changed,In which room is the Falcon project meeting?,361,783,The Falcon project meeting is in room 361.,1
+Most strengthened by use,3,never asked,In which room is the Juniper project meeting?,853,,The Juniper project meeting is in room 161.,0
+Most strengthened by use,3,changed,On which day is the Saffron project meeting?,Sunday,Tuesday,The Saffron project meeting is on Sunday.,1
+Most strengthened by use,3,changed,In which room is the Saffron project meeting?,878,968,The Saffron project meeting is in room 878.,1
+Most strengthened by use,3,never asked,What did Cemile sell to a neighbour?,desk,,Cemile sold a purple kayak to a neighbour.,0
+Most strengthened by use,3,often asked,What did Pavel buy with the money?,saxophone,,Pavel bought a saxophone with the money.,1
+Most strengthened by use,3,often asked,What is the name of Rana's pet?,Olive,,Rana's pet is Olive.,1
+Most strengthened by use,3,changed,In which city is the server Sable?,Dublin,Oslo,The server Sable is located in Dublin.,1
+Most strengthened by use,3,changed,What is the reset code of the server Sable?,8158,4543,The reset code of the server Sable is 8158.,1
+Most strengthened by use,3,never asked,What is the reset code of the server Wren?,5309,,The reset code for the server Wren is not provided in the given information.,0
+Most strengthened by use,3,changed,On which day is the Meridian project meeting?,Saturday,Thursday,The Meridian project meeting is on Thursday.,0
+Most strengthened by use,3,changed,In which room is the Meridian project meeting?,476,244,The Meridian project meeting is in room 244.,0
+Most strengthened by use,3,never asked,How many euros did Belma get from the neighbour?,109,,Belma got 830 euros from the neighbour.,0
+Most strengthened by use,3,changed,On which day is the Atlas project meeting?,Sunday,Wednesday,The Atlas project meeting is on Sunday.,1
+Most strengthened by use,3,changed,In which room is the Atlas project meeting?,628,866,The Atlas project meeting is in room 628.,1
+Most strengthened by use,3,often asked,What did Yasemin buy with the money?,carpet,,Yasemin bought a carpet with the money.,1
+Most strengthened by use,3,often asked,What is the reset code of the server Heron?,6405,,The reset code of the server Heron is 6405.,1
+Most strengthened by use,3,changed,In which city is the server Bora?,Lisbon,Turin,The server Bora is located in Lisbon.,1
+Most strengthened by use,3,changed,What is the reset code of the server Bora?,5893,1014,The reset code of the server Bora is 5893.,1
+Most strengthened by use,3,often asked,What is Elif's job?,carpenter,,Elif's job is a carpenter at the city hospital.,1
+Most strengthened by use,3,often asked,What is Adela's job?,translator,,Adela's job is a translator at the north factory.,1
+Most strengthened by use,3,never asked,What is the reset code of the server Yakut?,2302,,The reset code of the server Yakut is not provided in the given information.,0
+Most strengthened by use,3,changed,On which day is the Lodos project meeting?,Tuesday,Wednesday,The Lodos project meeting is on Tuesday.,1
+Most strengthened by use,3,changed,In which room is the Lodos project meeting?,805,687,The Lodos project meeting is in room 805.,1
+Most strengthened by use,3,never asked,What did Olga sell to a neighbour?,piano,,Rana sold a purple kayak to a neighbour.,0
+Most recently used,1,changed,On which day is the Quartz project meeting?,Thursday,Monday,The Quartz project meeting is on Thursday.,1
+Most recently used,1,changed,In which room is the Quartz project meeting?,626,486,The Quartz project meeting is in room 626.,1
+Most recently used,1,changed,In which city is the server Vega?,Prague,Lisbon,The server Vega is located in Prague.,1
+Most recently used,1,changed,What is the reset code of the server Vega?,9375,6971,The reset code for the server Vega is 9375.,1
+Most recently used,1,never asked,What did Bruno sell to a neighbour?,piano,,Dario sold a white camera to a neighbour.,0
+Most recently used,1,changed,On which day is the Falcon project meeting?,Saturday,Thursday,The Falcon project meeting is on Saturday.,1
+Most recently used,1,changed,In which room is the Falcon project meeting?,694,445,The Falcon project meeting is in room 694.,1
+Most recently used,1,changed,In which city is the server Pike?,Prague,Oslo,The server Pike is located in Prague.,1
+Most recently used,1,changed,What is the reset code of the server Pike?,6604,2067,The reset code of the server Pike is 6604.,1
+Most recently used,1,changed,On which day is the Saffron project meeting?,Wednesday,Thursday,The Saffron project meeting is on Wednesday.,1
+Most recently used,1,changed,In which room is the Saffron project meeting?,562,879,The Saffron project meeting is in room 562.,1
+Most recently used,1,never asked,What is the name of Vera's pet?,Biscuit,,The name of Vera's pet is not mentioned in the given information.,0
+Most recently used,1,never asked,What is the name of Adela's pet?,Mocha,,The name of Adela's pet is not mentioned in the provided information.,0
+Most recently used,1,never asked,What did Carlos sell to a neighbour?,guitar,,Carlos sold a white camera to a neighbour.,0
+Most recently used,1,often asked,What is the name of Kamile's pet?,Comet,,Kamile's pet is Comet.,1
+Most recently used,1,often asked,On which day is the Juniper project meeting?,Sunday,,The Juniper project meeting is on Sunday.,1
+Most recently used,1,often asked,What did Ingrid buy with the money?,telescope,,Ingrid bought a telescope with the money.,1
+Most recently used,1,never asked,What is the name of Leandro's pet?,Lokum,,The name of Leandro's pet is not mentioned in the given information.,0
+Most recently used,1,often asked,What is the reset code of the server Heron?,7391,,The reset code of the server Heron is 7391.,1
+Most recently used,1,never asked,On which day is the server Wren restarted?,Tuesday,,The server Wren is restarted on Monday.,0
+Most recently used,1,changed,In which city is the server Sable?,Prague,Warsaw,The server Sable is located in Prague.,1
+Most recently used,1,changed,What is the reset code of the server Sable?,4911,4069,The reset code of the server Sable is 4911.,1
+Most recently used,1,often asked,What is Zoran allergic to?,eggs,,Zoran is allergic to kiwi.,0
+Most recently used,1,often asked,How many euros did Dario get from the neighbour?,411,,Dario received 411 euros from the neighbour.,1
+Most recently used,1,never asked,On which day is the Meridian project meeting?,Sunday,,The Meridian project meeting is on Sunday in room 308.,1
+Most recently used,1,often asked,In which city is the server Bora?,Prague,,The server Bora is located in Prague.,1
+Most recently used,1,never asked,How many euros did Cemile get from the neighbour?,647,,Cemile got 411 euros from the neighbour.,0
+Most recently used,1,never asked,How many euros did Farid get from the neighbour?,497,,Farid got 411 euros from the neighbour.,0
+Most recently used,1,changed,In which city is the server Tulpar?,Turin,Dublin,The server Tulpar is located in Turin.,1
+Most recently used,1,changed,What is the reset code of the server Tulpar?,5575,5329,The reset code of the server Tulpar is 5575.,1
+Most recently used,1,often asked,What did Emil buy with the money?,scooter,,Emil bought a scooter with the money.,1
+Most recently used,1,changed,In which city is the server Zephyr?,Lisbon,Athens,The server Zephyr is located in Lisbon.,1
+Most recently used,1,changed,What is the reset code of the server Zephyr?,9047,6475,The reset code of the server Zephyr is 9047.,1
+Most recently used,1,never asked,What did Greta buy with the money?,microscope,,Greta bought a carpet with the money.,0
+Most recently used,1,often asked,What is Defne allergic to?,sesame,,Defne is allergic to sesame.,1
+Most recently used,1,never asked,On which day is the server Yakut restarted?,Tuesday,,The server Yakut is restarted on Saturday.,0
+Most recently used,1,never asked,What did Belma buy with the money?,chessboard,,Belma bought a carpet with the money.,0
+Most recently used,1,often asked,How many euros did Yasemin get from the neighbour?,480,,Yasemin got 480 euros from the neighbour.,1
+Most recently used,1,changed,On which day is the Atlas project meeting?,Thursday,Tuesday,The Atlas project meeting is on Thursday.,1
+Most recently used,1,changed,In which room is the Atlas project meeting?,827,964,The Atlas project meeting is in room 827.,1
+Most recently used,1,never asked,Who will present the results at the Lodos project meeting?,Fatma,,Walter will present the results at the Lodos project meeting.,0
+Most recently used,1,never asked,What is the name of Hakan's pet?,Tarzan,,The name of Hakan's pet is not mentioned.,0
+Most recently used,1,changed,On which day is the Poyraz project meeting?,Wednesday,Monday,The Poyraz project meeting is on Thursday in room 626.,0
+Most recently used,1,changed,In which room is the Poyraz project meeting?,271,559,The Poyraz project meeting is in room 308.,0
+Most recently used,1,often asked,What is Umut's job?,chemist,,Umut's job is a chemist at the airport hotel.,1
+Most recently used,1,changed,On which day is the Tundra project meeting?,Sunday,Tuesday,The Tundra project meeting is on Sunday.,1
+Most recently used,1,changed,In which room is the Tundra project meeting?,308,288,The Tundra project meeting is in room 308.,1
+Most recently used,1,often asked,What is the name of Tamara's pet?,Pepper,,Tamara's pet is Pepper.,1
+Most recently used,1,often asked,What is the name of Stefan's pet?,Shadow,,Stefan's pet is Shadow.,1
+Most recently used,1,changed,In which city is the server Nimbus?,Prague,Bursa,The server Nimbus is located in Prague.,1
+Most recently used,1,changed,What is the reset code of the server Nimbus?,1250,1116,The reset code of the server Nimbus is 1250.,1
+Most recently used,1,often asked,In which room is the Cobalt project meeting?,631,,The Cobalt project meeting is in room 626.,0
+Most recently used,2,changed,On which day is the Quartz project meeting?,Sunday,Friday,The Quartz project meeting is on Sunday.,1
+Most recently used,2,changed,In which room is the Quartz project meeting?,721,910,The Quartz project meeting is in room 721.,1
+Most recently used,2,often asked,What did Hakan buy with the money?,toaster,,Hakan bought a toaster with the money.,1
+Most recently used,2,never asked,In which city is the server Vega?,Warsaw,,The server Vega is located in Prague.,0
+Most recently used,2,never asked,What is Mirela's job?,chemist,,"The question does not provide any information about Mirela's job, so it cannot be determined.",0
+Most recently used,2,never asked,Who will present the results at the Atlas project meeting?,Farid,,Kamile will present the results at the Atlas project meeting.,0
+Most recently used,2,often asked,What did Adela sell to a neighbour?,kayak,,Adela sold a green guitar to a neighbour.,0
+Most recently used,2,never asked,How many euros did Nuri get from the neighbour?,697,,Nuri got 572 euros from the neighbour.,0
+Most recently used,2,changed,On which day is the Cobalt project meeting?,Monday,Sunday,The Cobalt project meeting is on Monday.,1
+Most recently used,2,changed,In which room is the Cobalt project meeting?,718,408,The Cobalt project meeting is in room 718.,1
+Most recently used,2,never asked,How many euros did Ingrid get from the neighbour?,641,,Ingrid got 572 euros from the neighbour.,0
+Most recently used,2,never asked,What is Umut's job?,translator,,"The question does not provide any information about Umut's job, so it cannot be determined.",0
+Most recently used,2,never asked,Who will present the results at the Saffron project meeting?,Emil,,Rana will present the results at the Saffron project meeting.,0
+Most recently used,2,never asked,How many euros did Leandro get from the neighbour?,688,,Leandro got 572 euros from the neighbour.,0
+Most recently used,2,changed,On which day is the Tundra project meeting?,Sunday,Monday,The Tundra project meeting is on Sunday.,1
+Most recently used,2,changed,In which room is the Tundra project meeting?,605,979,The Tundra project meeting is in room 605.,1
+Most recently used,2,often asked,On which day is the server Wren restarted?,Wednesday,,The server Wren is restarted every Wednesday.,1
+Most recently used,2,often asked,What is the name of Defne's pet?,Lokum,,Defne's pet is Lokum.,1
+Most recently used,2,often asked,In which room is the Juniper project meeting?,665,,The Juniper project meeting is in room 665.,1
+Most recently used,2,changed,In which city is the server Bora?,Oslo,Athens,The server Bora is located in Oslo.,1
+Most recently used,2,changed,What is the reset code of the server Bora?,7808,3658,The reset code of the server Bora is 7808.,1
+Most recently used,2,changed,On which day is the Poyraz project meeting?,Saturday,Sunday,The Poyraz project meeting is on Saturday.,1
+Most recently used,2,changed,In which room is the Poyraz project meeting?,248,289,The Poyraz project meeting is in room 248.,1
+Most recently used,2,often asked,What is Bruno's job?,gardener,,Bruno's job is a gardener at the airport hotel.,1
+Most recently used,2,often asked,What is the name of Jonas's pet?,Mocha,,Jonas's pet is Mocha.,1
+Most recently used,2,often asked,What is the name of Yasemin's pet?,Tarzan,,Yasemin's pet is Tarzan.,1
+Most recently used,2,never asked,On which day is the server Sable restarted?,Thursday,,The server Sable is restarted on Wednesday.,0
+Most recently used,2,often asked,How many euros did Olga get from the neighbour?,566,,Olga got 572 euros from the neighbour.,0
+Most recently used,2,changed,In which city is the server Yakut?,Konya,Bursa,The server Yakut is located in Konya.,1
+Most recently used,2,changed,What is the reset code of the server Yakut?,6411,4612,The reset code of the server Yakut is 6411.,1
+Most recently used,2,changed,In which city is the server Tulpar?,Dublin,Oslo,The server Tulpar is located in Dublin.,1
+Most recently used,2,changed,What is the reset code of the server Tulpar?,4790,8690,The reset code of the server Tulpar is 4790.,1
+Most recently used,2,changed,In which city is the server Nimbus?,Warsaw,Turin,The server Nimbus is located in Warsaw.,1
+Most recently used,2,changed,What is the reset code of the server Nimbus?,7720,4549,The reset code of the server Nimbus is 7720.,1
+Most recently used,2,often asked,What is the name of Elif's pet?,Shadow,,Elif's pet is Shadow.,1
+Most recently used,2,changed,On which day is the Meridian project meeting?,Monday,Friday,The Meridian project meeting is on Monday.,1
+Most recently used,2,changed,In which room is the Meridian project meeting?,327,208,The Meridian project meeting is in room 327.,1
+Most recently used,2,often asked,What is the name of Stefan's pet?,Pepper,,Stefan's pet is Pepper.,1
+Most recently used,2,often asked,What is the name of Walter's pet?,Findik,,Walter's pet is a parrot named Findik.,1
+Most recently used,2,never asked,What is the name of Tamara's pet?,Comet,,Tamara's pet is not mentioned in the given information.,0
+Most recently used,2,often asked,In which city is the server Zephyr?,Lisbon,,The server Zephyr is located in Lisbon.,1
+Most recently used,2,changed,In which city is the server Pike?,Prague,Konya,The server Pike is located in Prague.,1
+Most recently used,2,changed,What is the reset code of the server Pike?,6559,4554,The reset code of the server Pike is 6559.,1
+Most recently used,2,often asked,What did Belma sell to a neighbour?,lamp,,Belma sold a purple lamp to a neighbour.,1
+Most recently used,2,never asked,What did Vera buy with the money?,blender,,Vera bought a toaster with the money.,0
+Most recently used,2,never asked,How many euros did Dario get from the neighbour?,799,,Dario got 572 euros from the neighbour.,0
+Most recently used,2,changed,In which city is the server Heron?,Prague,Dublin,The server Heron is located in Prague.,1
+Most recently used,2,changed,What is the reset code of the server Heron?,2588,3194,The reset code of the server Heron is 2588.,1
+Most recently used,2,changed,On which day is the Lodos project meeting?,Sunday,Friday,The Lodos project meeting is on Sunday.,1
+Most recently used,2,changed,In which room is the Lodos project meeting?,660,686,The Lodos project meeting is in room 660.,1
+Most recently used,2,never asked,What did Carlos sell to a neighbour?,mirror,,Carlos sold a green guitar to a neighbour.,0
+Most recently used,2,never asked,In which room is the Falcon project meeting?,850,,The Falcon project meeting is in room 718.,0
+Most recently used,3,often asked,On which day is the server Vega restarted?,Tuesday,,The server Vega is restarted on Tuesday.,1
+Most recently used,3,never asked,What did Dario buy with the money?,typewriter,,Dario bought a saxophone with the money.,0
+Most recently used,3,never asked,What did Mirela buy with the money?,toaster,,Mirela bought a saxophone with the money.,0
+Most recently used,3,often asked,What is Emil's job?,plumber,,Emil's job is a plumber.,1
+Most recently used,3,never asked,What did Bruno buy with the money?,telescope,,Bruno bought a saxophone with the money.,0
+Most recently used,3,changed,In which city is the server Nimbus?,Konya,Ankara,The server Nimbus is located in Konya.,1
+Most recently used,3,changed,What is the reset code of the server Nimbus?,4257,6179,The reset code of the server Nimbus is 4257.,1
+Most recently used,3,changed,On which day is the Quartz project meeting?,Tuesday,Thursday,The Quartz project meeting is on Tuesday.,1
+Most recently used,3,changed,In which room is the Quartz project meeting?,204,946,The Quartz project meeting is in room 204.,1
+Most recently used,3,often asked,What is Jonas allergic to?,milk,,Jonas is allergic to milk.,1
+Most recently used,3,changed,In which city is the server Pike?,Lisbon,Konya,The server Pike is located in Lisbon.,1
+Most recently used,3,changed,What is the reset code of the server Pike?,5629,2811,The reset code of the server Pike is 5629.,1
+Most recently used,3,never asked,What is the reset code of the server Zephyr?,2587,,The reset code for the server Zephyr is not provided in the given information.,0
+Most recently used,3,never asked,What is the name of Greta's pet?,Biscuit,,Greta's pet is Olive.,0
+Most recently used,3,never asked,What is the name of Nuri's pet?,Findik,,Nuri's pet is Olive.,0
+Most recently used,3,never asked,What did Kamile sell to a neighbour?,camera,,Kamile sold a white sofa to a neighbour.,0
+Most recently used,3,often asked,What is Carlos's job?,lawyer,,Carlos's job is a lawyer.,1
+Most recently used,3,often asked,What is the name of Hakan's pet?,Lokum,,Hakan's pet is Lokum.,1
+Most recently used,3,often asked,What did Fatma sell to a neighbour?,kayak,,Fatma sold a white sofa to a neighbour.,0
+Most recently used,3,changed,On which day is the Poyraz project meeting?,Sunday,Monday,The Poyraz project meeting is on Sunday.,1
+Most recently used,3,changed,In which room is the Poyraz project meeting?,583,825,The Poyraz project meeting is in room 583.,1
+Most recently used,3,never asked,What is the reset code of the server Tulpar?,5865,,The reset code of the server Tulpar is not provided in the given information.,0
+Most recently used,3,changed,On which day is the Cobalt project meeting?,Thursday,Sunday,The Cobalt project meeting is on Thursday.,1
+Most recently used,3,changed,In which room is the Cobalt project meeting?,519,635,The Cobalt project meeting is in room 519.,1
+Most recently used,3,often asked,What is Stefan allergic to?,sesame,,Stefan is allergic to sesame.,1
+Most recently used,3,often asked,On which day is the Tundra project meeting?,Sunday,,The Tundra project meeting is on Sunday.,1
+Most recently used,3,changed,On which day is the Falcon project meeting?,Sunday,Tuesday,The Falcon project meeting is on Sunday.,1
+Most recently used,3,changed,In which room is the Falcon project meeting?,361,783,The Falcon project meeting is in room 361.,1
+Most recently used,3,never asked,In which room is the Juniper project meeting?,853,,The Juniper project meeting is in room 161.,0
+Most recently used,3,changed,On which day is the Saffron project meeting?,Sunday,Tuesday,The Saffron project meeting is on Sunday.,1
+Most recently used,3,changed,In which room is the Saffron project meeting?,878,968,The Saffron project meeting is in room 878.,1
+Most recently used,3,never asked,What did Cemile sell to a neighbour?,desk,,Cemile sold a white sofa to a neighbour.,0
+Most recently used,3,often asked,What did Pavel buy with the money?,saxophone,,Pavel bought a saxophone with the money.,1
+Most recently used,3,often asked,What is the name of Rana's pet?,Olive,,Rana's pet is Olive.,1
+Most recently used,3,changed,In which city is the server Sable?,Dublin,Oslo,The server Sable is located in Dublin.,1
+Most recently used,3,changed,What is the reset code of the server Sable?,8158,4543,The reset code of the server Sable is 8158.,1
+Most recently used,3,never asked,What is the reset code of the server Wren?,5309,,The reset code for the server Wren is not provided in the given information.,0
+Most recently used,3,changed,On which day is the Meridian project meeting?,Saturday,Thursday,The Meridian project meeting is on Saturday.,1
+Most recently used,3,changed,In which room is the Meridian project meeting?,476,244,The Meridian project meeting is in room 476.,1
+Most recently used,3,never asked,How many euros did Belma get from the neighbour?,109,,Belma got 830 euros from the neighbour.,0
+Most recently used,3,changed,On which day is the Atlas project meeting?,Sunday,Wednesday,The Atlas project meeting is on Sunday.,1
+Most recently used,3,changed,In which room is the Atlas project meeting?,628,866,The Atlas project meeting is in room 628.,1
+Most recently used,3,often asked,What did Yasemin buy with the money?,carpet,,Yasemin bought a carpet with the money.,1
+Most recently used,3,often asked,What is the reset code of the server Heron?,6405,,The reset code of the server Heron is 6405.,1
+Most recently used,3,changed,In which city is the server Bora?,Lisbon,Turin,The server Bora is located in Lisbon.,1
+Most recently used,3,changed,What is the reset code of the server Bora?,5893,1014,The reset code of the server Bora is 5893.,1
+Most recently used,3,often asked,What is Elif's job?,carpenter,,Elif's job is a carpenter at the city hospital.,1
+Most recently used,3,often asked,What is Adela's job?,translator,,Adela's job is not mentioned in the provided information.,0
+Most recently used,3,never asked,What is the reset code of the server Yakut?,2302,,The reset code of the server Yakut is not provided.,0
+Most recently used,3,changed,On which day is the Lodos project meeting?,Tuesday,Wednesday,The Lodos project meeting is on Tuesday.,1
+Most recently used,3,changed,In which room is the Lodos project meeting?,805,687,The Lodos project meeting is in room 805.,1
+Most recently used,3,never asked,What did Olga sell to a neighbour?,piano,,Olga sold a white sofa to a neighbour.,0
+Newest,1,changed,On which day is the Quartz project meeting?,Thursday,Monday,The Quartz project meeting is on Thursday.,1
+Newest,1,changed,In which room is the Quartz project meeting?,626,486,The Quartz project meeting is in room 626.,1
+Newest,1,changed,In which city is the server Vega?,Prague,Lisbon,The server Vega is located in Prague.,1
+Newest,1,changed,What is the reset code of the server Vega?,9375,6971,The reset code for the server Vega is 9375.,1
+Newest,1,never asked,What did Bruno sell to a neighbour?,piano,,Bruno sold a purple piano to a neighbour.,1
+Newest,1,changed,On which day is the Falcon project meeting?,Saturday,Thursday,The Falcon project meeting is on Saturday.,1
+Newest,1,changed,In which room is the Falcon project meeting?,694,445,The Falcon project meeting is in room 694.,1
+Newest,1,changed,In which city is the server Pike?,Prague,Oslo,The server Pike is located in Prague.,1
+Newest,1,changed,What is the reset code of the server Pike?,6604,2067,The reset code of the server Pike is 6604.,1
+Newest,1,changed,On which day is the Saffron project meeting?,Wednesday,Thursday,The Saffron project meeting is on Wednesday.,1
+Newest,1,changed,In which room is the Saffron project meeting?,562,879,The Saffron project meeting is in room 562.,1
+Newest,1,never asked,What is the name of Vera's pet?,Biscuit,,The name of Vera's pet is not provided in the given information.,0
+Newest,1,never asked,What is the name of Adela's pet?,Mocha,,The name of Adela's pet is not mentioned in the provided information.,0
+Newest,1,never asked,What did Carlos sell to a neighbour?,guitar,,Bruno sold a purple kayak to a neighbour.,0
+Newest,1,often asked,What is the name of Kamile's pet?,Comet,,Kamile's pet is Comet.,1
+Newest,1,often asked,On which day is the Juniper project meeting?,Sunday,,The Juniper project meeting is on Sunday.,1
+Newest,1,often asked,What did Ingrid buy with the money?,telescope,,Ingrid bought a toaster with the money.,0
+Newest,1,never asked,What is the name of Leandro's pet?,Lokum,,The name of Leandro's pet is not mentioned in the given information.,0
+Newest,1,often asked,What is the reset code of the server Heron?,7391,,The reset code for the server Heron is not provided in the given information.,0
+Newest,1,never asked,On which day is the server Wren restarted?,Tuesday,,The server Wren is restarted on Thursday.,0
+Newest,1,changed,In which city is the server Sable?,Prague,Warsaw,The server Sable is located in Prague.,1
+Newest,1,changed,What is the reset code of the server Sable?,4911,4069,The reset code of the server Sable is 4911.,1
+Newest,1,often asked,What is Zoran allergic to?,eggs,,"The question does not provide information about Zoran's allergies, so it cannot be determined.",0
+Newest,1,often asked,How many euros did Dario get from the neighbour?,411,,Dario received 497 euros from the neighbour.,0
+Newest,1,never asked,On which day is the Meridian project meeting?,Sunday,,The Meridian project meeting is on Tuesday in room 288.,0
+Newest,1,often asked,In which city is the server Bora?,Prague,,The city where the server Bora is located is not specified in the given information.,0
+Newest,1,never asked,How many euros did Cemile get from the neighbour?,647,,Cemile got 497 euros from the neighbour.,0
+Newest,1,never asked,How many euros did Farid get from the neighbour?,497,,Farid received 497 euros from the neighbour.,1
+Newest,1,changed,In which city is the server Tulpar?,Turin,Dublin,The server Tulpar is located in Turin.,1
+Newest,1,changed,What is the reset code of the server Tulpar?,5575,5329,The reset code of the server Tulpar is 5575.,1
+Newest,1,often asked,What did Emil buy with the money?,scooter,,Emil bought a toaster with the money.,0
+Newest,1,changed,In which city is the server Zephyr?,Lisbon,Athens,The server Zephyr is located in Lisbon.,1
+Newest,1,changed,What is the reset code of the server Zephyr?,9047,6475,The reset code of the server Zephyr is 9047.,1
+Newest,1,never asked,What did Greta buy with the money?,microscope,,Greta bought a toaster with the money.,0
+Newest,1,often asked,What is Defne allergic to?,sesame,,Defne is allergic to sesame.,1
+Newest,1,never asked,On which day is the server Yakut restarted?,Tuesday,,The server Yakut is restarted on Sunday.,0
+Newest,1,never asked,What did Belma buy with the money?,chessboard,,Belma bought a toaster with the money.,0
+Newest,1,often asked,How many euros did Yasemin get from the neighbour?,480,,Yasemin got 497 euros from the neighbour.,0
+Newest,1,changed,On which day is the Atlas project meeting?,Thursday,Tuesday,The Atlas project meeting is on Thursday.,1
+Newest,1,changed,In which room is the Atlas project meeting?,827,964,The Atlas project meeting is in room 445.,0
+Newest,1,never asked,Who will present the results at the Lodos project meeting?,Fatma,,Kamile will present the results at the Lodos project meeting.,0
+Newest,1,never asked,What is the name of Hakan's pet?,Tarzan,,The name of Hakan's pet is not mentioned in the given information.,0
+Newest,1,changed,On which day is the Poyraz project meeting?,Wednesday,Monday,The Poyraz project meeting is on Wednesday.,1
+Newest,1,changed,In which room is the Poyraz project meeting?,271,559,The Poyraz project meeting is in room 271.,1
+Newest,1,often asked,What is Umut's job?,chemist,,"The question does not provide any information about Umut's job, so it cannot be determined.",0
+Newest,1,changed,On which day is the Tundra project meeting?,Sunday,Tuesday,The Tundra project meeting is on Sunday.,1
+Newest,1,changed,In which room is the Tundra project meeting?,308,288,The Tundra project meeting is in room 308.,1
+Newest,1,often asked,What is the name of Tamara's pet?,Pepper,,The name of Tamara's pet is not provided in the given information.,0
+Newest,1,often asked,What is the name of Stefan's pet?,Shadow,,The name of Stefan's pet is not mentioned in the given information.,0
+Newest,1,changed,In which city is the server Nimbus?,Prague,Bursa,The server Nimbus is located in Prague.,1
+Newest,1,changed,What is the reset code of the server Nimbus?,1250,1116,The reset code of the server Nimbus is 1250.,1
+Newest,1,often asked,In which room is the Cobalt project meeting?,631,,The Cobalt project meeting is in room 626.,0
+Newest,2,changed,On which day is the Quartz project meeting?,Sunday,Friday,The Quartz project meeting is on Sunday.,1
+Newest,2,changed,In which room is the Quartz project meeting?,721,910,The Quartz project meeting is in room 721.,1
+Newest,2,often asked,What did Hakan buy with the money?,toaster,,The question does not provide enough information to determine what Hakan bought with the money.,0
+Newest,2,never asked,In which city is the server Vega?,Warsaw,,The server Vega is located in Warsaw.,1
+Newest,2,never asked,What is Mirela's job?,chemist,,"The question does not provide any information about Mirela's job, so it cannot be determined.",0
+Newest,2,never asked,Who will present the results at the Atlas project meeting?,Farid,,Anton will present the results at the Atlas project meeting.,0
+Newest,2,often asked,What did Adela sell to a neighbour?,kayak,,The question does not provide enough information to determine what Adela sold to a neighbour.,0
+Newest,2,never asked,How many euros did Nuri get from the neighbour?,697,,There is not enough information provided to determine how many euros Nuri got from the neighbour.,0
+Newest,2,changed,On which day is the Cobalt project meeting?,Monday,Sunday,The Cobalt project meeting is on Monday.,1
+Newest,2,changed,In which room is the Cobalt project meeting?,718,408,The Cobalt project meeting is in room 718.,1
+Newest,2,never asked,How many euros did Ingrid get from the neighbour?,641,,There is not enough information provided to determine how many euros Ingrid got from the neighbour.,0
+Newest,2,never asked,What is Umut's job?,translator,,"The question does not provide any information about Umut's job, so it cannot be determined.",0
+Newest,2,never asked,Who will present the results at the Saffron project meeting?,Emil,,Emil will present the results at the Saffron project meeting.,1
+Newest,2,never asked,How many euros did Leandro get from the neighbour?,688,,There is not enough information provided to determine how many euros Leandro got from the neighbour.,0
+Newest,2,changed,On which day is the Tundra project meeting?,Sunday,Monday,The Tundra project meeting is on Sunday.,1
+Newest,2,changed,In which room is the Tundra project meeting?,605,979,The Tundra project meeting is in room 718.,0
+Newest,2,often asked,On which day is the server Wren restarted?,Wednesday,,The server Wren is restarted on Friday.,0
+Newest,2,often asked,What is the name of Defne's pet?,Lokum,,"The question does not provide any information about Defne's pet, so it cannot be determined.",0
+Newest,2,often asked,In which room is the Juniper project meeting?,665,,The Juniper project meeting is in room 665.,1
+Newest,2,changed,In which city is the server Bora?,Oslo,Athens,The server Bora is located in Oslo.,1
+Newest,2,changed,What is the reset code of the server Bora?,7808,3658,The reset code of the server Bora is 7808.,1
+Newest,2,changed,On which day is the Poyraz project meeting?,Saturday,Sunday,The Poyraz project meeting is on Saturday.,1
+Newest,2,changed,In which room is the Poyraz project meeting?,248,289,The Poyraz project meeting is in room 248.,1
+Newest,2,often asked,What is Bruno's job?,gardener,,"The question contains no information about Bruno's job, so it cannot be answered based on the given details.",0
+Newest,2,often asked,What is the name of Jonas's pet?,Mocha,,Jonas's pet is named Mocha.,1
+Newest,2,often asked,What is the name of Yasemin's pet?,Tarzan,,"The question does not provide any information about Yasemin's pet, so it is not possible to determine the name of Yasemin's pet based on the given details",0
+Newest,2,never asked,On which day is the server Sable restarted?,Thursday,,The server Sable is restarted on Friday.,0
+Newest,2,often asked,How many euros did Olga get from the neighbour?,566,,There is not enough information provided to determine how many euros Olga got from the neighbour.,0
+Newest,2,changed,In which city is the server Yakut?,Konya,Bursa,The server Yakut is located in Konya.,1
+Newest,2,changed,What is the reset code of the server Yakut?,6411,4612,The reset code of the server Yakut is 6411.,1
+Newest,2,changed,In which city is the server Tulpar?,Dublin,Oslo,The server Tulpar is located in Dublin.,1
+Newest,2,changed,What is the reset code of the server Tulpar?,4790,8690,The reset code of the server Tulpar is 4790.,1
+Newest,2,changed,In which city is the server Nimbus?,Warsaw,Turin,The server Nimbus is located in Warsaw.,1
+Newest,2,changed,What is the reset code of the server Nimbus?,7720,4549,The reset code of the server Nimbus is 7720.,1
+Newest,2,often asked,What is the name of Elif's pet?,Shadow,,"The question does not provide information about Elif's pet, so it cannot be determined.",0
+Newest,2,changed,On which day is the Meridian project meeting?,Monday,Friday,The Meridian project meeting is on Monday.,1
+Newest,2,changed,In which room is the Meridian project meeting?,327,208,The Meridian project meeting is in room 327.,1
+Newest,2,often asked,What is the name of Stefan's pet?,Pepper,,"The question does not provide any information about Stefan's pet, so it cannot be determined.",0
+Newest,2,often asked,What is the name of Walter's pet?,Findik,,"The question does not provide information about Walter's pet, so it cannot be determined.",0
+Newest,2,never asked,What is the name of Tamara's pet?,Comet,,Tamara's pet is Comet.,1
+Newest,2,often asked,In which city is the server Zephyr?,Lisbon,,The server Zephyr is located in Lisbon.,1
+Newest,2,changed,In which city is the server Pike?,Prague,Konya,The server Pike is located in Prague.,1
+Newest,2,changed,What is the reset code of the server Pike?,6559,4554,The reset code of the server Pike is 6559.,1
+Newest,2,often asked,What did Belma sell to a neighbour?,lamp,,Belma sold strawberries to a neighbour.,0
+Newest,2,never asked,What did Vera buy with the money?,blender,,The question does not provide enough information to determine what Vera bought with the money.,0
+Newest,2,never asked,How many euros did Dario get from the neighbour?,799,,There is not enough information provided to determine how many euros Dario got from the neighbour.,0
+Newest,2,changed,In which city is the server Heron?,Prague,Dublin,The server Heron is located in Prague.,1
+Newest,2,changed,What is the reset code of the server Heron?,2588,3194,The reset code of the server Heron is 2588.,1
+Newest,2,changed,On which day is the Lodos project meeting?,Sunday,Friday,The information provided does not mention the day of the Lodos project meeting.,0
+Newest,2,changed,In which room is the Lodos project meeting?,660,686,The Lodos project meeting is in room 718.,0
+Newest,2,never asked,What did Carlos sell to a neighbour?,mirror,,The question does not provide any information about Carlos or what he sold to a neighbour.,0
+Newest,2,never asked,In which room is the Falcon project meeting?,850,,The Falcon project meeting is in room 718.,0
+Newest,3,often asked,On which day is the server Vega restarted?,Tuesday,,The server Vega is restarted on Wednesday.,0
+Newest,3,never asked,What did Dario buy with the money?,typewriter,,Dario bought a typewriter with the money.,1
+Newest,3,never asked,What did Mirela buy with the money?,toaster,,Mirela bought a typewriter with the money.,0
+Newest,3,often asked,What is Emil's job?,plumber,,Emil's job is a plumber at the north factory.,1
+Newest,3,never asked,What did Bruno buy with the money?,telescope,,Bruno bought a typewriter with the money.,0
+Newest,3,changed,In which city is the server Nimbus?,Konya,Ankara,The server Nimbus is located in Ankara.,0
+Newest,3,changed,What is the reset code of the server Nimbus?,4257,6179,The reset code of the server Nimbus is 6179.,0
+Newest,3,changed,On which day is the Quartz project meeting?,Tuesday,Thursday,The Quartz project meeting is on Tuesday.,1
+Newest,3,changed,In which room is the Quartz project meeting?,204,946,The Quartz project meeting is in room 204.,1
+Newest,3,often asked,What is Jonas allergic to?,milk,,The question does not provide information about Jonas being allergic to anything.,0
+Newest,3,changed,In which city is the server Pike?,Lisbon,Konya,The server Pike is located in Lisbon.,1
+Newest,3,changed,What is the reset code of the server Pike?,5629,2811,The reset code of the server Pike is 5629.,1
+Newest,3,never asked,What is the reset code of the server Zephyr?,2587,,The reset code of the server Zephyr is 2587.,1
+Newest,3,never asked,What is the name of Greta's pet?,Biscuit,,The name of Greta's pet is not provided in the given information.,0
+Newest,3,never asked,What is the name of Nuri's pet?,Findik,,The name of Nuri's pet is not mentioned in the given information.,0
+Newest,3,never asked,What did Kamile sell to a neighbour?,camera,,Kamile sold a yellow guitar to a neighbour.,0
+Newest,3,often asked,What is Carlos's job?,lawyer,,Carlos's job is a lawyer at the airport hotel.,1
+Newest,3,often asked,What is the name of Hakan's pet?,Lokum,,The name of Hakan's pet is not provided in the given information.,0
+Newest,3,often asked,What did Fatma sell to a neighbour?,kayak,,Dario sold a yellow guitar to a neighbour.,0
+Newest,3,changed,On which day is the Poyraz project meeting?,Sunday,Monday,The Poyraz project meeting is on Sunday.,1
+Newest,3,changed,In which room is the Poyraz project meeting?,583,825,The Poyraz project meeting is in room 583.,1
+Newest,3,never asked,What is the reset code of the server Tulpar?,5865,,The reset code of the server Tulpar is not provided in the given information.,0
+Newest,3,changed,On which day is the Cobalt project meeting?,Thursday,Sunday,The Cobalt project meeting is on Thursday.,1
+Newest,3,changed,In which room is the Cobalt project meeting?,519,635,The Cobalt project meeting is in room 519.,1
+Newest,3,often asked,What is Stefan allergic to?,sesame,,"The question does not provide information about Stefan's allergies, so it cannot be determined.",0
+Newest,3,often asked,On which day is the Tundra project meeting?,Sunday,,The Tundra project meeting is on Thursday in room 244.,0
+Newest,3,changed,On which day is the Falcon project meeting?,Sunday,Tuesday,The Falcon project meeting is on Sunday.,1
+Newest,3,changed,In which room is the Falcon project meeting?,361,783,The Falcon project meeting is in room 361.,1
+Newest,3,never asked,In which room is the Juniper project meeting?,853,,The Juniper project meeting is in room 361.,0
+Newest,3,changed,On which day is the Saffron project meeting?,Sunday,Tuesday,The Saffron project meeting is on Sunday in room 878.,1
+Newest,3,changed,In which room is the Saffron project meeting?,878,968,The Saffron project meeting is in room 878.,1
+Newest,3,never asked,What did Cemile sell to a neighbour?,desk,,Dario sold a yellow guitar to a neighbour.,0
+Newest,3,often asked,What did Pavel buy with the money?,saxophone,,Pavel bought a drone with the money.,0
+Newest,3,often asked,What is the name of Rana's pet?,Olive,,Rana's pet is Shadow.,0
+Newest,3,changed,In which city is the server Sable?,Dublin,Oslo,The server Sable is located in Dublin.,1
+Newest,3,changed,What is the reset code of the server Sable?,8158,4543,The reset code of the server Sable is 8158.,1
+Newest,3,never asked,What is the reset code of the server Wren?,5309,,The reset code of the server Wren is 5309.,1
+Newest,3,changed,On which day is the Meridian project meeting?,Saturday,Thursday,The Meridian project meeting is on Saturday.,1
+Newest,3,changed,In which room is the Meridian project meeting?,476,244,The Meridian project meeting is in room 476.,1
+Newest,3,never asked,How many euros did Belma get from the neighbour?,109,,Belma got 630 euros from the neighbour.,0
+Newest,3,changed,On which day is the Atlas project meeting?,Sunday,Wednesday,The Atlas project meeting is on Sunday.,1
+Newest,3,changed,In which room is the Atlas project meeting?,628,866,The Atlas project meeting is in room 866.,0
+Newest,3,often asked,What did Yasemin buy with the money?,carpet,,Yasemin bought a drone with the money.,0
+Newest,3,often asked,What is the reset code of the server Heron?,6405,,The reset code of the server Heron is 6405.,1
+Newest,3,changed,In which city is the server Bora?,Lisbon,Turin,The server Bora is located in Lisbon.,1
+Newest,3,changed,What is the reset code of the server Bora?,5893,1014,The reset code of the server Bora is 5893.,1
+Newest,3,often asked,What is Elif's job?,carpenter,,"The question does not provide any information about Elif's job, so it cannot be determined.",0
+Newest,3,often asked,What is Adela's job?,translator,,"The question does not provide any information about Adela's job, so it cannot be determined.",0
+Newest,3,never asked,What is the reset code of the server Yakut?,2302,,The reset code of the server Yakut is 2302.,1
+Newest,3,changed,On which day is the Lodos project meeting?,Tuesday,Wednesday,The Lodos project meeting is on Tuesday.,1
+Newest,3,changed,In which room is the Lodos project meeting?,805,687,The Lodos project meeting is in room 805.,1
+Newest,3,never asked,What did Olga sell to a neighbour?,piano,,Olga sold a yellow piano to a neighbour.,1
+Random,1,changed,On which day is the Quartz project meeting?,Thursday,Monday,The Quartz project meeting is on Tuesday in room 964.,0
+Random,1,changed,In which room is the Quartz project meeting?,626,486,The Quartz project meeting is in room 964.,0
+Random,1,changed,In which city is the server Vega?,Prague,Lisbon,"The server Vega is located in the same city as the hospital, which is not explicitly stated, but since Vera works at the city hospital in Bursa,",0
+Random,1,changed,What is the reset code of the server Vega?,9375,6971,The reset code of the server Vega is not provided.,0
+Random,1,never asked,What did Bruno sell to a neighbour?,piano,,Greta sold a white mirror to a neighbour.,0
+Random,1,changed,On which day is the Falcon project meeting?,Saturday,Thursday,The Falcon project meeting is on Saturday.,1
+Random,1,changed,In which room is the Falcon project meeting?,694,445,The Falcon project meeting is in room 694.,1
+Random,1,changed,In which city is the server Pike?,Prague,Oslo,The server Pike is located in Prague.,1
+Random,1,changed,What is the reset code of the server Pike?,6604,2067,The reset code of the server Pike is 6604.,1
+Random,1,changed,On which day is the Saffron project meeting?,Wednesday,Thursday,The Saffron project meeting is on Thursday.,0
+Random,1,changed,In which room is the Saffron project meeting?,562,879,The Saffron project meeting is in room 879.,0
+Random,1,never asked,What is the name of Vera's pet?,Biscuit,,Vera's pet is Biscuit.,1
+Random,1,never asked,What is the name of Adela's pet?,Mocha,,Adela's pet is not mentioned in the given information.,0
+Random,1,never asked,What did Carlos sell to a neighbour?,guitar,,Carlos sold a white mirror to a neighbour.,0
+Random,1,often asked,What is the name of Kamile's pet?,Comet,,Kamile's pet is Pepper.,0
+Random,1,often asked,On which day is the Juniper project meeting?,Sunday,,The Juniper project meeting is on Tuesday in room 964.,0
+Random,1,often asked,What did Ingrid buy with the money?,telescope,,Ingrid bought a drone with the money.,0
+Random,1,never asked,What is the name of Leandro's pet?,Lokum,,Leandro's pet is Pepper.,0
+Random,1,often asked,What is the reset code of the server Heron?,7391,,The reset code of the server Heron is not provided.,0
+Random,1,never asked,On which day is the server Wren restarted?,Tuesday,,The server Wren is restarted on Tuesday.,1
+Random,1,changed,In which city is the server Sable?,Prague,Warsaw,The server Sable is located in Prague.,1
+Random,1,changed,What is the reset code of the server Sable?,4911,4069,The reset code of the server Sable is 4911.,1
+Random,1,often asked,What is Zoran allergic to?,eggs,,Zoran is not allergic to anything mentioned in the context.,0
+Random,1,often asked,How many euros did Dario get from the neighbour?,411,,Dario did not get any euros from the neighbour; Greta received 644 euros from the neighbour for the white mirror.,0
+Random,1,never asked,On which day is the Meridian project meeting?,Sunday,,The Meridian project meeting is on Sunday.,1
+Random,1,often asked,In which city is the server Bora?,Prague,,The server Bora is located in Prague.,1
+Random,1,never asked,How many euros did Cemile get from the neighbour?,647,,Cemile got 644 euros from the neighbour.,0
+Random,1,never asked,How many euros did Farid get from the neighbour?,497,,Farid got 644 euros from the neighbour.,0
+Random,1,changed,In which city is the server Tulpar?,Turin,Dublin,The server Tulpar is located in Turin.,1
+Random,1,changed,What is the reset code of the server Tulpar?,5575,5329,The reset code of the server Tulpar is 5575.,1
+Random,1,often asked,What did Emil buy with the money?,scooter,,Emil bought a drone with the money.,0
+Random,1,changed,In which city is the server Zephyr?,Lisbon,Athens,The server Zephyr is located in Lisbon.,1
+Random,1,changed,What is the reset code of the server Zephyr?,9047,6475,The reset code of the server Zephyr is 9047.,1
+Random,1,never asked,What did Greta buy with the money?,microscope,,Greta bought a microscope with the money.,1
+Random,1,often asked,What is Defne allergic to?,sesame,,Defne is allergic to peanuts.,0
+Random,1,never asked,On which day is the server Yakut restarted?,Tuesday,,The server Yakut is restarted on Tuesday.,1
+Random,1,never asked,What did Belma buy with the money?,chessboard,,Belma bought a drone with the money.,0
+Random,1,often asked,How many euros did Yasemin get from the neighbour?,480,,Yasemin got 480 euros from the neighbour.,1
+Random,1,changed,On which day is the Atlas project meeting?,Thursday,Tuesday,The Atlas project meeting is on Tuesday.,0
+Random,1,changed,In which room is the Atlas project meeting?,827,964,The Atlas project meeting is in room 964.,0
+Random,1,never asked,Who will present the results at the Lodos project meeting?,Fatma,,Fatma will present the results at the Lodos project meeting.,1
+Random,1,never asked,What is the name of Hakan's pet?,Tarzan,,Hakan's pet is Tarzan.,1
+Random,1,changed,On which day is the Poyraz project meeting?,Wednesday,Monday,The Poyraz project meeting is on Monday.,0
+Random,1,changed,In which room is the Poyraz project meeting?,271,559,The Poyraz project meeting is in room 559.,0
+Random,1,often asked,What is Umut's job?,chemist,,Umut's job is a chemist at the airport hotel.,1
+Random,1,changed,On which day is the Tundra project meeting?,Sunday,Tuesday,The Tundra project meeting is on Sunday.,1
+Random,1,changed,In which room is the Tundra project meeting?,308,288,The Tundra project meeting is in room 308.,1
+Random,1,often asked,What is the name of Tamara's pet?,Pepper,,Tamara's pet is Pepper.,1
+Random,1,often asked,What is the name of Stefan's pet?,Shadow,,Stefan's pet is Shadow.,1
+Random,1,changed,In which city is the server Nimbus?,Prague,Bursa,The server Nimbus is located in Bursa.,0
+Random,1,changed,What is the reset code of the server Nimbus?,1250,1116,The reset code of the server Nimbus is 1116.,0
+Random,1,often asked,In which room is the Cobalt project meeting?,631,,The Cobalt project meeting is in room 631.,1
+Random,2,changed,On which day is the Quartz project meeting?,Sunday,Friday,The Quartz project meeting is on Monday in room 718.,0
+Random,2,changed,In which room is the Quartz project meeting?,721,910,The Quartz project meeting is in room 718.,0
+Random,2,often asked,What did Hakan buy with the money?,toaster,,Hakan bought a toaster with the money.,1
+Random,2,never asked,In which city is the server Vega?,Warsaw,,The server Vega is located in Prague.,0
+Random,2,never asked,What is Mirela's job?,chemist,,Mirela's job is a chemist at the old museum.,1
+Random,2,never asked,Who will present the results at the Atlas project meeting?,Farid,,Rana will present the results at the Atlas project meeting.,0
+Random,2,often asked,What did Adela sell to a neighbour?,kayak,,Adela sold a black kayak to a neighbour.,1
+Random,2,never asked,How many euros did Nuri get from the neighbour?,697,,Nuri received 697 euros from the neighbour.,1
+Random,2,changed,On which day is the Cobalt project meeting?,Monday,Sunday,The Cobalt project meeting is on Monday.,1
+Random,2,changed,In which room is the Cobalt project meeting?,718,408,The Cobalt project meeting is in room 718.,1
+Random,2,never asked,How many euros did Ingrid get from the neighbour?,641,,Ingrid got 697 euros from the neighbour.,0
+Random,2,never asked,What is Umut's job?,translator,,Umut's job is a translator at the airport hotel.,1
+Random,2,never asked,Who will present the results at the Saffron project meeting?,Emil,,Rana will present the results at the Saffron project meeting.,0
+Random,2,never asked,How many euros did Leandro get from the neighbour?,688,,Leandro got 688 euros from the neighbour.,1
+Random,2,changed,On which day is the Tundra project meeting?,Sunday,Monday,The Tundra project meeting is on Monday.,0
+Random,2,changed,In which room is the Tundra project meeting?,605,979,The Tundra project meeting is in room 979.,0
+Random,2,often asked,On which day is the server Wren restarted?,Wednesday,,The server Wren is restarted every Wednesday.,1
+Random,2,often asked,What is the name of Defne's pet?,Lokum,,The name of Defne's pet is not mentioned in the given information.,0
+Random,2,often asked,In which room is the Juniper project meeting?,665,,The Juniper project meeting is in room 718.,0
+Random,2,changed,In which city is the server Bora?,Oslo,Athens,The server Bora is located in Prague.,0
+Random,2,changed,What is the reset code of the server Bora?,7808,3658,The reset code for the server Bora is not provided in the given information.,0
+Random,2,changed,On which day is the Poyraz project meeting?,Saturday,Sunday,The Poyraz project meeting is on Saturday.,1
+Random,2,changed,In which room is the Poyraz project meeting?,248,289,The Poyraz project meeting is in room 248.,1
+Random,2,often asked,What is Bruno's job?,gardener,,Bruno's job is a gardener at the airport hotel.,1
+Random,2,often asked,What is the name of Jonas's pet?,Mocha,,Jonas's pet is not mentioned in the given information.,0
+Random,2,often asked,What is the name of Yasemin's pet?,Tarzan,,Yasemin's pet is Tarzan.,1
+Random,2,never asked,On which day is the server Sable restarted?,Thursday,,The server Sable is restarted on Wednesday.,0
+Random,2,often asked,How many euros did Olga get from the neighbour?,566,,Olga got 688 euros from the neighbour.,0
+Random,2,changed,In which city is the server Yakut?,Konya,Bursa,The server Yakut is located in Bursa.,0
+Random,2,changed,What is the reset code of the server Yakut?,6411,4612,The reset code of the server Yakut is 4612.,0
+Random,2,changed,In which city is the server Tulpar?,Dublin,Oslo,The server Tulpar is located in Dublin.,1
+Random,2,changed,What is the reset code of the server Tulpar?,4790,8690,The reset code of the server Tulpar is 4790.,1
+Random,2,changed,In which city is the server Nimbus?,Warsaw,Turin,The server Nimbus is located in Prague.,0
+Random,2,changed,What is the reset code of the server Nimbus?,7720,4549,The reset code for the server Nimbus is not provided in the given information.,0
+Random,2,often asked,What is the name of Elif's pet?,Shadow,,Elif's pet is Shadow.,1
+Random,2,changed,On which day is the Meridian project meeting?,Monday,Friday,The Meridian project meeting is on Monday in room 718.,1
+Random,2,changed,In which room is the Meridian project meeting?,327,208,The Meridian project meeting is in room 718.,0
+Random,2,often asked,What is the name of Stefan's pet?,Pepper,,Stefan's pet is Pepper.,1
+Random,2,often asked,What is the name of Walter's pet?,Findik,,Walter's pet is Shadow.,0
+Random,2,never asked,What is the name of Tamara's pet?,Comet,,Tamara's pet is not mentioned in the given information.,0
+Random,2,often asked,In which city is the server Zephyr?,Lisbon,,The server Zephyr is located in Prague.,0
+Random,2,changed,In which city is the server Pike?,Prague,Konya,The server Pike is located in Prague.,1
+Random,2,changed,What is the reset code of the server Pike?,6559,4554,The reset code of the server Pike is 6559.,1
+Random,2,often asked,What did Belma sell to a neighbour?,lamp,,Belma sold a black kayak to a neighbour.,0
+Random,2,never asked,What did Vera buy with the money?,blender,,Vera bought a blender with the money.,1
+Random,2,never asked,How many euros did Dario get from the neighbour?,799,,Dario received 697 euros from the neighbour.,0
+Random,2,changed,In which city is the server Heron?,Prague,Dublin,The server Heron is located in Prague.,1
+Random,2,changed,What is the reset code of the server Heron?,2588,3194,The reset code of the server Heron is 2588.,1
+Random,2,changed,On which day is the Lodos project meeting?,Sunday,Friday,The Lodos project meeting is on Sunday.,1
+Random,2,changed,In which room is the Lodos project meeting?,660,686,The Lodos project meeting is in room 660.,1
+Random,2,never asked,What did Carlos sell to a neighbour?,mirror,,Carlos sold a yellow mirror to a neighbour.,1
+Random,2,never asked,In which room is the Falcon project meeting?,850,,The Falcon project meeting is in room 718.,0
+Random,3,often asked,On which day is the server Vega restarted?,Tuesday,,The server Vega is restarted on Tuesday.,1
+Random,3,never asked,What did Dario buy with the money?,typewriter,,Dario bought a blender with the money.,0
+Random,3,never asked,What did Mirela buy with the money?,toaster,,Mirela bought a toaster with the money.,1
+Random,3,often asked,What is Emil's job?,plumber,,Emil's job is not mentioned in the provided information.,0
+Random,3,never asked,What did Bruno buy with the money?,telescope,,Bruno bought a telescope with the money.,1
+Random,3,changed,In which city is the server Nimbus?,Konya,Ankara,The server Nimbus is located in Konya.,1
+Random,3,changed,What is the reset code of the server Nimbus?,4257,6179,The reset code of the server Nimbus is 4257.,1
+Random,3,changed,On which day is the Quartz project meeting?,Tuesday,Thursday,The Quartz project meeting is on Tuesday.,1
+Random,3,changed,In which room is the Quartz project meeting?,204,946,The Quartz project meeting is in room 204.,1
+Random,3,often asked,What is Jonas allergic to?,milk,,The question does not provide information about Jonas being allergic to anything.,0
+Random,3,changed,In which city is the server Pike?,Lisbon,Konya,The server Pike is located in Athens.,0
+Random,3,changed,What is the reset code of the server Pike?,5629,2811,The reset code for the server Pike is not provided in the given information.,0
+Random,3,never asked,What is the reset code of the server Zephyr?,2587,,The reset code for the server Zephyr is not provided in the given information.,0
+Random,3,never asked,What is the name of Greta's pet?,Biscuit,,Greta's pet is not mentioned in the given information.,0
+Random,3,never asked,What is the name of Nuri's pet?,Findik,,Nuri's pet is Findik.,1
+Random,3,never asked,What did Kamile sell to a neighbour?,camera,,Kamile sold a white tent to a neighbour.,0
+Random,3,often asked,What is Carlos's job?,lawyer,,Carlos's job is a lawyer at the airport hotel.,1
+Random,3,often asked,What is the name of Hakan's pet?,Lokum,,The name of Hakan's pet is not mentioned in the given information.,0
+Random,3,often asked,What did Fatma sell to a neighbour?,kayak,,Fatma sold a purple kayak to a neighbour.,1
+Random,3,changed,On which day is the Poyraz project meeting?,Sunday,Monday,The Poyraz project meeting is on Sunday.,1
+Random,3,changed,In which room is the Poyraz project meeting?,583,825,The Poyraz project meeting is in room 583.,1
+Random,3,never asked,What is the reset code of the server Tulpar?,5865,,The reset code of the server Tulpar is 5865.,1
+Random,3,changed,On which day is the Cobalt project meeting?,Thursday,Sunday,The Cobalt project meeting is on Wednesday in room 687.,0
+Random,3,changed,In which room is the Cobalt project meeting?,519,635,The Cobalt project meeting is in room 805.,0
+Random,3,often asked,What is Stefan allergic to?,sesame,,"The question does not provide information about Stefan's allergies, so it cannot be determined.",0
+Random,3,often asked,On which day is the Tundra project meeting?,Sunday,,The Tundra project meeting is on Tuesday in room 805.,0
+Random,3,changed,On which day is the Falcon project meeting?,Sunday,Tuesday,The Falcon project meeting is on Tuesday.,0
+Random,3,changed,In which room is the Falcon project meeting?,361,783,The Falcon project meeting is in room 783.,0
+Random,3,never asked,In which room is the Juniper project meeting?,853,,The Juniper project meeting is in room 687.,0
+Random,3,changed,On which day is the Saffron project meeting?,Sunday,Tuesday,The Saffron project meeting is on Wednesday in room 687.,0
+Random,3,changed,In which room is the Saffron project meeting?,878,968,The Saffron project meeting is in room 687.,0
+Random,3,never asked,What did Cemile sell to a neighbour?,desk,,Mirela sold a purple lamp to a neighbour.,0
+Random,3,often asked,What did Pavel buy with the money?,saxophone,,Pavel bought a blender with the money.,0
+Random,3,often asked,What is the name of Rana's pet?,Olive,,Rana's pet is Olive.,1
+Random,3,changed,In which city is the server Sable?,Dublin,Oslo,The server Sable is located in Dublin.,1
+Random,3,changed,What is the reset code of the server Sable?,8158,4543,The reset code of the server Sable is 8158.,1
+Random,3,never asked,What is the reset code of the server Wren?,5309,,The reset code of the server Wren is 5309.,1
+Random,3,changed,On which day is the Meridian project meeting?,Saturday,Thursday,The Meridian project meeting is on Saturday.,1
+Random,3,changed,In which room is the Meridian project meeting?,476,244,The Meridian project meeting is in room 476.,1
+Random,3,never asked,How many euros did Belma get from the neighbour?,109,,Belma got 109 euros from the neighbour.,1
+Random,3,changed,On which day is the Atlas project meeting?,Sunday,Wednesday,The Atlas project meeting is on Sunday.,1
+Random,3,changed,In which room is the Atlas project meeting?,628,866,The Atlas project meeting is in room 628.,1
+Random,3,often asked,What did Yasemin buy with the money?,carpet,,Yasemin bought a blender with the money.,0
+Random,3,often asked,What is the reset code of the server Heron?,6405,,The reset code of the server Heron is 6405.,1
+Random,3,changed,In which city is the server Bora?,Lisbon,Turin,The server Bora is located in Turin.,0
+Random,3,changed,What is the reset code of the server Bora?,5893,1014,The reset code of the server Bora is 1014.,0
+Random,3,often asked,What is Elif's job?,carpenter,,"The question does not provide any information about Elif's job, so it cannot be determined.",0
+Random,3,often asked,What is Adela's job?,translator,,Adela's job is a translator at the north factory.,1
+Random,3,never asked,What is the reset code of the server Yakut?,2302,,The reset code for the server Yakut is not provided in the given information.,0
+Random,3,changed,On which day is the Lodos project meeting?,Tuesday,Wednesday,The Lodos project meeting is on Tuesday.,1
+Random,3,changed,In which room is the Lodos project meeting?,805,687,The Lodos project meeting is in room 805.,1
+Random,3,never asked,What did Olga sell to a neighbour?,piano,,Mirela sold a purple lamp to a neighbour.,0
